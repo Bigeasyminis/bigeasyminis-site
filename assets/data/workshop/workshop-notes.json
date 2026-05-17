@@ -1,0 +1,600 @@
+[
+  {
+    "id": "brake-cam-lubrication",
+    "title": "Brake Cam Lubrication",
+    "category": "workshop guide",
+    "summary": "Remove and lightly grease the brake cam before shoe installation to prevent sticky or locked drum brakes.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "brakes",
+      "wheels",
+      "restoration"
+    ],
+    "symptoms": [
+      "brake sticking",
+      "dragging brake",
+      "grabbing brake"
+    ],
+    "procedure": [
+      "Remove brake shoes before final assembly.",
+      "Pull the brake cam from the hub.",
+      "Clean old grease, corrosion, and dirt from the cam and bore.",
+      "Apply a very small amount of high-temp waterproof grease to the cam pivot only.",
+      "Reinstall and verify free return before installing shoes."
+    ],
+    "warnings": [
+      "Do not get grease on brake shoe friction material or inside the braking surface.",
+      "A seized cam can hold the brake on and make the bike feel unsafe or hard to roll."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "brake-sticking"
+    ],
+    "tags": [
+      "brakes",
+      "drum brakes",
+      "workshop",
+      "restoration",
+      "brake cam"
+    ]
+  },
+  {
+    "id": "brake-shoe-chamfering",
+    "title": "Brake Shoe Chamfering",
+    "category": "workshop guide",
+    "summary": "Lightly chamfering drum brake shoe leading and trailing edges can smooth engagement and reduce grabbing.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "brakes"
+    ],
+    "symptoms": [
+      "grabbing brake",
+      "poor brake feel"
+    ],
+    "procedure": [
+      "Inspect shoes for proper fit and clean friction surface.",
+      "Lightly chamfer the sharp leading and trailing edges of the shoe with a file.",
+      "Clean all brake dust before assembly.",
+      "Verify shoe return spring tension and brake arm travel after assembly."
+    ],
+    "warnings": [
+      "Do not remove excessive material from the friction surface.",
+      "Do not contaminate brake surfaces with any lubricant."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "brake-sticking"
+    ],
+    "tags": [
+      "brakes",
+      "drum brakes",
+      "chamfer",
+      "workshop"
+    ]
+  },
+  {
+    "id": "chain-tension-ct70",
+    "title": "CT70 Chain Tension Baseline",
+    "category": "workshop guide",
+    "summary": "A CT70 drive chain should have approximately 3/4 inch to 1 inch of slack at the midpoint.",
+    "models": [
+      "CT70",
+      "Clone"
+    ],
+    "systems": [
+      "drivetrain",
+      "chain"
+    ],
+    "symptoms": [
+      "chain noise",
+      "chain derailment",
+      "rough ride"
+    ],
+    "procedure": [
+      "Place the bike on level ground.",
+      "Check chain slack at the midpoint between sprockets.",
+      "Adjust chain tension to approximately 3/4 inch to 1 inch of slack.",
+      "Verify rear wheel alignment marks are equal on both sides after adjustment.",
+      "Recheck torque on rear axle nut."
+    ],
+    "warnings": [
+      "Too tight is worse than too loose \u2014 an overtight chain stresses bearings and can break.",
+      "Check chain tension with a rider's weight if possible, as the swingarm arc changes slack."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "chain",
+      "drivetrain",
+      "workshop",
+      "adjustment"
+    ]
+  },
+  {
+    "id": "split-rim-alignment",
+    "title": "Split-Rim Alignment and Valve Stem Orientation",
+    "category": "workshop guide",
+    "summary": "Split rims must be fully deflated before disassembly. Valve stem alignment and correct torque sequence are critical for airtight assembly.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "wheels",
+      "workshop",
+      "safety"
+    ],
+    "symptoms": [
+      "slow leak",
+      "tire off bead",
+      "valve stem leak"
+    ],
+    "procedure": [
+      "Fully deflate the tube before attempting to split the rim.",
+      "Separate rim halves carefully \u2014 do not pry aggressively.",
+      "Inspect tube and tire for damage before reassembly.",
+      "Position the valve stem in the valve slot of the correct rim half.",
+      "Start fasteners by hand and verify both rim halves are fully seated before torquing.",
+      "Torque fasteners evenly in a cross pattern.",
+      "Inflate slowly and check for leaks at the rim seam."
+    ],
+    "warnings": [
+      "Never attempt to split a rim under pressure \u2014 this is a safety hazard.",
+      "Do not over-inflate. Mini bike tires run at low pressure \u2014 check the tire sidewall.",
+      "A misaligned valve stem will cause the tube to tear at the base."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "wheels",
+      "split rim",
+      "tires",
+      "safety",
+      "workshop"
+    ]
+  },
+  {
+    "id": "swingarm-bushings",
+    "title": "Swingarm Bushings and Chain Guard Alignment",
+    "category": "workshop guide",
+    "summary": "Worn swingarm bushings cause handling problems and chain alignment issues. Service during restoration before final assembly.",
+    "models": [
+      "CT70",
+      "Z50 K3",
+      "Z50 Softail",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "chassis",
+      "suspension",
+      "drivetrain"
+    ],
+    "symptoms": [
+      "handling wobble",
+      "chain rubbing",
+      "loose rear end"
+    ],
+    "procedure": [
+      "Remove swingarm and inspect bushing wear.",
+      "Replace worn bushings \u2014 worn examples allow excessive lateral movement.",
+      "Clean and grease pivot bolt before reassembly.",
+      "Reinstall chain guard and verify clearance to chain at full suspension travel.",
+      "Check chain alignment after swingarm reassembly."
+    ],
+    "warnings": [
+      "Do not reassemble with visibly worn bushings \u2014 it affects handling safety.",
+      "Verify chain guard does not contact the chain at any suspension position."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "chassis",
+      "swingarm",
+      "bushings",
+      "workshop",
+      "suspension"
+    ]
+  },
+  {
+    "id": "points-gap-setting",
+    "title": "Points Gap Setting Procedure",
+    "category": "workshop guide",
+    "summary": "Setting correct points gap is required before timing adjustment on K0, K1, and early Z50 models.",
+    "models": [
+      "CT70 K0",
+      "CT70 K1",
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2"
+    ],
+    "systems": [
+      "ignition",
+      "points",
+      "tuneup"
+    ],
+    "symptoms": [
+      "no spark",
+      "weak spark",
+      "hard starting",
+      "poor idle"
+    ],
+    "procedure": [
+      "Remove the points cover.",
+      "Rotate the engine slowly until the points are at maximum open (rubbing block on high point of cam).",
+      "Insert correct feeler gauge \u2014 typically 0.012 to 0.016 inch for Honda mini bikes.",
+      "Adjust the points plate until the gauge slides with light drag.",
+      "Tighten the locking screw and recheck gap \u2014 it sometimes shifts slightly when tightened.",
+      "Reinstall cover and verify spark before timing check."
+    ],
+    "warnings": [
+      "Set gap before checking timing \u2014 timing is meaningless with wrong gap.",
+      "Do not file points unless they are pitted or burned. Light pitting can be dressed with a points file.",
+      "Correct gap is critical \u2014 too wide or too tight both cause ignition problems."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "no-spark"
+    ],
+    "tags": [
+      "points",
+      "ignition",
+      "tuneup",
+      "workshop",
+      "timing"
+    ]
+  },
+  {
+    "id": "carb-cleaning-procedure",
+    "title": "Carburetor Cleaning Procedure",
+    "category": "workshop guide",
+    "summary": "A clogged or varnished carburetor is one of the most common causes of poor running or no-start on stored bikes.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "fuel",
+      "carburetor"
+    ],
+    "symptoms": [
+      "no start",
+      "runs only on choke",
+      "flooding",
+      "lean surge",
+      "rich running"
+    ],
+    "procedure": [
+      "Drain the float bowl before removal.",
+      "Remove the carb and disassemble completely \u2014 float, needle, jets, emulsion tube.",
+      "Spray all passages with carb cleaner and blow clear with compressed air.",
+      "Inspect the float for fuel intrusion \u2014 shake it and listen for fuel inside.",
+      "Check the needle O-ring and pilot jet passage especially \u2014 these block first.",
+      "Reassemble with a new gasket set if available.",
+      "Set float height to spec for your model and year.",
+      "Reinstall and verify fuel flow before starting."
+    ],
+    "warnings": [
+      "Do not use wire or drill bits to clear jets \u2014 this enlarges passages and ruins carb calibration.",
+      "A float with fuel inside must be replaced \u2014 it will cause flooding.",
+      "Verify petcock is flowing correctly before condemning the carb."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "carburetor",
+      "fuel",
+      "cleaning",
+      "workshop",
+      "stored bike"
+    ]
+  },
+  {
+    "id": "spark-plug-inspection",
+    "title": "Spark Plug Reading and Inspection",
+    "category": "workshop guide",
+    "summary": "Reading a spark plug tells you what the engine has been experiencing. Learn to interpret plug condition before making tuning decisions.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "ignition",
+      "fuel",
+      "diagnosis"
+    ],
+    "symptoms": [
+      "hard starting",
+      "poor power",
+      "rich running",
+      "lean running",
+      "overheating"
+    ],
+    "procedure": [
+      "Remove the plug after a normal running period \u2014 not after a cold start.",
+      "Inspect the electrode and insulator color under good light.",
+      "Light tan or gray = correct mixture. Black and sooty = rich. White or blistered = lean or hot.",
+      "Check electrode gap with a feeler gauge and adjust to spec.",
+      "Inspect for cracked insulator or worn electrode.",
+      "Replace if in doubt \u2014 plugs are inexpensive."
+    ],
+    "warnings": [
+      "A white or blistered plug indicates lean running or overheating \u2014 investigate the cause before continued riding.",
+      "Do not read a plug after excessive idling or cold running \u2014 the reading will not be accurate.",
+      "Always verify gap on new plugs \u2014 they are not always correct from the factory."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "no-spark",
+      "weak-spark"
+    ],
+    "tags": [
+      "spark plug",
+      "ignition",
+      "tuning",
+      "diagnosis",
+      "workshop"
+    ]
+  },
+  {
+    "id": "engine-ground-wire-installation",
+    "title": "Clone Engine Ground Wire Installation",
+    "category": "workshop guide",
+    "summary": "A dedicated engine ground wire from the engine case to the frame is essential for reliable electrical operation on clone swaps.",
+    "models": [
+      "Clone"
+    ],
+    "systems": [
+      "grounding",
+      "ignition",
+      "charging"
+    ],
+    "symptoms": [
+      "no spark",
+      "intermittent spark",
+      "weak charging",
+      "electrical gremlins"
+    ],
+    "procedure": [
+      "Identify a clean bare-metal point on the frame near the engine.",
+      "Identify a ground boss on the engine case \u2014 typically near the stator cover.",
+      "Cut an appropriate length of 14-16 AWG ground wire.",
+      "Install ring terminals on both ends.",
+      "Bolt one end to the engine case boss with a clean metal-to-metal connection.",
+      "Bolt the other end to the clean frame point.",
+      "Verify continuity from engine case to battery negative with a meter."
+    ],
+    "warnings": [
+      "Engine mount bolts alone are not a reliable ground path \u2014 always run a dedicated wire.",
+      "Paint, powdercoat, and corrosion between the ring terminal and frame will defeat the ground.",
+      "Verify continuity after installation before first start."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "no-spark",
+      "grounding"
+    ],
+    "tags": [
+      "ground",
+      "clone swap",
+      "wiring",
+      "workshop",
+      "grounding"
+    ]
+  },
+  {
+    "id": "petcock-service",
+    "title": "Fuel Petcock Service",
+    "category": "workshop guide",
+    "summary": "Service the petcock on any stored bike before starting. Old rubber seals stick, harden, or leak.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "fuel",
+      "workshop"
+    ],
+    "symptoms": [
+      "no fuel flow",
+      "fuel leak",
+      "flooding",
+      "stuck petcock"
+    ],
+    "procedure": [
+      "Remove the petcock from the tank.",
+      "Disassemble and inspect the rubber seal or diaphragm.",
+      "Clean fuel deposits and varnish from all passages.",
+      "Replace the seal or use a petcock rebuild kit if available.",
+      "Reinstall and test for flow and shutoff before mounting the tank.",
+      "Verify no weeping around the petcock base after installation."
+    ],
+    "warnings": [
+      "A leaking petcock can flood a carb and hydrolock an engine on the first start.",
+      "Do not force a stuck petcock valve \u2014 it will tear the seal.",
+      "Inspect the tank screen while the petcock is off."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "fuel",
+      "petcock",
+      "workshop",
+      "stored bike",
+      "restoration"
+    ]
+  },
+  {
+    "id": "valve-clearance-check",
+    "title": "Valve Clearance Check",
+    "category": "workshop guide",
+    "summary": "Incorrect valve clearance causes hard starting, poor power, and can cause valve damage over time.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "engine",
+      "valvetrain"
+    ],
+    "symptoms": [
+      "hard starting",
+      "poor power",
+      "ticking",
+      "compression loss"
+    ],
+    "procedure": [
+      "Run the engine briefly to bring it to operating temperature, then shut off.",
+      "Remove the valve cover.",
+      "Rotate engine to TDC on the compression stroke \u2014 both valves closed.",
+      "Check clearance with a feeler gauge at both intake and exhaust rockers.",
+      "Adjust as needed using the locknut and adjuster.",
+      "Recheck after tightening the locknut.",
+      "Reinstall valve cover with a new gasket if available."
+    ],
+    "warnings": [
+      "Too tight is worse than too loose \u2014 tight valves cause burned valves and compression loss.",
+      "Confirm TDC on compression, not exhaust stroke \u2014 both look similar.",
+      "Spec varies between Honda OEM and clone engines \u2014 use the correct specification for your engine."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [],
+    "tags": [
+      "engine",
+      "valves",
+      "tuneup",
+      "workshop",
+      "compression"
+    ]
+  },
+  {
+    "id": "electrical-connector-inspection",
+    "title": "Electrical Connector Inspection and Cleaning",
+    "category": "workshop guide",
+    "summary": "Corroded or poorly seated connectors are a major cause of intermittent electrical problems on older and restored bikes.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "wiring",
+      "ignition",
+      "charging",
+      "lighting"
+    ],
+    "symptoms": [
+      "intermittent no spark",
+      "lights flicker",
+      "charging issues",
+      "electrical gremlins"
+    ],
+    "procedure": [
+      "Disconnect each connector and inspect male and female terminals for green or white corrosion.",
+      "Clean with electrical contact cleaner and a small pick or terminal cleaning brush.",
+      "Check that terminals are fully seated in the connector body \u2014 pull gently to verify retention.",
+      "Apply a small amount of dielectric grease before reconnecting.",
+      "Ensure connectors click or lock fully closed.",
+      "Check condition of bullet connectors \u2014 they loosen with age."
+    ],
+    "warnings": [
+      "Do not spray contact cleaner on painted surfaces \u2014 it will damage finish.",
+      "Corroded connectors are often missed during electrical diagnosis. Inspect before condemning parts.",
+      "Bullet connectors used on Honda wiring are a known weak point on older bikes."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "no-spark",
+      "weak-charging",
+      "dim-lights"
+    ],
+    "tags": [
+      "wiring",
+      "connectors",
+      "electrical",
+      "workshop",
+      "diagnosis"
+    ]
+  },
+  {
+    "id": "compression-test-procedure",
+    "title": "Engine Compression Test",
+    "category": "workshop guide",
+    "summary": "A quick compression test confirms whether electrical no-start problems are electrical or mechanical in origin.",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "engine",
+      "diagnosis"
+    ],
+    "symptoms": [
+      "no start",
+      "hard starting",
+      "low power",
+      "compression loss"
+    ],
+    "procedure": [
+      "Warm the engine slightly if possible.",
+      "Remove the spark plug.",
+      "Thread in a compression gauge.",
+      "Hold the throttle wide open.",
+      "Kick through the engine briskly 4-5 times.",
+      "Record the highest reading.",
+      "Compare against expected spec \u2014 typically 90-130 PSI for healthy mini bike engines."
+    ],
+    "warnings": [
+      "Low compression is a mechanical problem \u2014 do not continue electrical diagnosis until compression is confirmed.",
+      "A reading below 80 PSI typically indicates a worn piston, rings, or valves.",
+      "Wet compression test (add a small amount of oil to the cylinder) can help identify worn rings vs valve problems."
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis shop notes",
+    "related_troubleshooting": [
+      "no-spark"
+    ],
+    "tags": [
+      "engine",
+      "compression",
+      "diagnosis",
+      "workshop",
+      "mechanical"
+    ]
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "package": "BigEasyMinis_V97_BETA_FINISH_PASS7",
+  "source": "BigEasyMinis_V97_NETLIFY_4.zip via BigEasyMinis_V97_MODULAR.zip",
+  "guide_count": 46,
+  "category_count": 7,
+  "model_count": 9,
+  "troubleshooting_seed_count": 11,
+  "compatibility_seed_count": 7,
+  "note": "Pass 1 extracts V97 guide content into structured JSON while preserving original HTML content. Troubleshooting and compatibility files are seeded, not final diagnostic logic.",
+  "latest_pass": "pass14",
+  "updated": "2026-05-16",
+  "new_files": [
+    "assets/data/raw_sources/ct70-raw-notes-unedited.txt",
+    "assets/data/workshop/workshop-notes.json",
+    "assets/data/restoration/restoration-references.json",
+    "assets/data/troubleshooting/troubleshooting-trees.json",
+    "assets/data/compatibility/compatibility-tables.json",
+    "assets/data/relationships/relationship-graph.json"
+  ],
+  "notes": "Pass 7 cleaned data tools UI, removed duplicate main-site launchers, improved search routing, fixed troubleshooting branch rendering, added stator/harness compatibility tables, expanded search index, and refreshed Start Here.",
+  "pass3": {
+    "created": "2026-05-16",
+    "package": "BigEasyMinis_V97_MODULAR_DATA_PASS3.zip",
+    "added": [
+      "knowledge-lab.html",
+      "assets/js/04-knowledge-lab.js",
+      "assets/data/search/synonyms.json",
+      "assets/data/glossary/glossary.json",
+      "assets/data/warnings/warnings.json",
+      "assets/data/compatibility/known-configurations.json"
+    ],
+    "expanded": [
+      "troubleshooting trees",
+      "models",
+      "search index",
+      "tag index",
+      "relationship graph"
+    ],
+    "search_items": 98,
+    "troubleshooting_trees": 7,
+    "models": 16
+  },
+  "pass": "PASS4_JSON_UI",
+  "added_pages": [
+    "guides.html",
+    "troubleshooting.html",
+    "compatibility.html",
+    "models.html",
+    "search.html"
+  ],
+  "added_scripts": [
+    "assets/js/05-data-tools.js",
+    "assets/js/06-guides-page.js",
+    "assets/js/07-troubleshooting-page.js",
+    "assets/js/08-compatibility-page.js",
+    "assets/js/09-models-page.js",
+    "assets/js/10-search-page.js"
+  ],
+  "added_styles": [
+    "assets/css/data-tools.css"
+  ],
+  "purpose": "Make the structured data layer browsable and usable from the site instead of remaining hidden JSON only.",
+  "status": "beta candidate",
+  "search_items": 96,
+  "compatibility_tables": 5,
+  "pass9": {
+    "package": "BigEasyMinis_V97_BETA_FINISH_PASS9.zip",
+    "completed": [
+      "added workshop page",
+      "added restoration page",
+      "added glossary page",
+      "added warnings page",
+      "added known setups page",
+      "updated nav and search routing",
+      "updated start page"
+    ],
+    "search_items": 109
+  },
+  "pass10": {
+    "package": "BigEasyMinis_V97_BETA_FINISH_PASS10.zip",
+    "completed": [
+      "Glossary expanded from 6 to 25 terms",
+      "Warnings expanded from 4 to 14 entries",
+      "Known configurations expanded from 4 to 12 entries",
+      "Workshop expanded from 5 to 13 procedures",
+      "Synonyms expanded from 16 to 25 terms",
+      "Fixed 3 broken javascript:void(0) links in index.html",
+      "Search index rebuilt \u2014 154 total records (up from 109)"
+    ],
+    "search_items": 154,
+    "updated": "2026-05-16"
+  },
+  "pass11": {
+    "package": "BigEasyMinis_V97_BETA_FINISH_PASS11.zip",
+    "completed": [
+      "All page badges updated to PASS 10",
+      "guides.html: added KPI stats bar, Reset button, user-facing description",
+      "compatibility.html: added search row",
+      "compatibility.js: rewrote with working search and Known Setups renderer",
+      "06-guides-page.js: wired Reset button and KPI stats",
+      "CSS: mobile polish at 600px breakpoint, touch targets, line-height, badge tints"
+    ],
+    "updated": "2026-05-16"
+  },
+  "pass12": {
+    "package": "BigEasyMinis_V97_DEPLOY_READY.zip",
+    "completed": [
+      "Martin revised diagrams integrated (footer credits removed)",
+      "All 9 PNGs replaced with footer-clean versions",
+      "All 9 PDFs added to diagrams/ folder",
+      "diagrams.json updated with PDF download links",
+      "11-diagrams-page.js: PDF download link added to each diagram card"
+    ],
+    "updated": "2026-05-16",
+    "deploy_status": "READY"
+  },
+  "deploy_ready": true,
+  "pass13": {
+    "package": "BigEasyMinis_V97_DEPLOY_READY.zip",
+    "completed": [
+      "Smart Assistant added \u2014 zero API cost, powered by internal knowledge base",
+      "14 intent patterns covering top troubleshooting, glossary, model, and workshop questions",
+      "Fallback to search index for unmatched queries",
+      "Suggestion chips for common questions",
+      "assistant.html page with full chat UI",
+      "assets/css/assistant.css \u2014 full mobile responsive styling",
+      "assets/js/13-assistant.js \u2014 intent engine with synonym expansion",
+      "assets/data/assistant/smart-answers.json \u2014 knowledge base",
+      "Nav updated across all pages",
+      "Search index updated \u2014 168 records"
+    ],
+    "updated": "2026-05-16"
+  },
+  "pass14": {
+    "package": "BigEasyMinis_V98_WITH_ASSISTANT.zip",
+    "completed": [
+      "SEO meta descriptions added to all 14 pages",
+      "index.html title updated from 'Private Alpha' to production site name",
+      "Z50 restoration references expanded from 7 to 16 entries (9 new Z50 entries)",
+      "Troubleshooting trees expanded from 7 to 9 trees (carb/fuel and mechanical no-start added)",
+      "Search index rebuilt \u2014 179 total records (up from 168)"
+    ],
+    "restoration_entries": 16,
+    "troubleshooting_trees": 9,
+    "search_items": 179,
+    "updated": "2026-05-16"
+  }
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "no-spark",
+    "symptom_name": "no spark",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "grounds-the-1-rule-of-motorcycle-wiring",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "z50a-early-models-1968-1969-wiring"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "weak-spark",
+    "symptom_name": "weak spark",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "stock-6v-points-ignition-how-it-works",
+      "troubleshooting-guide-common-problems"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "no-charge",
+    "symptom_name": "no charge",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "grounds-the-1-rule-of-motorcycle-wiring",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "z50a-early-models-1968-1969-wiring"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "dim-lights",
+    "symptom_name": "dim lights",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao",
+      "cdi-full-wave-how-to-identify-wire"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "brake-sticking",
+    "symptom_name": "brake sticking",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "atc70-common-modifications-what-you-ll-see-in-the-wild"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "bogging",
+    "symptom_name": "bogging",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "hard-start",
+    "symptom_name": "hard start",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "z50a-k1-k2-1969-1971-wiring",
+      "z50a-later-models-1972-1978-wiring",
+      "cdi-full-wave-how-to-identify-wire",
+      "electric-start-wiring-complete-reference",
+      "ac-voltage-regulator-shunt-type-no-battery-systems",
+      "troubleshooting-guide-common-problems"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "flooding",
+    "symptom_name": "flooding",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "neutral-light-issue",
+    "symptom_name": "neutral light issue",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "atc70-1973-1985-factory-equipment-overview",
+      "atc70-common-modifications-what-you-ll-see-in-the-wild",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "intermittent-wiring-issue",
+    "symptom_name": "intermittent wiring issue",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "grounds-the-1-rule-of-motorcycle-wiring",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  },
+  {
+    "id": "clone-swap-problem",
+    "symptom_name": "clone swap problem",
+    "status": "seeded-needs-expansion",
+    "quick_checks": [],
+    "diagnostic_steps": [],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-full-wave-how-to-identify-wire",
+      "japan-inner-rotor-kit-kitaco-wiring",
+      "clone-swap-speedometer-wiring-map",
+      "pre-made-adapter-harness-the-easiest-no-cut-option"
+    ],
+    "related_diagrams": [],
+    "confidence_notes": "Seeded from V97 extraction; requires full troubleshooting tree buildout."
+  }
+]

@@ -1,0 +1,321 @@
+[
+  {
+    "id": "known-good-stock-ct70-k0-6v-points",
+    "title": "Known-Good Stock CT70 K0 6V Points Baseline",
+    "type": "known-good",
+    "models": [
+      "CT70 K0"
+    ],
+    "systems": [
+      "6V",
+      "points",
+      "battery",
+      "charging"
+    ],
+    "summary": "Factory-style baseline for K0 troubleshooting and restoration decisions. Best for originality and factory-correct builds.",
+    "components": [
+      "6V points ignition",
+      "Battery-equipped harness",
+      "Correct 6V bulbs throughout",
+      "Clean frame grounds at all contact points",
+      "Stock-style 6V rectifier"
+    ],
+    "warnings": [
+      "6V lighting is naturally limited compared with modern 12V systems. Do not treat every dim-light complaint as a failure before checking expected behavior."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-clone-halfwave-ac-cdi-basic",
+    "title": "Known-Good Clone Half-Wave AC CDI Basic Setup",
+    "type": "known-good",
+    "models": [
+      "Clone",
+      "CT70 Clone CDI Half-Wave"
+    ],
+    "systems": [
+      "AC CDI",
+      "half-wave",
+      "12V",
+      "clone swap"
+    ],
+    "summary": "Basic clone half-wave AC CDI setup for common Lifan/YX/Zongshen style swaps when CDI, stator, regulator, and harness are matched.",
+    "components": [
+      "AC CDI unit",
+      "Matching exciter stator coil",
+      "Matching pickup coil",
+      "Compatible half-wave regulator/rectifier",
+      "Verified frame-to-engine ground wire"
+    ],
+    "warnings": [
+      "Do not mix DC CDI parts into an AC CDI system without confirming power source and wiring."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-bad-mismatched-cdi-stator",
+    "title": "Known-Bad Pattern: Mismatched CDI / Stator",
+    "type": "known-bad",
+    "models": [
+      "Clone",
+      "CT70 Clone CDI Half-Wave"
+    ],
+    "systems": [
+      "CDI",
+      "stator",
+      "ignition"
+    ],
+    "summary": "Common clone-swap failure pattern where CDI type, stator output, or pinout does not match. Often causes no spark or intermittent spark.",
+    "failure_symptoms": [
+      "No spark",
+      "Weak or intermittent spark",
+      "Engine fires briefly then dies"
+    ],
+    "warnings": [
+      "Pin count alone does not prove compatibility. Confirm AC vs DC CDI and verify the exciter coil type before replacing parts."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-bad-powdercoat-without-ground-prep",
+    "title": "Known-Bad Pattern: Powdercoat Without Ground Prep",
+    "type": "known-bad",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "grounding",
+      "charging",
+      "ignition",
+      "lighting"
+    ],
+    "summary": "Fresh paint or powdercoat without cleaned ground points commonly creates multi-system electrical problems after reassembly.",
+    "failure_symptoms": [
+      "No spark",
+      "Weak charging",
+      "Dim lights",
+      "Intermittent ignition"
+    ],
+    "warnings": [
+      "Always verify continuity before replacing parts. Many bikes get new CDIs and coils when the real fix is a ground connection."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-z50-k1-stock-6v-battery",
+    "title": "Known-Good Z50 K1 Stock 6V Battery Setup",
+    "type": "known-good",
+    "models": [
+      "Z50 K1"
+    ],
+    "systems": [
+      "6V",
+      "battery",
+      "rectifier",
+      "charging"
+    ],
+    "summary": "The Z50 K1 (1969) is the ONLY US Z50 with a factory battery. This is the correct stock electrical baseline for that bike.",
+    "components": [
+      "6V battery",
+      "6V rectifier",
+      "Points ignition",
+      "Correct 6V bulbs",
+      "Battery-equipped wiring harness"
+    ],
+    "warnings": [
+      "No other US Z50 year had a factory battery. Do not apply this configuration to K2 or later Z50 models.",
+      "Z50 K2 and later are pure AC magneto \u2014 no battery, no rectifier."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-z50-k2-and-later-ac-magneto",
+    "title": "Known-Good Z50 K2+ Pure AC Magneto Baseline",
+    "type": "known-good",
+    "models": [
+      "Z50 K2",
+      "Z50 K3",
+      "Z50 Softail"
+    ],
+    "systems": [
+      "AC magneto",
+      "lighting",
+      "ignition"
+    ],
+    "summary": "Z50 K2 and all later US Z50 models run pure AC magneto only \u2014 no battery, no rectifier. Simple ON/OFF ignition switch. This is the correct baseline.",
+    "components": [
+      "Pure AC magneto stator",
+      "Simple ON/OFF ignition switch",
+      "No battery",
+      "No rectifier",
+      "Correct AC-powered bulbs"
+    ],
+    "warnings": [
+      "Do not add a battery or rectifier to these models expecting improved charging \u2014 they are not designed for it.",
+      "There is no speedometer or speedometer lamp circuit on any US Z50."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-ct70-k2-k4-cdi",
+    "title": "Known-Good CT70 K2/K3/K4 CDI Baseline",
+    "type": "known-good",
+    "models": [
+      "CT70 K2",
+      "CT70 K3",
+      "CT70 K4"
+    ],
+    "systems": [
+      "CDI",
+      "ignition",
+      "12V",
+      "charging",
+      "turn signals"
+    ],
+    "summary": "CT70 K2 through K4 switched to CDI ignition and added turn signals. This is the correct stock electrical baseline for those years.",
+    "components": [
+      "Honda CDI ignition",
+      "12V stator with charging coil",
+      "Correct Honda regulator/rectifier",
+      "Turn signal wiring harness",
+      "12V bulbs throughout"
+    ],
+    "warnings": [
+      "Do not substitute clone CDI components without verifying compatibility with Honda stator output.",
+      "K2+ harness is not the same as K0/K1 \u2014 do not mix."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-bad-dc-cdi-in-ac-system",
+    "title": "Known-Bad Pattern: DC CDI Installed in AC CDI System",
+    "type": "known-bad",
+    "models": [
+      "Clone"
+    ],
+    "systems": [
+      "CDI",
+      "ignition",
+      "stator"
+    ],
+    "summary": "Installing a DC CDI into a system wired for AC CDI is one of the most common clone no-spark failures. The CDI will not fire.",
+    "failure_symptoms": [
+      "Complete no spark",
+      "CDI gets warm but no fire",
+      "No spark even with confirmed coil and pickup"
+    ],
+    "warnings": [
+      "DC CDI requires 12V DC from battery or rectified power. AC CDI requires high-voltage AC from the exciter coil. They are not interchangeable.",
+      "Visually identical CDI units can be AC or DC internally."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-bad-missing-engine-ground-wire",
+    "title": "Known-Bad Pattern: Missing Dedicated Engine Ground Wire",
+    "type": "known-bad",
+    "models": [
+      "Clone"
+    ],
+    "systems": [
+      "grounding",
+      "ignition",
+      "charging"
+    ],
+    "summary": "Clone swaps without a dedicated engine-to-frame ground wire frequently produce no spark, weak charging, or intermittent electrical problems.",
+    "failure_symptoms": [
+      "Intermittent no spark",
+      "Weak charging",
+      "Lights flicker under load",
+      "System works on bench but not in frame"
+    ],
+    "warnings": [
+      "Engine mount bolts are not a reliable ground path. Always run a dedicated ground wire from engine case to battery negative or clean frame point."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-basic-clone-swap-checklist",
+    "title": "Known-Good Clone Swap Electrical Checklist",
+    "type": "known-good",
+    "models": [
+      "Clone",
+      "CT70"
+    ],
+    "systems": [
+      "CDI",
+      "grounding",
+      "charging",
+      "compatibility"
+    ],
+    "summary": "Pre-flight checklist for a clone engine swap to confirm electrical system is set up for success before first start.",
+    "components": [
+      "Confirmed AC CDI system (CDI + matching stator + pickup coil)",
+      "Dedicated engine ground wire installed",
+      "Correct half-wave regulator/rectifier for the stator",
+      "Wiring harness connections verified \u2014 no bare wires",
+      "Ground points cleaned to bare metal before assembly"
+    ],
+    "warnings": [
+      "Verify all five points on this checklist before starting the engine for the first time after a swap.",
+      "A missing or poor ground is the most common preventable no-spark cause."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-bad-wrong-plug-gap",
+    "title": "Known-Bad Pattern: Incorrect Spark Plug Gap",
+    "type": "known-bad",
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "systems": [
+      "ignition",
+      "spark plug"
+    ],
+    "summary": "Too wide or too tight a spark plug gap causes weak spark or no spark, especially at higher RPM. Often overlooked during no-spark diagnosis.",
+    "failure_symptoms": [
+      "Weak or orange spark",
+      "Starts cold but cuts out at speed",
+      "Intermittent miss at high RPM"
+    ],
+    "warnings": [
+      "Always check plug gap during any no-spark diagnosis. New plugs are not always gapped correctly from the factory.",
+      "Gap spec varies by system \u2014 clone engines and Honda OEM specs may differ."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "known-good-ct70-k0-hk0-identification",
+    "title": "Known-Good CT70 K0/HK0 Identification Baseline",
+    "type": "known-good",
+    "models": [
+      "CT70 K0",
+      "CT70 HK0"
+    ],
+    "systems": [
+      "restoration",
+      "identification",
+      "6V"
+    ],
+    "summary": "Visual and electrical identification markers for correctly identifying a K0 or HK0 CT70 \u2014 critical before sourcing parts or diagrams.",
+    "components": [
+      "Translucent plastic fuel tank (K0 only)",
+      "6V points ignition",
+      "No turn signals",
+      "Round headlight",
+      "Specific fork and headlight ear style"
+    ],
+    "warnings": [
+      "K0 and HK0 share many features but differ in some details. Use the frame number to confirm.",
+      "A K0 fitted with later parts can be misidentified \u2014 always check the frame number."
+    ],
+    "confidence": "high"
+  }
+]

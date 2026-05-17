@@ -1,0 +1,15 @@
+
+async function bemFetch(path){const r=await fetch(path);if(!r.ok)throw new Error(path+' failed');return r.json();}
+function bemText(v){if(v==null)return ''; if(Array.isArray(v))return v.filter(Boolean).map(bemText).join(', '); if(typeof v==='object')return Object.entries(v).map(([k,val])=>`${k}: ${bemText(val)}`).join('; '); return String(v);}
+function bemSlug(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+function bemEsc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
+function bemTags(items){return (items||[]).filter(Boolean).slice(0,20).map(t=>`<span class="bem-tag">${bemEsc(t)}</span>`).join('');}
+function bemList(arr){return (arr||[]).filter(Boolean).map(x=>`<li>${bemEsc(bemText(x))}</li>`).join('') || '<li>Not entered yet</li>';}
+function bemCard(title, summary, tags, extra=''){return `<article class="bem-card"><h3>${bemEsc(title)}</h3><p>${bemEsc(summary||'')}</p>${extra}<div class="bem-tag-row">${bemTags(tags)}</div></article>`;}
+function bemUnique(arr){return [...new Set((arr||[]).filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));}
+function bemHay(it, fields){return fields.map(f=>bemText(it[f])).join(' ').toLowerCase();}
+function bemFilter(items, q, fields){q=(q||'').trim().toLowerCase(); if(!q)return items; const parts=q.split(/\s+/); return items.filter(it=>{const hay=bemHay(it,fields); return parts.every(p=>hay.includes(p));});}
+function bemParams(){return new URLSearchParams(location.search)}
+function bemSetActive(container,id){[...container.querySelectorAll('button')].forEach(b=>b.classList.toggle('active', b.dataset.id===id));}
+function renderTopNav(active){const links=[['START_HERE.html','Start Here'],['index.html','Main Site'],['search.html','Search'],['guides.html','Guides'],['troubleshooting.html','Troubleshooting'],['compatibility.html','Compatibility'],['models.html','Models'],['diagrams.html','Diagrams'],['workshop.html','Workshop'],['restoration.html','Restoration'],['glossary.html','Glossary'],['warnings.html','Warnings'],['configs.html','Known Setups'],['knowledge-lab.html','Knowledge Lab'],['assistant.html','Assistant'],['collectors.html',"Collector's Corner"],['engine-architecture.html','Engine Architecture'],['transmission.html','Transmission'],['performance.html','Performance & Gearing'],['body-paint.html','Body & Paint'],['ignition-cam.html','Ignition & Cam'],['performance-calc.html','Speed Calculator'],['tire-brake.html','Tires & Brakes'],['safety.html','Safety'],['garage-guide.html','Garage Guide'],['zs190-swap.html','ZS190/212 Swap'],['beginners-guide.html',"Beginner's Guide"],['electrical-guide.html','Electrical Guide'],['buyers-guide.html',"Buyer's Guide"],['reference.html','Reference & Specs']];return `<nav class="bem-data-nav">${links.map(([href,label])=>`<a class="${label===active?'active':''}" href="${href}">${label}</a>`).join('')}</nav>`;}
+function bemError(el,e){el.innerHTML=`<div class="bem-alert"><strong>Could not load this page data.</strong><br>${bemEsc(e.message||e)}</div>`;}

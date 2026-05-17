@@ -1,0 +1,257 @@
+[
+  {
+    "id": "cdi-compatibility-matrix",
+    "title": "CDI Compatibility Matrix",
+    "category": "compatibility",
+    "summary": "Structured CDI compatibility guidance for clone and Honda-swap systems.",
+    "rows": [
+      {
+        "system": "AC CDI",
+        "compatible_with": [
+          "AC CDI stator/exciter source",
+          "matching pickup coil",
+          "AC CDI harness pinout"
+        ],
+        "known_issues": [
+          "Will not work correctly with systems requiring DC CDI power.",
+          "Pinouts vary between 4-pin, 5-pin, and 6-pin units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "system": "DC CDI",
+        "compatible_with": [
+          "battery/DC powered ignition systems",
+          "DC CDI harness power feed"
+        ],
+        "known_issues": [
+          "Requires stable DC power.",
+          "May fail or act dead if installed on AC CDI harness without proper wiring."
+        ],
+        "confidence": "research-based"
+      },
+      {
+        "system": "6-pin to 4-pin CDI conversion",
+        "compatible_with": [
+          "some clone harness conversions"
+        ],
+        "known_issues": [
+          "Wire location matters more than connector shape. Always verify function."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "tags": [
+      "cdi",
+      "compatibility",
+      "ac cdi",
+      "dc cdi",
+      "clone"
+    ]
+  },
+  {
+    "id": "regulator-rectifier-compatibility",
+    "title": "Regulator / Rectifier Compatibility",
+    "category": "compatibility",
+    "summary": "Regulator choice must match stator output style and desired AC/DC lighting/charging behavior.",
+    "rows": [
+      {
+        "system": "Half-wave charging",
+        "compatible_with": [
+          "basic AC CDI clone systems",
+          "simple battery charging with correct regulator/rectifier"
+        ],
+        "known_issues": [
+          "limited charging capacity",
+          "LED conversions may be unstable if wired incorrectly"
+        ],
+        "confidence": "high"
+      },
+      {
+        "system": "Full-wave charging",
+        "compatible_with": [
+          "floating-ground stators",
+          "full-wave regulator/rectifier",
+          "DC lighting conversions"
+        ],
+        "known_issues": [
+          "requires correct stator ground isolation and regulator wiring"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "tags": [
+      "regulator",
+      "rectifier",
+      "charging",
+      "half-wave",
+      "full-wave"
+    ]
+  },
+  {
+    "id": "ct70-clone-engine-swap-compatibility",
+    "title": "CT70 Clone Engine Swap Compatibility",
+    "category": "compatibility",
+    "summary": "Clone engine swaps involve wiring, charging, exhaust, gearing, and grounding\u2014not just engine fitment.",
+    "rows": [
+      {
+        "area": "Wiring",
+        "compatible_with": [
+          "adapter harness",
+          "no-cut harness method",
+          "proper CDI identification"
+        ],
+        "known_issues": [
+          "wrong CDI type",
+          "poor grounds",
+          "connector mismatch"
+        ],
+        "confidence": "high"
+      },
+      {
+        "area": "Charging",
+        "compatible_with": [
+          "matching stator/regulator/battery setup"
+        ],
+        "known_issues": [
+          "half-wave/full-wave confusion",
+          "weak stator output",
+          "LED load issues"
+        ],
+        "confidence": "high"
+      },
+      {
+        "area": "Mechanical",
+        "compatible_with": [
+          "horizontal clone engines with suitable mounts"
+        ],
+        "known_issues": [
+          "exhaust fitment",
+          "carb clearance",
+          "sprocket/gearing mismatch"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "tags": [
+      "ct70",
+      "clone swap",
+      "lifan",
+      "yx",
+      "zongshen",
+      "compatibility"
+    ]
+  },
+  {
+    "id": "stator-compatibility-matrix",
+    "title": "Stator Compatibility Matrix",
+    "category": "compatibility",
+    "summary": "Stator output style must match CDI, regulator, battery, and lighting goals. This table keeps the most common combinations straight.",
+    "rows": [
+      {
+        "stator_type": "Honda 6V points stator",
+        "compatible_with": [
+          "stock 6V points ignition",
+          "OEM-style lighting/charging"
+        ],
+        "known_issues": [
+          "not a direct CDI source",
+          "limited lighting output"
+        ],
+        "confidence": "high"
+      },
+      {
+        "stator_type": "Clone AC CDI half-wave",
+        "compatible_with": [
+          "AC CDI",
+          "simple regulator/rectifier",
+          "basic battery charging"
+        ],
+        "known_issues": [
+          "limited charging capacity",
+          "LED systems may be unstable if wired wrong"
+        ],
+        "confidence": "high"
+      },
+      {
+        "stator_type": "Floating-ground/full-wave stator",
+        "compatible_with": [
+          "full-wave regulator/rectifier",
+          "DC lighting conversions",
+          "stronger battery support"
+        ],
+        "known_issues": [
+          "must isolate stator ground correctly",
+          "wrong regulator causes failures"
+        ],
+        "confidence": "high"
+      },
+      {
+        "stator_type": "Unknown 5-wire clone stator",
+        "compatible_with": [
+          "must be identified before parts are matched"
+        ],
+        "known_issues": [
+          "wire colors and connectors may mislead you"
+        ],
+        "confidence": "research-based"
+      }
+    ],
+    "tags": [
+      "stator",
+      "charging",
+      "compatibility",
+      "half-wave",
+      "full-wave",
+      "clone"
+    ]
+  },
+  {
+    "id": "harness-compatibility-matrix",
+    "title": "Harness / Adapter Compatibility Matrix",
+    "category": "compatibility",
+    "summary": "Harness compatibility depends on function, not connector shape. This matrix supports no-cut swaps and clone conversions.",
+    "rows": [
+      {
+        "method": "Pre-made adapter harness",
+        "compatible_with": [
+          "CT70 clone CDI swaps",
+          "owners who want no-cut wiring"
+        ],
+        "known_issues": [
+          "still verify CDI type and ground path"
+        ],
+        "confidence": "high"
+      },
+      {
+        "method": "No-cut manual integration",
+        "compatible_with": [
+          "careful custom swaps",
+          "original harness preservation"
+        ],
+        "known_issues": [
+          "requires correct terminal mapping and insulation"
+        ],
+        "confidence": "high"
+      },
+      {
+        "method": "Full clone harness swap",
+        "compatible_with": [
+          "custom builds",
+          "non-restoration riders"
+        ],
+        "known_issues": [
+          "can reduce OEM serviceability and confuse future diagnosis"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "tags": [
+      "harness",
+      "adapter",
+      "no-cut",
+      "clone swap",
+      "compatibility"
+    ]
+  }
+]

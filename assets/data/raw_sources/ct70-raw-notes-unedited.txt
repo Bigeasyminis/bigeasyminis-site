@@ -1,0 +1,25 @@
+Big Easy Minis - Raw CT70 Knowledge Notes
+Unedited preservation document from today’s CT70 knowledge session.
+H model Bikes had a 1 piece footbrake lever because bikes had a clutch and where the rear brake lever would be on the left handle bar is now a clutch lever so the mechanism on the back of the bike that was attached to the foot brake lever that allowed the cable driven brake lever to work with the footbrake lever was not needed
+Gas Tank Identification: 1969–1971 K0 & HK0 Models used a white translucent plastic fuel tank with two outlets. Later bikes used painted steel tanks and different mounting brackets.
+Evolution of Forks and Headlight Ears: Early K0/HK0 bikes used grease-filled pogo forks. K1 introduced hydraulic forks and separate speedometer mounting.
+CT70 taillight evolution included the small early style, later square style, and turn signal-era brackets.
+CT70 seats evolved from double-diamond seats to ribbed seats and later bucket seats.
+Exhaust systems evolved from thin pea-shooter pipes to later larger spark arrester and black muffler styles.
+Honda CT70 candy paint used a silver base, translucent color layer, and clear coat.
+Speedometer housing styles changed from integrated bucket units to separate round gauges.
+Turn signal indicator brackets became common on later bikes.
+CT70 tire sizing remained mostly 4.00-10.
+Engine Identification: Original Honda engines used CT70E/CT70HE serials while aftermarket engines used modern castings and CDI systems.
+Cloud Silver engine restoration notes and OEM+ performance upgrade direction.
+6V Pure Restoration philosophy and 12V Restomod philosophy.
+K1 frame differences, structural refinements, and identification notes.
+Critical rust inspection areas including battery tray, steering neck, fuel tank cradle, and brake pivot areas.
+JIS fastener notes and Honda-specific hardware details.
+Torque specification and assembly guidance notes.
+Steering bearing upgrade recommendations and loose-ball restoration guidance.
+Brake shoe chamfering recommendations for drum brake smoothness.
+Chain tension should remain approximately 3/4 inch to 1 inch.
+Split-rim wheel alignment and valve stem orientation notes.
+Brake cam lubrication and sprocket lock-tab reminders.
+Swingarm bushing upgrade recommendations and chain guard alignment concerns.

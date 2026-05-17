@@ -1,0 +1,479 @@
+[
+  {
+    "id": "powdercoat-grounding-warning",
+    "title": "Powdercoat / Paint Grounding Warning",
+    "severity": "high",
+    "systems": [
+      "grounding",
+      "charging",
+      "ignition",
+      "lighting"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "fresh restoration",
+      "powdercoated frame",
+      "painted frame",
+      "clone swap",
+      "no spark",
+      "weak charging",
+      "dim lights"
+    ],
+    "warning": "Paint and powdercoat can insulate ground paths. Always clean ground contact points and verify continuity before chasing parts.",
+    "prevention": [
+      "Clean metal-to-metal ground points before assembly",
+      "Use star washers at critical ground locations",
+      "Run a dedicated ground lead when needed",
+      "Verify continuity with a meter before first start"
+    ],
+    "related_objects": [
+      "grounding",
+      "weak-charging",
+      "dim-lights",
+      "no-spark"
+    ]
+  },
+  {
+    "id": "brake-cam-seizure-warning",
+    "title": "Brake Cam Seizure Warning",
+    "severity": "high",
+    "systems": [
+      "brakes",
+      "workshop"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "brake sticking",
+      "rear brake service",
+      "wheel restoration",
+      "long-term storage"
+    ],
+    "warning": "Dry or corroded brake cams can stick and hold the rear brake on. Remove, clean, and lightly grease the cam during any brake service.",
+    "prevention": [
+      "Remove brake cam from hub before assembly",
+      "Clean corrosion and old grease completely",
+      "Apply a small amount of high-temp waterproof grease to the cam pivot only",
+      "Keep grease off brake shoes and drum surface"
+    ],
+    "related_objects": [
+      "brake-cam-lubrication",
+      "brake-sticking"
+    ]
+  },
+  {
+    "id": "clone-cdi-mismatch-warning",
+    "title": "Clone CDI Mismatch Warning",
+    "severity": "high",
+    "systems": [
+      "CDI",
+      "ignition",
+      "compatibility"
+    ],
+    "models": [
+      "Clone",
+      "CT70 Clone CDI Half-Wave"
+    ],
+    "trigger_context": [
+      "clone swap",
+      "no spark",
+      "incorrect CDI",
+      "new engine install"
+    ],
+    "warning": "AC CDI and DC CDI systems do not interchange without matching power source and wiring. Pin count alone is not enough to confirm compatibility.",
+    "prevention": [
+      "Identify AC vs DC CDI before replacing any parts",
+      "Verify stator exciter coil output type",
+      "Confirm pinout with a wiring diagram",
+      "Do not assume all 5-wire or 6-pin units are interchangeable"
+    ],
+    "related_objects": [
+      "cdi-compatibility-matrix",
+      "no-spark",
+      "clone-engine"
+    ]
+  },
+  {
+    "id": "led-charging-warning",
+    "title": "LED / Charging Compatibility Warning",
+    "severity": "medium",
+    "systems": [
+      "charging",
+      "lighting",
+      "compatibility"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "Clone"
+    ],
+    "trigger_context": [
+      "LED conversion",
+      "dim lights",
+      "weak charging",
+      "flasher issue"
+    ],
+    "warning": "LEDs reduce load on the system and can expose regulator instability, cause flashers to fail, or make charging appear weak when voltage is actually unregulated.",
+    "prevention": [
+      "Use an LED-compatible electronic flasher relay if converting turn signals",
+      "Verify regulator output voltage after LED conversion",
+      "Do not assume charging problems are caused by the LED conversion without testing first"
+    ],
+    "related_objects": [
+      "weak-charging",
+      "dim-lights",
+      "regulator-rectifier"
+    ]
+  },
+  {
+    "id": "wrong-year-parts-warning",
+    "title": "Wrong Year Parts Warning",
+    "severity": "high",
+    "systems": [
+      "compatibility",
+      "ignition",
+      "carburetor",
+      "wiring"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70"
+    ],
+    "trigger_context": [
+      "ordering parts",
+      "restoration",
+      "carb replacement",
+      "ignition replacement",
+      "wiring repair"
+    ],
+    "warning": "CT70 and Z50 parts are NOT universal across years. Carburetors, ignition components, wiring harnesses, and body parts changed significantly between model years.",
+    "prevention": [
+      "Always confirm your exact year and model before ordering",
+      "Use the VIN/frame number to identify your bike",
+      "Cross-reference with year-specific diagrams and compatibility tables",
+      "When in doubt, verify part numbers before purchasing"
+    ],
+    "related_objects": [
+      "vin",
+      "compatibility",
+      "ct70",
+      "z50"
+    ]
+  },
+  {
+    "id": "6v-12v-mixing-warning",
+    "title": "6V / 12V Component Mixing Warning",
+    "severity": "high",
+    "systems": [
+      "electrical",
+      "ignition",
+      "lighting",
+      "charging"
+    ],
+    "models": [
+      "CT70 K0",
+      "CT70 K1",
+      "Z50 K1"
+    ],
+    "trigger_context": [
+      "bulb replacement",
+      "battery replacement",
+      "coil replacement",
+      "clone swap",
+      "6V system"
+    ],
+    "warning": "Mixing 6V and 12V components will damage lights, overload components, or cause system failure. Early Honda mini bikes are 6V \u2014 not 12V.",
+    "prevention": [
+      "Confirm system voltage before ordering any electrical part",
+      "Replace all bulbs with correct voltage rating",
+      "If converting to 12V, replace all electrical components \u2014 do not mix"
+    ],
+    "related_objects": [
+      "6v-system",
+      "12v-system",
+      "ct70-k0",
+      "z50-k1"
+    ]
+  },
+  {
+    "id": "battery-acid-warning",
+    "title": "Battery / Acid Handling Warning",
+    "severity": "medium",
+    "systems": [
+      "battery",
+      "charging",
+      "restoration"
+    ],
+    "models": [
+      "CT70",
+      "Z50 K1",
+      "Clone"
+    ],
+    "trigger_context": [
+      "battery replacement",
+      "charging system",
+      "battery-equipped build"
+    ],
+    "warning": "Old or leaking batteries can damage frames, paint, and electrical components. Always inspect the battery area on any long-stored bike.",
+    "prevention": [
+      "Inspect battery tray and cable terminals for acid damage on any stored bike",
+      "Replace old or swollen batteries before first start",
+      "Use correct battery size for the year and system voltage",
+      "Keep vent tubes clear on conventional batteries"
+    ],
+    "related_objects": [
+      "weak-charging",
+      "6v-system",
+      "12v-system"
+    ]
+  },
+  {
+    "id": "points-gap-warning",
+    "title": "Points Gap / Ignition Timing Warning",
+    "severity": "medium",
+    "systems": [
+      "ignition",
+      "points"
+    ],
+    "models": [
+      "CT70 K0",
+      "CT70 K1",
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2"
+    ],
+    "trigger_context": [
+      "no spark",
+      "points ignition",
+      "tune-up",
+      "restoration",
+      "timing"
+    ],
+    "warning": "Incorrect points gap causes no spark or poor timing. Points gap must be set correctly before timing can be adjusted.",
+    "prevention": [
+      "Set points gap to spec before checking timing",
+      "Clean contact faces \u2014 do not file unless pitted",
+      "Verify gap with a feeler gauge",
+      "Check gap after any flywheel removal or points plate service"
+    ],
+    "related_objects": [
+      "points-ignition",
+      "no-spark",
+      "ct70-k0",
+      "z50-early"
+    ]
+  },
+  {
+    "id": "clone-ground-wire-warning",
+    "title": "Clone Engine Ground Wire Warning",
+    "severity": "high",
+    "systems": [
+      "grounding",
+      "ignition",
+      "charging"
+    ],
+    "models": [
+      "Clone"
+    ],
+    "trigger_context": [
+      "clone swap",
+      "no spark",
+      "weak charging",
+      "new engine install"
+    ],
+    "warning": "Clone engines must have a solid dedicated ground wire from the engine case to the frame. The engine mount bolts alone are often not sufficient for a reliable ground.",
+    "prevention": [
+      "Install a dedicated ground wire from engine case to frame",
+      "Use a ring terminal bolted to a clean bare-metal frame point",
+      "Verify continuity from engine case to battery negative",
+      "Do not rely on motor mount bolts as your only ground path"
+    ],
+    "related_objects": [
+      "grounding",
+      "no-spark",
+      "powdercoat-grounding-warning",
+      "clone-engine"
+    ]
+  },
+  {
+    "id": "split-rim-warning",
+    "title": "Split Rim Assembly Warning",
+    "severity": "high",
+    "systems": [
+      "wheels",
+      "workshop",
+      "safety"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "tire change",
+      "wheel restoration",
+      "split rim",
+      "tube replacement"
+    ],
+    "warning": "Split rims must be fully deflated before disassembly. Attempting to remove the rim halves under pressure is dangerous.",
+    "prevention": [
+      "Always fully deflate the tube before splitting the rim",
+      "Align the valve stem with the valve slot in the rim half during assembly",
+      "Verify both halves are fully seated and fasteners are torqued before inflating",
+      "Do not over-inflate \u2014 most mini bike tires require low pressures"
+    ],
+    "related_objects": [
+      "split-rim-alignment",
+      "workshop"
+    ]
+  },
+  {
+    "id": "carburetor-year-warning",
+    "title": "Carburetor Year Compatibility Warning",
+    "severity": "high",
+    "systems": [
+      "carburetor",
+      "compatibility",
+      "fuel"
+    ],
+    "models": [
+      "CT70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "carb replacement",
+      "no start",
+      "rich",
+      "lean",
+      "wrong carb"
+    ],
+    "warning": "CT70 carburetors are NOT interchangeable across all years. Jet sizes, needle profiles, and mounting styles changed. A carb from the wrong year will run poorly or not at all.",
+    "prevention": [
+      "Identify your exact model year before ordering a carburetor",
+      "Use the frame number or VIN to confirm year",
+      "Cross-reference carb part numbers with year-specific charts",
+      "Clone carbs are a separate spec \u2014 do not mix with Honda OEM"
+    ],
+    "related_objects": [
+      "wrong-year-parts-warning",
+      "vin",
+      "ct70",
+      "compatibility"
+    ]
+  },
+  {
+    "id": "stator-output-test-warning",
+    "title": "Stator Output Testing Warning",
+    "severity": "medium",
+    "systems": [
+      "charging",
+      "stator",
+      "ignition"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "weak charging",
+      "no spark",
+      "stator replacement",
+      "charging test"
+    ],
+    "warning": "Do not replace a stator without testing output first. Many charging problems are caused by bad grounds or regulator failure \u2014 not stator failure.",
+    "prevention": [
+      "Test stator AC output before condemning it",
+      "Test regulator/rectifier before replacing stator",
+      "Always check ground continuity first",
+      "A weak reading at the battery does not always mean a weak stator"
+    ],
+    "related_objects": [
+      "weak-charging",
+      "stator",
+      "regulator-rectifier",
+      "grounding"
+    ]
+  },
+  {
+    "id": "fuel-petcock-warning",
+    "title": "Fuel Petcock / Tank Warning",
+    "severity": "medium",
+    "systems": [
+      "fuel",
+      "carburetor",
+      "workshop"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "fuel leak",
+      "no fuel",
+      "restoration",
+      "long storage"
+    ],
+    "warning": "Old petcocks and tank seals dry out and leak or stick closed. Always service the petcock on any long-stored bike before starting.",
+    "prevention": [
+      "Inspect petcock rubber seals on any stored bike",
+      "Flush the tank before first start after storage",
+      "Check for pinhole rust in the tank",
+      "Do not run old varnished fuel through a clean carb"
+    ],
+    "related_objects": [
+      "workshop",
+      "restoration",
+      "carburetor-year-warning"
+    ]
+  },
+  {
+    "id": "coil-resistance-warning",
+    "title": "Ignition Coil Resistance Testing Warning",
+    "severity": "medium",
+    "systems": [
+      "ignition",
+      "coil",
+      "no spark"
+    ],
+    "models": [
+      "CT70",
+      "Z50",
+      "ATC70",
+      "Clone"
+    ],
+    "trigger_context": [
+      "no spark",
+      "weak spark",
+      "coil replacement",
+      "coil test"
+    ],
+    "warning": "Ignition coil resistance specs vary between Honda and clone systems. A clone coil may test differently than Honda specs \u2014 compare against known-good values for your system type.",
+    "prevention": [
+      "Use system-appropriate resistance specifications when testing",
+      "Test primary and secondary resistance separately",
+      "An out-of-spec coil does not always cause complete no-spark \u2014 verify other components first",
+      "Keep a record of your coil test readings for reference"
+    ],
+    "related_objects": [
+      "no-spark",
+      "cdi",
+      "ignition-coil",
+      "clone-cdi-mismatch-warning"
+    ]
+  }
+]

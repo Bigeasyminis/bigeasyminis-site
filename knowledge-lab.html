@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Big Easy Minis Knowledge Lab</title>
+  <meta name="description" content="Explore the Big Easy Minis structured knowledge base — browse and search all technical data for CT70, Z50, ATC70, and clone mini bikes in one place."><meta name="description" content="Explore the Big Easy Minis structured knowledge base — browse and search all technical data for CT70, Z50, ATC70, and clone mini bikes in one place.">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+    body{padding:20px;max-width:1200px;margin:auto}.bem-lab-header{border:1px solid #333;padding:18px;border-radius:14px;margin-bottom:18px}.bem-lab-grid{display:grid;grid-template-columns:280px 1fr;gap:18px}.bem-lab-card{border:1px solid #333;border-radius:12px;padding:14px;margin-bottom:12px;background:rgba(255,255,255,.04)}.bem-lab-search{width:100%;font-size:18px;padding:12px;border-radius:10px}.bem-pill{display:inline-block;border:1px solid #777;border-radius:999px;padding:3px 8px;margin:2px;font-size:12px}.bem-result-title{font-size:20px;font-weight:700;margin-bottom:6px}.bem-muted{opacity:.75}.bem-filter button{display:block;width:100%;margin:4px 0;padding:8px;border-radius:8px}.bem-detail pre{white-space:pre-wrap}.bem-section-title{font-size:24px;margin:18px 0 8px}@media(max-width:800px){.bem-lab-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="bem-lab-header">
+    <h1>Big Easy Minis Knowledge Lab</h1>
+    <p>This is the first JSON-driven knowledge/search layer. It reads structured data from <code>assets/data/</code> without removing the current V97 site.</p>
+    <p><a href="index.html">Back to main site</a></p>
+  </div>
+  <div class="bem-lab-grid">
+    <aside class="bem-lab-card">
+      <h2>Search</h2>
+      <input id="bemSearch" class="bem-lab-search" placeholder="Try: no spark, brake sticking, Lifan charging, CT70 K0..." />
+      <h3>Type Filters</h3>
+      <div id="bemFilters" class="bem-filter"></div>
+      <h3>Data Loaded</h3>
+      <div id="bemStats" class="bem-muted"></div>
+    </aside>
+    <main>
+      <div id="bemResults"></div>
+      <div id="bemDetail" class="bem-detail"></div>
+    </main>
+  </div>
+<script src="assets/js/04-knowledge-lab.js"></script>
+</body>
+</html>

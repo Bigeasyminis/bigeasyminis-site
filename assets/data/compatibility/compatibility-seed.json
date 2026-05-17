@@ -1,0 +1,124 @@
+[
+  {
+    "id": "cdi-compatibility",
+    "part_or_system": "CDI compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ct70-k0-1969-1971-complete-wiring",
+      "z50a-early-models-1968-1969-wiring",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao",
+      "xr50r-xr70r-ignition-system-2000-2003",
+      "stock-6v-points-ignition-how-it-works",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-full-wave-how-to-identify-wire",
+      "japan-inner-rotor-kit-kitaco-wiring",
+      "cdi-pin-conversions-6-pin-to-4-pin"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "stator-compatibility",
+    "part_or_system": "Stator compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-full-wave-how-to-identify-wire",
+      "japan-inner-rotor-kit-kitaco-wiring",
+      "cdi-pin-conversions-6-pin-to-4-pin",
+      "regulator-rectifier-what-it-does-why-voltage-control-matters"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "regulator-rectifier-compatibility",
+    "part_or_system": "Regulator/rectifier compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "regulator-rectifier-what-it-does-why-voltage-control-matters"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "carb-compatibility",
+    "part_or_system": "Carb compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "engine-swap-compatibility",
+    "part_or_system": "Engine swap compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao",
+      "xr50r-xr70r-ignition-system-2000-2003",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-full-wave-how-to-identify-wire",
+      "regulator-rectifier-what-it-does-why-voltage-control-matters",
+      "clone-swap-speedometer-wiring-map"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "speedometer-wiring-compatibility",
+    "part_or_system": "Speedometer wiring compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "grounds-the-1-rule-of-motorcycle-wiring",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  },
+  {
+    "id": "adapter-harness-compatibility",
+    "part_or_system": "Adapter harness compatibility",
+    "status": "seeded-needs-expansion",
+    "known_compatible": [],
+    "known_incompatible": [],
+    "install_notes": "Seeded placeholder for structured compatibility database.",
+    "related_guides": [
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "clone-swap-speedometer-wiring-map",
+      "pre-made-adapter-harness-the-easiest-no-cut-option",
+      "the-no-cut-method-connect-without-cutting-your-harness",
+      "build-your-own-harness-integration-no-patch-harness-needed",
+      "non-insulated-butt-connectors-where-to-buy-pricing",
+      "connectors-parts-recommended-sources"
+    ],
+    "confidence_level": "unconfirmed-placeholder"
+  }
+]

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Technical Assistant | Big Easy Minis</title>
+  <meta name="description" content="Ask the Big Easy Minis smart assistant about wiring, ignition, charging, and clone swaps — instant answers from the CT70, Z50, and clone mini bike knowledge base.">
+  <link rel="stylesheet" href="assets/css/data-tools.css">
+  <link rel="stylesheet" href="assets/css/assistant.css">
+</head>
+<body class="bem-data-page">
+<main class="bem-data-wrap">
+
+  <header class="bem-data-top">
+    <div>
+      <h1>Technical Assistant</h1>
+      <p>Ask a question about your CT70, Z50, ATC70, or clone bike. Powered by the Big Easy Minis knowledge base.</p>
+    </div>
+    <div class="bem-build-badge">PASS 10</div>
+  </header>
+
+  <div id="nav"></div>
+
+  <section class="assistant-wrap">
+
+    <div class="assistant-thread" id="assistant-thread">
+      <div class="assistant-msg assistant-msg-assistant">
+        <div class="assistant-answer">
+          <h3>Hello — what can I help you with?</h3>
+          <p>Ask me about no spark, charging problems, brake issues, clone swaps, wiring, or model identification. I'll pull the answer from the Big Easy Minis knowledge base.</p>
+          <p class="assistant-hint">Try one of these to get started:</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="assistant-suggestions" id="assistant-suggestions"></div>
+
+    <div class="assistant-input-row">
+      <input
+        id="assistant-input"
+        class="bem-input assistant-input"
+        type="text"
+        placeholder="Ask a question — e.g. no spark, brake sticking, clone CDI, Z50 battery year..."
+        autocomplete="off"
+      >
+      <button id="assistant-send" class="bem-btn assistant-send-btn">Ask</button>
+    </div>
+
+  </section>
+
+</main>
+<script src="assets/js/05-data-tools.js"></script>
+<script src="assets/js/13-assistant.js"></script>
+</body>
+</html>

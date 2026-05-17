@@ -1,0 +1,504 @@
+[
+  {
+    "id": "ct70-translucent-tank-k0-hk0",
+    "title": "CT70 K0/HK0 Translucent Plastic Fuel Tank",
+    "category": "restoration reference",
+    "summary": "1969\u20131971 K0 and HK0 models used a white translucent plastic fuel tank with two outlets. Later CT70s used painted steel tanks and different mounting brackets.",
+    "models": [
+      "CT70 K0",
+      "CT70 HK0"
+    ],
+    "years": [
+      "1969",
+      "1970",
+      "1971"
+    ],
+    "systems": [
+      "fuel",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "k0",
+      "hk0",
+      "tank",
+      "fuel tank",
+      "restoration",
+      "identification"
+    ]
+  },
+  {
+    "id": "ct70-forks-evolution",
+    "title": "CT70 Fork & Headlight Ear Evolution",
+    "category": "identification reference",
+    "summary": "Early K0/HK0 bikes used grease-filled pogo forks. K1 introduced hydraulic forks and separate speedometer mounting.",
+    "models": [
+      "CT70 K0",
+      "CT70 HK0",
+      "CT70 K1",
+      "CT70 HK1"
+    ],
+    "systems": [
+      "forks",
+      "front suspension",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "forks",
+      "pogo forks",
+      "hydraulic forks",
+      "headlight ears"
+    ]
+  },
+  {
+    "id": "ct70-seat-evolution",
+    "title": "CT70 Seat Evolution",
+    "category": "identification reference",
+    "summary": "CT70 seats evolved from early double-diamond seats to ribbed seats and later bucket-style seats.",
+    "models": [
+      "CT70"
+    ],
+    "systems": [
+      "seat",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "seat",
+      "double diamond",
+      "ribbed seat",
+      "bucket seat"
+    ]
+  },
+  {
+    "id": "ct70-taillight-evolution",
+    "title": "CT70 Taillight Evolution",
+    "category": "identification reference",
+    "summary": "CT70 taillights evolved from the small early style to later square styles and turn-signal-era brackets.",
+    "models": [
+      "CT70"
+    ],
+    "systems": [
+      "lighting",
+      "taillight",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "taillight",
+      "lighting",
+      "turn signals"
+    ]
+  },
+  {
+    "id": "ct70-candy-paint-system",
+    "title": "Honda CT70 Candy Paint Layering",
+    "category": "restoration reference",
+    "summary": "Honda CT70 candy paint used a silver base, translucent color layer, and clear coat.",
+    "models": [
+      "CT70"
+    ],
+    "systems": [
+      "paint",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "paint",
+      "candy paint",
+      "silver base",
+      "restoration"
+    ]
+  },
+  {
+    "id": "ct70-rust-inspection-areas",
+    "title": "Critical CT70 Rust Inspection Areas",
+    "category": "inspection reference",
+    "summary": "Critical CT70 rust areas include the battery tray, steering neck, fuel tank cradle, and brake pivot areas.",
+    "models": [
+      "CT70"
+    ],
+    "systems": [
+      "chassis",
+      "restoration",
+      "inspection"
+    ],
+    "symptoms": [
+      "rust damage",
+      "frame corrosion"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70",
+      "rust",
+      "battery tray",
+      "steering neck",
+      "fuel tank cradle",
+      "brake pivot"
+    ]
+  },
+  {
+    "id": "ct70-h-model-footbrake-lever",
+    "title": "CT70H One-Piece Footbrake Lever Explanation",
+    "category": "identification reference",
+    "summary": "H-model bikes used a one-piece footbrake lever because the left handlebar brake lever position was used by the clutch lever, eliminating the need for the rear hand-brake linkage mechanism used on non-H models.",
+    "models": [
+      "CT70H",
+      "CT70 HK0",
+      "CT70 HK1"
+    ],
+    "systems": [
+      "brakes",
+      "clutch",
+      "identification"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx",
+    "tags": [
+      "ct70h",
+      "hk0",
+      "hk1",
+      "footbrake",
+      "clutch",
+      "rear brake"
+    ]
+  },
+  {
+    "id": "z50-frame-eras",
+    "title": "Z50 Frame Eras \u2014 Hardtail vs Softail",
+    "category": "identification reference",
+    "summary": "US Z50s fall into two distinct frame generations. K0 through K2 (1968\u20131971) are hardtail frames with no rear suspension. K3 and later (1972\u20131978) are softail frames with a rear swingarm and shock absorber. This is one of the most visible and important identification points on any Z50.",
+    "models": [
+      "Z50 K0",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "years": [
+      "1968",
+      "1969",
+      "1970",
+      "1971",
+      "1972",
+      "1973",
+      "1974",
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "systems": [
+      "chassis",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis confirmed Z50 facts",
+    "tags": [
+      "z50",
+      "frame",
+      "hardtail",
+      "softail",
+      "rear suspension",
+      "k0",
+      "k1",
+      "k2",
+      "k3",
+      "identification"
+    ]
+  },
+  {
+    "id": "z50-electrical-system-evolution",
+    "title": "Z50 Electrical System Evolution by Year",
+    "category": "restoration reference",
+    "summary": "The Z50 electrical system changed significantly across generations. The K0 Early (1968\u20131969) is the simplest: AC magneto only, no rectifier, no battery, no CDI. The K1 (1969) is the only US Z50 with a factory battery and rectifier. The K2 (1970\u20131971) dropped the battery and returned to pure AC magneto. The K3 and later softail (1972\u20131978) continued with pure AC magneto \u2014 no rectifier, no battery, simple ON/OFF switch only.",
+    "models": [
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "years": [
+      "1968",
+      "1969",
+      "1970",
+      "1971",
+      "1972",
+      "1973",
+      "1974",
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "systems": [
+      "electrical",
+      "charging",
+      "ignition",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis confirmed Z50 facts",
+    "tags": [
+      "z50",
+      "electrical",
+      "magneto",
+      "battery",
+      "rectifier",
+      "k0",
+      "k1",
+      "k2",
+      "k3",
+      "ac magneto",
+      "restoration"
+    ]
+  },
+  {
+    "id": "z50-k1-battery-unique-fact",
+    "title": "Z50 K1 \u2014 The Only US Z50 With a Factory Battery",
+    "category": "restoration reference",
+    "summary": "The 1969 Z50 K1 is the only US-market Z50 that ever came with a factory battery and rectifier. No other US Z50 before or after had one from the factory. This is a critical fact for restoration: if a non-K1 Z50 has a battery tray or rectifier added, it is a modification, not a factory feature. The K1 battery circuit powers a taillight and headlight through a regulated DC path.",
+    "models": [
+      "Z50 K1"
+    ],
+    "years": [
+      "1969"
+    ],
+    "systems": [
+      "electrical",
+      "charging",
+      "battery",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis confirmed Z50 facts",
+    "tags": [
+      "z50",
+      "k1",
+      "battery",
+      "rectifier",
+      "factory battery",
+      "restoration",
+      "identification",
+      "numbers matching"
+    ]
+  },
+  {
+    "id": "z50-no-speedometer-fact",
+    "title": "Z50 \u2014 No US Model Ever Had a Factory Speedometer",
+    "category": "identification reference",
+    "summary": "No US-market Z50 ever came with a factory speedometer. There is no speedometer lamp circuit on any US Z50 wiring diagram. A speedometer on a US Z50 is always an aftermarket addition. This is a common restoration accuracy mistake \u2014 non-US market bikes sometimes had speedometers, which leads to confusion when sourcing parts or judging a restoration's correctness.",
+    "models": [
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "years": [
+      "1968",
+      "1969",
+      "1970",
+      "1971",
+      "1972",
+      "1973",
+      "1974",
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "systems": [
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis confirmed Z50 facts",
+    "tags": [
+      "z50",
+      "speedometer",
+      "identification",
+      "restoration",
+      "numbers matching",
+      "no speedometer"
+    ]
+  },
+  {
+    "id": "z50-fuel-tank-identification",
+    "title": "Z50 Fuel Tank \u2014 Identification and Restoration Notes",
+    "category": "restoration reference",
+    "summary": "Z50 fuel tanks are small, rounded, and mounted low on the frame compared to the CT70. Early hardtail-era (K0\u2013K2) tanks differ in mounting and petcock location from the later softail-era (K3+) tanks. Tanks are prone to rust internally and should be inspected with a flashlight before purchase. OEM tank liners were not used from the factory \u2014 interior rust treatment is a modern restoration addition.",
+    "models": [
+      "Z50 K0",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "years": [
+      "1968",
+      "1969",
+      "1970",
+      "1971",
+      "1972",
+      "1973",
+      "1974",
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "systems": [
+      "fuel",
+      "restoration",
+      "identification"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis Z50 restoration knowledge",
+    "tags": [
+      "z50",
+      "fuel tank",
+      "tank",
+      "rust",
+      "petcock",
+      "restoration",
+      "identification",
+      "hardtail",
+      "softail"
+    ]
+  },
+  {
+    "id": "z50-paint-colors-by-era",
+    "title": "Z50 Paint Colors and Identification by Era",
+    "category": "restoration reference",
+    "summary": "Z50 paint changed across the model run. Early bikes used bright, distinctive colors \u2014 red and yellow were common. Later softail-era bikes introduced additional color options. Honda used a candy-style layered paint system on some variants, similar to the CT70. For a numbers-matching restoration, the frame serial number and color codes on the original title or documentation are the most reliable reference. Repainted bikes are extremely common \u2014 original paint Z50s command a premium.",
+    "models": [
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "systems": [
+      "paint",
+      "restoration",
+      "identification"
+    ],
+    "verification_level": "medium confidence",
+    "source": "BigEasyMinis Z50 restoration knowledge",
+    "tags": [
+      "z50",
+      "paint",
+      "color",
+      "candy paint",
+      "restoration",
+      "numbers matching",
+      "identification"
+    ]
+  },
+  {
+    "id": "z50-seat-identification",
+    "title": "Z50 Seat Identification by Era",
+    "category": "identification reference",
+    "summary": "Z50 seats are model-year specific and not interchangeable between hardtail and softail frames \u2014 the mounting points differ. Early K0\u2013K2 hardtail seats have a flat underside to match the rigid frame. K3+ softail seats have a different hinge or bracket system to accommodate the rear suspension. Seat covers crack with age and reproductions are widely available, but pan condition and mounting hardware are the key restoration factors.",
+    "models": [
+      "Z50 K0",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "systems": [
+      "seat",
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis Z50 restoration knowledge",
+    "tags": [
+      "z50",
+      "seat",
+      "hardtail",
+      "softail",
+      "restoration",
+      "identification",
+      "seat cover",
+      "seat pan"
+    ]
+  },
+  {
+    "id": "z50-rust-inspection-areas",
+    "title": "Critical Z50 Rust Inspection Areas",
+    "category": "inspection reference",
+    "summary": "Key Z50 rust inspection points: (1) Frame backbone and steering neck \u2014 common on stored bikes. (2) Swingarm pivot area on K3+ softails \u2014 hidden rust weakens the joint. (3) Fuel tank interior \u2014 inspect with a flashlight; surface rust is treatable, through-rust is not. (4) Engine case mating surfaces \u2014 not rust but corrosion from dissimilar metals. (5) Wheel rims \u2014 early bikes had chrome rims that pit badly. Address rust before beginning any cosmetic restoration work.",
+    "models": [
+      "Z50 K0",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "systems": [
+      "chassis",
+      "restoration",
+      "inspection"
+    ],
+    "symptoms": [
+      "rust damage",
+      "frame corrosion",
+      "hidden rust"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis Z50 restoration knowledge",
+    "tags": [
+      "z50",
+      "rust",
+      "inspection",
+      "frame",
+      "steering neck",
+      "swingarm",
+      "fuel tank",
+      "restoration"
+    ]
+  },
+  {
+    "id": "z50-numbers-matching-guide",
+    "title": "Z50 Numbers Matching \u2014 What to Check",
+    "category": "restoration reference",
+    "summary": "For a numbers-matching Z50 restoration: (1) Frame serial is stamped on the steering neck \u2014 cross-reference with the title. (2) Engine serial is stamped on the left crankcase \u2014 should match the documented model year. (3) Color codes should match the model year's known production colors. (4) Key date-code items: carburetor, magneto, and CDI (on later models) often have date stamps indicating manufacture date, which should precede the bike's build date. Mismatched engines are common after 50+ years \u2014 document what you have honestly.",
+    "models": [
+      "Z50 Early",
+      "Z50 K1",
+      "Z50 K2",
+      "Z50 K3"
+    ],
+    "systems": [
+      "identification",
+      "restoration"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis Z50 restoration knowledge",
+    "tags": [
+      "z50",
+      "numbers matching",
+      "frame serial",
+      "engine serial",
+      "restoration",
+      "identification",
+      "date codes"
+    ]
+  }
+]

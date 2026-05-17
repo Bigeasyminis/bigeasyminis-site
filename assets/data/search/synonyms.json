@@ -1,0 +1,288 @@
+[
+  {
+    "term": "no spark",
+    "aliases": [
+      "won't fire",
+      "no fire",
+      "no ignition",
+      "no spark at plug",
+      "bike won't start",
+      "dead ignition",
+      "coil no spark",
+      "no spark after clone swap"
+    ]
+  },
+  {
+    "term": "weak spark",
+    "aliases": [
+      "orange spark",
+      "intermittent spark",
+      "cuts out",
+      "misses",
+      "weak ignition",
+      "poor spark",
+      "faint spark"
+    ]
+  },
+  {
+    "term": "weak charging",
+    "aliases": [
+      "battery not charging",
+      "battery keeps dying",
+      "won't stay charged",
+      "low voltage",
+      "charging issue",
+      "no charge",
+      "not charging",
+      "battery draining"
+    ]
+  },
+  {
+    "term": "dim lights",
+    "aliases": [
+      "lights dim",
+      "weak headlight",
+      "headlight dim",
+      "tail light dim",
+      "lights flicker",
+      "light flicker",
+      "dark headlight"
+    ]
+  },
+  {
+    "term": "grounding",
+    "aliases": [
+      "bad ground",
+      "poor ground",
+      "powdercoat ground",
+      "paint ground",
+      "frame ground",
+      "ground issue",
+      "ground problem",
+      "missing ground"
+    ]
+  },
+  {
+    "term": "brake sticking",
+    "aliases": [
+      "rear brake stuck",
+      "brake locked",
+      "dragging brake",
+      "brake cam seized",
+      "brake stays on",
+      "sticky brake",
+      "brake won't release"
+    ]
+  },
+  {
+    "term": "clone engine",
+    "aliases": [
+      "pit bike motor",
+      "chinese motor",
+      "lifan",
+      "yx",
+      "zongshen",
+      "horizontal engine",
+      "daytona",
+      "taotao",
+      "clone motor",
+      "chinese engine"
+    ]
+  },
+  {
+    "term": "half-wave",
+    "aliases": [
+      "half wave",
+      "halfwave",
+      "single phase charging",
+      "ac charging",
+      "half wave cdi",
+      "half-wave system"
+    ]
+  },
+  {
+    "term": "full-wave",
+    "aliases": [
+      "full wave",
+      "fullwave",
+      "dc charging",
+      "floating ground",
+      "full wave charging"
+    ]
+  },
+  {
+    "term": "cdi",
+    "aliases": [
+      "ignition box",
+      "black box",
+      "spark box",
+      "module",
+      "cdi unit",
+      "ignition module"
+    ]
+  },
+  {
+    "term": "stator",
+    "aliases": [
+      "magneto",
+      "charging coil",
+      "exciter coil",
+      "generator",
+      "stator coil",
+      "magneto coil"
+    ]
+  },
+  {
+    "term": "regulator",
+    "aliases": [
+      "rectifier",
+      "reg rec",
+      "regulator rectifier",
+      "voltage regulator",
+      "reg/rec",
+      "charging regulator"
+    ]
+  },
+  {
+    "term": "ct70",
+    "aliases": [
+      "trail 70",
+      "honda 70",
+      "mini trail",
+      "ct 70",
+      "honda ct70",
+      "trail70"
+    ]
+  },
+  {
+    "term": "z50",
+    "aliases": [
+      "mini trail 50",
+      "z 50",
+      "monkey bike",
+      "honda z50",
+      "z50a"
+    ]
+  },
+  {
+    "term": "atc70",
+    "aliases": [
+      "atc 70",
+      "three wheeler",
+      "honda atc",
+      "honda three wheeler"
+    ]
+  },
+  {
+    "term": "restoration",
+    "aliases": [
+      "restore",
+      "factory correct",
+      "oem",
+      "concours",
+      "original",
+      "stock restoration",
+      "numbers matching"
+    ]
+  },
+  {
+    "term": "compatibility",
+    "aliases": [
+      "fit",
+      "fits",
+      "work with",
+      "interchange",
+      "swap",
+      "compatible",
+      "will it fit",
+      "does it fit"
+    ]
+  },
+  {
+    "term": "points",
+    "aliases": [
+      "breaker points",
+      "contact points",
+      "points ignition",
+      "points system",
+      "ignition points"
+    ]
+  },
+  {
+    "term": "carburetor",
+    "aliases": [
+      "carb",
+      "carby",
+      "carburettor",
+      "keihin",
+      "mikuni",
+      "fuel system",
+      "jetting"
+    ]
+  },
+  {
+    "term": "no start",
+    "aliases": [
+      "won't start",
+      "wont start",
+      "bike won't start",
+      "does not start",
+      "hard to start",
+      "hard starting",
+      "kick won't fire"
+    ]
+  },
+  {
+    "term": "6 volt",
+    "aliases": [
+      "6v",
+      "six volt",
+      "6 volt system",
+      "6v system",
+      "6v bike",
+      "early honda electrical"
+    ]
+  },
+  {
+    "term": "12 volt",
+    "aliases": [
+      "12v",
+      "twelve volt",
+      "12 volt system",
+      "12v system",
+      "12v clone",
+      "modern electrical"
+    ]
+  },
+  {
+    "term": "pickup coil",
+    "aliases": [
+      "pulse generator",
+      "trigger coil",
+      "sensor coil",
+      "timing coil",
+      "pulser coil"
+    ]
+  },
+  {
+    "term": "valve",
+    "aliases": [
+      "valve clearance",
+      "valve adjustment",
+      "rocker",
+      "tappet",
+      "valve gap",
+      "valve timing"
+    ]
+  },
+  {
+    "term": "compression",
+    "aliases": [
+      "low compression",
+      "compression test",
+      "psi",
+      "compression check",
+      "no compression"
+    ]
+  }
+]

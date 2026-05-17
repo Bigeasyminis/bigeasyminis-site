@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cdi",
+    "term": "CDI",
+    "aliases": [
+      "ignition box",
+      "spark box",
+      "module"
+    ],
+    "simple": "A CDI is the ignition box that controls spark on most clone engines and many converted bikes.",
+    "technical": "Capacitor discharge ignition stores energy and releases it through the ignition coil based on trigger input from the pickup coil.",
+    "related": [
+      "no-spark",
+      "weak-spark",
+      "cdi-compatibility-matrix"
+    ]
+  },
+  {
+    "id": "stator",
+    "term": "Stator",
+    "aliases": [
+      "magneto",
+      "generator",
+      "charging coil",
+      "exciter coil"
+    ],
+    "simple": "The stator makes electrical power while the engine spins.",
+    "technical": "The stator contains coils that create AC voltage for ignition, lighting, charging, or a combination depending on design.",
+    "related": [
+      "weak-charging",
+      "dim-lights",
+      "no-spark"
+    ]
+  },
+  {
+    "id": "half-wave-charging",
+    "term": "Half-Wave Charging",
+    "aliases": [
+      "half wave",
+      "halfwave"
+    ],
+    "simple": "A half-wave system uses only part of the stator output for charging or DC power.",
+    "technical": "One side of the AC waveform is rectified; many clone and simple systems use this approach with limitations.",
+    "related": [
+      "regulator-rectifier-compatibility",
+      "weak-charging",
+      "clone-halfwave"
+    ]
+  },
+  {
+    "id": "full-wave-charging",
+    "term": "Full-Wave Charging",
+    "aliases": [
+      "full wave",
+      "fullwave",
+      "floating ground"
+    ],
+    "simple": "A full-wave system uses more of the stator output for DC charging.",
+    "technical": "Full-wave systems typically require an isolated/floating stator output and matching regulator/rectifier.",
+    "related": [
+      "weak-charging",
+      "regulator-rectifier-compatibility"
+    ]
+  },
+  {
+    "id": "ground",
+    "term": "Ground",
+    "aliases": [
+      "earth",
+      "frame ground",
+      "engine ground"
+    ],
+    "simple": "Ground is the return path for electricity. Bad grounds cause strange problems.",
+    "technical": "A poor ground creates voltage drop and unstable current paths that can affect ignition, charging, and lighting.",
+    "related": [
+      "grounding",
+      "powdercoat-grounding-warning",
+      "no-spark",
+      "weak-charging"
+    ]
+  },
+  {
+    "id": "jis-fasteners",
+    "term": "JIS Fasteners",
+    "aliases": [
+      "Japanese screws",
+      "Honda screws"
+    ],
+    "simple": "Honda used Japanese Industrial Standard fasteners; using the wrong driver can damage screw heads.",
+    "technical": "JIS screw profiles differ from common Phillips. Correct tooling reduces cam-out and preserves original hardware.",
+    "related": [
+      "restoration",
+      "workshop"
+    ]
+  },
+  {
+    "id": "points-ignition",
+    "term": "Points Ignition",
+    "aliases": [
+      "breaker points",
+      "contact points",
+      "points system"
+    ],
+    "simple": "An older ignition system using physical contact points to trigger spark. Used on early CT70 K0 and Z50 models.",
+    "technical": "Points open and close to interrupt current through the ignition coil primary, inducing a high-voltage spark. Requires regular gap adjustment.",
+    "related": [
+      "no-spark",
+      "ct70-k0",
+      "z50-early"
+    ]
+  },
+  {
+    "id": "pickup-coil",
+    "term": "Pickup Coil",
+    "aliases": [
+      "pulse generator",
+      "trigger coil",
+      "sensor coil"
+    ],
+    "simple": "The pickup coil tells the CDI when to fire by sensing the flywheel magnet.",
+    "technical": "A reluctor-type sensor that generates a voltage pulse as the magnet on the flywheel passes it, triggering CDI discharge timing.",
+    "related": [
+      "no-spark",
+      "cdi",
+      "weak-spark"
+    ]
+  },
+  {
+    "id": "regulator-rectifier",
+    "term": "Regulator/Rectifier",
+    "aliases": [
+      "reg/rec",
+      "reg rec",
+      "voltage regulator",
+      "rectifier"
+    ],
+    "simple": "Converts AC power from the stator into DC and keeps it at the right voltage for the battery and lights.",
+    "technical": "Rectifier diodes convert AC to pulsed DC; the regulator limits voltage to prevent overcharging. Half-wave and full-wave units are not interchangeable.",
+    "related": [
+      "weak-charging",
+      "led-charging-warning",
+      "half-wave-charging",
+      "full-wave-charging"
+    ]
+  },
+  {
+    "id": "ac-cdi",
+    "term": "AC CDI",
+    "aliases": [
+      "ac ignition",
+      "ac spark box"
+    ],
+    "simple": "An AC CDI takes power directly from the stator coil \u2014 no battery required for spark.",
+    "technical": "The exciter coil on the stator provides high-voltage AC directly to the CDI capacitor. Most clone engines use AC CDI systems.",
+    "related": [
+      "cdi",
+      "stator",
+      "no-spark",
+      "dc-cdi"
+    ]
+  },
+  {
+    "id": "dc-cdi",
+    "term": "DC CDI",
+    "aliases": [
+      "dc ignition",
+      "battery-powered cdi"
+    ],
+    "simple": "A DC CDI runs off battery or rectified power rather than directly from the stator.",
+    "technical": "DC CDI units contain an internal inverter to step voltage up from 12V DC. Mixing DC CDI components into an AC CDI system will cause no spark.",
+    "related": [
+      "cdi",
+      "ac-cdi",
+      "clone-cdi-mismatch-warning",
+      "no-spark"
+    ]
+  },
+  {
+    "id": "exciter-coil",
+    "term": "Exciter Coil",
+    "aliases": [
+      "source coil",
+      "power coil",
+      "CDI coil"
+    ],
+    "simple": "The exciter coil is the part of the stator that directly powers the CDI.",
+    "technical": "A dedicated winding on the stator that produces high-voltage AC to charge the CDI capacitor. Distinct from the lighting and charging coils on multi-coil stators.",
+    "related": [
+      "stator",
+      "ac-cdi",
+      "no-spark"
+    ]
+  },
+  {
+    "id": "flywheel",
+    "term": "Flywheel",
+    "aliases": [
+      "rotor",
+      "magneto rotor"
+    ],
+    "simple": "The spinning outer shell of the magneto that houses the magnets and drives the stator coils.",
+    "technical": "The flywheel contains permanent magnets that rotate around the fixed stator, inducing voltage in the coil windings as they pass.",
+    "related": [
+      "stator",
+      "pickup-coil",
+      "points-ignition"
+    ]
+  },
+  {
+    "id": "drum-brake",
+    "term": "Drum Brake",
+    "aliases": [
+      "rear brake",
+      "drum"
+    ],
+    "simple": "A brake system where shoes press outward against the inside of a drum to stop the wheel.",
+    "technical": "Drum brakes use a cam-actuated shoe mechanism. The cam must rotate freely; corrosion or dry pivots can cause the brake to stick on or drag.",
+    "related": [
+      "brake-sticking",
+      "brake-cam-lubrication",
+      "brake-cam-seizure-warning"
+    ]
+  },
+  {
+    "id": "rectifier",
+    "term": "Rectifier",
+    "aliases": [
+      "diode pack",
+      "bridge rectifier"
+    ],
+    "simple": "Converts AC power from the stator into DC power the battery and lights can use.",
+    "technical": "Uses diodes to allow current in one direction only. Half-wave rectifiers use one diode; full-wave units use a bridge circuit of four.",
+    "related": [
+      "regulator-rectifier",
+      "weak-charging",
+      "half-wave-charging",
+      "full-wave-charging"
+    ]
+  },
+  {
+    "id": "powdercoat",
+    "term": "Powdercoat",
+    "aliases": [
+      "powder coat",
+      "frame coat",
+      "frame finish"
+    ],
+    "simple": "A durable paint alternative applied electrostatically. Can insulate ground paths if applied over metal contact points.",
+    "technical": "Powdercoat is an excellent insulator. Ground tabs, engine mounts, and battery negative contact areas must be masked or cleaned back to bare metal before assembly.",
+    "related": [
+      "powdercoat-grounding-warning",
+      "grounding",
+      "ground"
+    ]
+  },
+  {
+    "id": "clone-engine",
+    "term": "Clone Engine",
+    "aliases": [
+      "pit bike motor",
+      "chinese motor",
+      "horizontal engine",
+      "lifan",
+      "yx",
+      "zongshen",
+      "daytona"
+    ],
+    "simple": "An aftermarket engine based on the Honda horizontal single design. Common brands include Lifan, YX, Zongshen, and Daytona.",
+    "technical": "Clone engines closely follow Honda's 50cc and 70cc horizontal layout but vary in electrical system design. Ignition, charging, and wiring are not always compatible with Honda OEM components.",
+    "related": [
+      "ac-cdi",
+      "clone-cdi-mismatch-warning",
+      "half-wave-charging",
+      "cdi-compatibility-matrix"
+    ]
+  },
+  {
+    "id": "atc70",
+    "term": "ATC70",
+    "aliases": [
+      "atc 70",
+      "three wheeler",
+      "honda atc"
+    ],
+    "simple": "Honda's three-wheel version of the CT70-era drivetrain, produced from 1973 to 1985.",
+    "technical": "The ATC70 shares engine and electrical architecture with the CT70 but uses a three-wheel frame. Wiring and ignition components are largely interchangeable with equivalent CT70 years.",
+    "related": [
+      "ct70",
+      "compatibility"
+    ]
+  },
+  {
+    "id": "6v-system",
+    "term": "6V Electrical System",
+    "aliases": [
+      "6 volt",
+      "six volt",
+      "6v"
+    ],
+    "simple": "The original electrical standard for early Honda mini bikes. CT70 K0 through early K1 and Z50 K1 models are 6V systems.",
+    "technical": "6V systems use 6V-rated bulbs, coils, and battery. Mixing 12V components will damage lights. Conversion to 12V is possible but requires full component replacement.",
+    "related": [
+      "ct70-k0",
+      "z50-k1",
+      "points-ignition",
+      "12v-system"
+    ]
+  },
+  {
+    "id": "12v-system",
+    "term": "12V Electrical System",
+    "aliases": [
+      "12 volt",
+      "twelve volt",
+      "12v"
+    ],
+    "simple": "The modern electrical standard. Most clone engines and later Honda models run 12V systems.",
+    "technical": "12V systems provide stronger charging output and brighter lighting. Clone engines are almost universally 12V. Do not mix 6V and 12V components.",
+    "related": [
+      "clone-engine",
+      "6v-system",
+      "led-charging-warning"
+    ]
+  },
+  {
+    "id": "vin",
+    "term": "VIN / Frame Number",
+    "aliases": [
+      "serial number",
+      "frame number",
+      "vin number",
+      "model identification"
+    ],
+    "simple": "The frame number stamped on the steering head that identifies your exact model and year.",
+    "technical": "Honda CT70 and Z50 frame numbers follow a predictable format that encodes model, year, and production sequence. Correct year identification is critical before ordering parts \u2014 especially for carbs, wiring, and ignition components.",
+    "related": [
+      "models",
+      "compatibility",
+      "restoration"
+    ]
+  },
+  {
+    "id": "oem",
+    "term": "OEM",
+    "aliases": [
+      "original equipment manufacturer",
+      "factory original",
+      "genuine honda",
+      "stock"
+    ],
+    "simple": "Original Equipment Manufacturer \u2014 means the part is the original Honda factory specification.",
+    "technical": "OEM parts guarantee correct fit and function. Aftermarket parts vary widely in quality. For critical systems like ignition and brakes, OEM or known-good aftermarket is strongly recommended.",
+    "related": [
+      "restoration",
+      "compatibility",
+      "vin"
+    ]
+  },
+  {
+    "id": "carb",
+    "term": "Carburetor",
+    "aliases": [
+      "carb",
+      "carby",
+      "carburettor",
+      "keihin",
+      "mikuni"
+    ],
+    "simple": "The device that mixes fuel and air before it enters the engine. Wrong carb for the year means poor running or no-start.",
+    "technical": "CT70 carbs changed across model years. K0 uses a specific Keihin unit; later models use different jetting and needle profiles. Clone engines use their own carb specs.",
+    "related": [
+      "ct70",
+      "clone-engine",
+      "compatibility",
+      "vin"
+    ]
+  },
+  {
+    "id": "kickstart",
+    "term": "Kickstart",
+    "aliases": [
+      "kick start",
+      "kick lever",
+      "kicker"
+    ],
+    "simple": "The foot pedal used to manually spin the engine and start the bike.",
+    "technical": "Mini bikes use a ratchet-style kickstart mechanism. Worn kickstart gears or a stuck decompressor can make starting difficult or prevent engagement.",
+    "related": [
+      "workshop",
+      "ct70",
+      "z50"
+    ]
+  },
+  {
+    "id": "neutral-switch",
+    "term": "Neutral Switch",
+    "aliases": [
+      "neutral indicator",
+      "neutral light",
+      "neutral sensor"
+    ],
+    "simple": "A switch that lights the neutral indicator when the transmission is in neutral.",
+    "technical": "On CT70 models with indicator lights, the neutral switch grounds the circuit when in neutral. Clone swaps may omit this switch, requiring the circuit to be addressed to prevent indicator issues.",
+    "related": [
+      "ct70",
+      "clone-engine",
+      "wiring"
+    ]
+  }
+]

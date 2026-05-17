@@ -1,0 +1,550 @@
+{
+  "nodes": [
+    {
+      "id": "brake-cam-lubrication",
+      "type": "workshop_note",
+      "title": "Brake Cam Lubrication"
+    },
+    {
+      "id": "brake-shoe-chamfering",
+      "type": "workshop_note",
+      "title": "Brake Shoe Chamfering"
+    },
+    {
+      "id": "chain-tension-ct70",
+      "type": "workshop_note",
+      "title": "CT70 Chain Tension Baseline"
+    },
+    {
+      "id": "split-rim-alignment",
+      "type": "workshop_note",
+      "title": "Split-Rim Alignment & Valve Stem Orientation"
+    },
+    {
+      "id": "swingarm-bushings-chain-guard",
+      "type": "workshop_note",
+      "title": "Swingarm Bushings & Chain Guard Alignment"
+    },
+    {
+      "id": "ct70-translucent-tank-k0-hk0",
+      "type": "restoration_reference",
+      "title": "CT70 K0/HK0 Translucent Plastic Fuel Tank"
+    },
+    {
+      "id": "ct70-forks-evolution",
+      "type": "restoration_reference",
+      "title": "CT70 Fork & Headlight Ear Evolution"
+    },
+    {
+      "id": "ct70-seat-evolution",
+      "type": "restoration_reference",
+      "title": "CT70 Seat Evolution"
+    },
+    {
+      "id": "ct70-taillight-evolution",
+      "type": "restoration_reference",
+      "title": "CT70 Taillight Evolution"
+    },
+    {
+      "id": "ct70-candy-paint-system",
+      "type": "restoration_reference",
+      "title": "Honda CT70 Candy Paint Layering"
+    },
+    {
+      "id": "ct70-rust-inspection-areas",
+      "type": "restoration_reference",
+      "title": "Critical CT70 Rust Inspection Areas"
+    },
+    {
+      "id": "ct70-h-model-footbrake-lever",
+      "type": "restoration_reference",
+      "title": "CT70H One-Piece Footbrake Lever Explanation"
+    },
+    {
+      "id": "no-spark",
+      "type": "troubleshooting_tree",
+      "title": "No Spark Diagnostic Engine"
+    },
+    {
+      "id": "weak-charging",
+      "type": "troubleshooting_tree",
+      "title": "Weak Charging Diagnostic Engine"
+    },
+    {
+      "id": "dim-lights",
+      "type": "troubleshooting_tree",
+      "title": "Dim Lights Diagnostic Engine"
+    },
+    {
+      "id": "brake-sticking",
+      "type": "troubleshooting_tree",
+      "title": "Brake Sticking Diagnostic Engine"
+    },
+    {
+      "id": "grounding",
+      "type": "troubleshooting_tree",
+      "title": "Grounding Diagnostic Engine"
+    },
+    {
+      "id": "cdi-compatibility-matrix",
+      "type": "compatibility_table",
+      "title": "CDI Compatibility Matrix"
+    },
+    {
+      "id": "regulator-rectifier-compatibility",
+      "type": "compatibility_table",
+      "title": "Regulator / Rectifier Compatibility"
+    },
+    {
+      "id": "ct70-clone-engine-swap-compatibility",
+      "type": "compatibility_table",
+      "title": "CT70 Clone Engine Swap Compatibility"
+    },
+    {
+      "id": "12v-flasher-relay-complete-reference",
+      "label": "12V Flasher Relay Complete Reference"
+    },
+    {
+      "id": "3-speed-semi-auto-vs-4-speed-manual-what-it-means-for-wiring",
+      "label": "3 Speed Semi Auto Vs 4 Speed Manual What It Means For Wiring"
+    },
+    {
+      "id": "6v-to-12v-speedometer-bulb-upgrade",
+      "label": "6V To 12V Speedometer Bulb Upgrade"
+    },
+    {
+      "id": "ac-voltage-regulator-shunt-type-no-battery-systems",
+      "label": "Ac Voltage Regulator Shunt Type No Battery Systems"
+    },
+    {
+      "id": "ac-vs-dc-lighting-plain-english-explanation",
+      "label": "Ac Vs Dc Lighting Plain English Explanation"
+    },
+    {
+      "id": "all-factory-wiring-diagrams-direct-links",
+      "label": "All Factory Wiring Diagrams Direct Links"
+    },
+    {
+      "id": "atc70-1973-1985-factory-equipment-overview",
+      "label": "Atc70 1973 1985 Factory Equipment Overview"
+    },
+    {
+      "id": "atc70-common-modifications-what-you-ll-see-in-the-wild",
+      "label": "Atc70 Common Modifications What You Ll See In The Wild"
+    },
+    {
+      "id": "atc70-overview",
+      "label": "Atc70 Overview"
+    },
+    {
+      "id": "battery-drain",
+      "label": "Battery Drain"
+    },
+    {
+      "id": "brake-cam-seizure-warning",
+      "label": "Brake Cam Seizure Warning"
+    },
+    {
+      "id": "build-your-own-harness-integration-no-patch-harness-needed",
+      "label": "Build Your Own Harness Integration No Patch Harness Needed"
+    },
+    {
+      "id": "cdi",
+      "label": "Cdi"
+    },
+    {
+      "id": "cdi-full-wave-how-to-identify-wire",
+      "label": "Cdi Full Wave How To Identify Wire"
+    },
+    {
+      "id": "cdi-half-wave-how-to-identify-wire",
+      "label": "Cdi Half Wave How To Identify Wire"
+    },
+    {
+      "id": "cdi-pin-conversions-6-pin-to-4-pin",
+      "label": "Cdi Pin Conversions 6 Pin To 4 Pin"
+    },
+    {
+      "id": "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao",
+      "label": "Chinese Pit Bike Wiring Ssr Apollo Coolster Taotao"
+    },
+    {
+      "id": "clone-cdi-mismatch-warning",
+      "label": "Clone Cdi Mismatch Warning"
+    },
+    {
+      "id": "clone-engine-wire-colors-lifan-yx-zongshen",
+      "label": "Clone Engine Wire Colors Lifan Yx Zongshen"
+    },
+    {
+      "id": "clone-halfwave",
+      "label": "Clone Halfwave"
+    },
+    {
+      "id": "clone-swap-electrical-problem",
+      "label": "Clone Swap Electrical Problem"
+    },
+    {
+      "id": "clone-swap-speedometer-wiring-map",
+      "label": "Clone Swap Speedometer Wiring Map"
+    },
+    {
+      "id": "community-resources-reference-sites",
+      "label": "Community Resources Reference Sites"
+    },
+    {
+      "id": "connectors-parts-recommended-sources",
+      "label": "Connectors Parts Recommended Sources"
+    },
+    {
+      "id": "ct70-12v-re-issue-1991-1994-complete-wiring",
+      "label": "Ct70 12V Re Issue 1991 1994 Complete Wiring"
+    },
+    {
+      "id": "ct70-clone-cdi-engine-swap-complete-step-by-step-guide",
+      "label": "Ct70 Clone Cdi Engine Swap Complete Step By Step Guide"
+    },
+    {
+      "id": "ct70-clone-halfwave",
+      "label": "Ct70 Clone Halfwave"
+    },
+    {
+      "id": "ct70-hk0-expanded",
+      "label": "Ct70 Hk0 Expanded"
+    },
+    {
+      "id": "ct70-ignition-switch-comparison-k0-vs-k1",
+      "label": "Ct70 Ignition Switch Comparison K0 Vs K1"
+    },
+    {
+      "id": "ct70-k0",
+      "label": "Ct70 K0"
+    },
+    {
+      "id": "ct70-k0-1969-1971-complete-wiring",
+      "label": "Ct70 K0 1969 1971 Complete Wiring"
+    },
+    {
+      "id": "ct70-k0-expanded",
+      "label": "Ct70 K0 Expanded"
+    },
+    {
+      "id": "ct70-k1",
+      "label": "Ct70 K1"
+    },
+    {
+      "id": "ct70-k1-expanded",
+      "label": "Ct70 K1 Expanded"
+    },
+    {
+      "id": "ct70-k1-hk1-1972-complete-wiring",
+      "label": "Ct70 K1 Hk1 1972 Complete Wiring"
+    },
+    {
+      "id": "ct70-k2-k4",
+      "label": "Ct70 K2 K4"
+    },
+    {
+      "id": "ct70-k2-k4-1973-1976-complete-wiring",
+      "label": "Ct70 K2 K4 1973 1976 Complete Wiring"
+    },
+    {
+      "id": "ct70-later-models-1977-1982-wiring",
+      "label": "Ct70 Later Models 1977 1982 Wiring"
+    },
+    {
+      "id": "ct70-speedometer-wiring-all-years",
+      "label": "Ct70 Speedometer Wiring All Years"
+    },
+    {
+      "id": "electric-start-wiring-complete-reference",
+      "label": "Electric Start Wiring Complete Reference"
+    },
+    {
+      "id": "full-wave-charging",
+      "label": "Full Wave Charging"
+    },
+    {
+      "id": "ground",
+      "label": "Ground"
+    },
+    {
+      "id": "grounds-the-1-rule-of-motorcycle-wiring",
+      "label": "Grounds The 1 Rule Of Motorcycle Wiring"
+    },
+    {
+      "id": "half-wave-charging",
+      "label": "Half Wave Charging"
+    },
+    {
+      "id": "honda-standard-wire-color-codes",
+      "label": "Honda Standard Wire Color Codes"
+    },
+    {
+      "id": "how-experienced-builders-think-about-problems",
+      "label": "How Experienced Builders Think About Problems"
+    },
+    {
+      "id": "japan-inner-rotor-kit-kitaco-wiring",
+      "label": "Japan Inner Rotor Kit Kitaco Wiring"
+    },
+    {
+      "id": "jis-fasteners",
+      "label": "Jis Fasteners"
+    },
+    {
+      "id": "known-bad-mismatched-cdi-stator",
+      "label": "Known Bad Mismatched Cdi Stator"
+    },
+    {
+      "id": "known-bad-powdercoat-without-ground-prep",
+      "label": "Known Bad Powdercoat Without Ground Prep"
+    },
+    {
+      "id": "known-good-clone-halfwave-ac-cdi-basic",
+      "label": "Known Good Clone Halfwave Ac Cdi Basic"
+    },
+    {
+      "id": "known-good-stock-ct70-k0-6v-points",
+      "label": "Known Good Stock Ct70 K0 6V Points"
+    },
+    {
+      "id": "led-charging-warning",
+      "label": "Led Charging Warning"
+    },
+    {
+      "id": "neutral-indicator-circuit-how-it-works",
+      "label": "Neutral Indicator Circuit How It Works"
+    },
+    {
+      "id": "non-insulated-butt-connectors-where-to-buy-pricing",
+      "label": "Non Insulated Butt Connectors Where To Buy Pricing"
+    },
+    {
+      "id": "powdercoat-grounding-warning",
+      "label": "Powdercoat Grounding Warning"
+    },
+    {
+      "id": "pre-made-adapter-harness-the-easiest-no-cut-option",
+      "label": "Pre Made Adapter Harness The Easiest No Cut Option"
+    },
+    {
+      "id": "regulator-rectifier-what-it-does-why-voltage-control-matters",
+      "label": "Regulator Rectifier What It Does Why Voltage Control Matters"
+    },
+    {
+      "id": "serial-number-guide-identify-your-year-model",
+      "label": "Serial Number Guide Identify Your Year Model"
+    },
+    {
+      "id": "stator",
+      "label": "Stator"
+    },
+    {
+      "id": "stock-6v-points-ignition-how-it-works",
+      "label": "Stock 6V Points Ignition How It Works"
+    },
+    {
+      "id": "swap-install-notes-non-wiring-things-that-trip-people-up",
+      "label": "Swap Install Notes Non Wiring Things That Trip People Up"
+    },
+    {
+      "id": "the-ground-star-method-one-clean-ground-point-for-everything",
+      "label": "The Ground Star Method One Clean Ground Point For Everything"
+    },
+    {
+      "id": "the-no-cut-method-connect-without-cutting-your-harness",
+      "label": "The No Cut Method Connect Without Cutting Your Harness"
+    },
+    {
+      "id": "troubleshooting-guide-common-problems",
+      "label": "Troubleshooting Guide Common Problems"
+    },
+    {
+      "id": "xr50r-xr70r-ignition-system-2000-2003",
+      "label": "Xr50R Xr70R Ignition System 2000 2003"
+    },
+    {
+      "id": "z50-early",
+      "label": "Z50 Early"
+    },
+    {
+      "id": "z50-k1",
+      "label": "Z50 K1"
+    },
+    {
+      "id": "z50-k1-expanded",
+      "label": "Z50 K1 Expanded"
+    },
+    {
+      "id": "z50-k2",
+      "label": "Z50 K2"
+    },
+    {
+      "id": "z50-k2-expanded",
+      "label": "Z50 K2 Expanded"
+    },
+    {
+      "id": "z50-k3-softail",
+      "label": "Z50 K3 Softail"
+    },
+    {
+      "id": "z50-k3-softail-expanded",
+      "label": "Z50 K3 Softail Expanded"
+    },
+    {
+      "id": "z50-speedometer-overview-donor-units",
+      "label": "Z50 Speedometer Overview Donor Units"
+    },
+    {
+      "id": "z50a-early-models-1968-1969-wiring",
+      "label": "Z50A Early Models 1968 1969 Wiring"
+    },
+    {
+      "id": "z50a-k1-k2-1969-1971-wiring",
+      "label": "Z50A K1 K2 1969 1971 Wiring"
+    },
+    {
+      "id": "z50a-later-models-1972-1978-wiring",
+      "label": "Z50A Later Models 1972 1978 Wiring"
+    },
+    {
+      "id": "z50r-1979-1999-simplified-dirt-wiring",
+      "label": "Z50R 1979 1999 Simplified Dirt Wiring"
+    }
+  ],
+  "edges": [
+    {
+      "source": "brake-sticking",
+      "relationship": "supported_by",
+      "target": "brake-cam-lubrication",
+      "reason": "Brake cam service is the top practical fix for dragging/sticking drum brakes."
+    },
+    {
+      "source": "brake-sticking",
+      "relationship": "related_to",
+      "target": "brake-shoe-chamfering",
+      "reason": "Shoe edge prep can improve drum brake feel."
+    },
+    {
+      "source": "weak-charging",
+      "relationship": "related_to",
+      "target": "grounding",
+      "reason": "Grounding failures are a common cause of weak charging symptoms."
+    },
+    {
+      "source": "dim-lights",
+      "relationship": "related_to",
+      "target": "weak-charging",
+      "reason": "Dim lights often point toward charging or grounding issues."
+    },
+    {
+      "source": "no-spark",
+      "relationship": "related_to",
+      "target": "grounding",
+      "reason": "Grounding faults can cause no spark and intermittent ignition."
+    },
+    {
+      "source": "ct70-k0-expanded",
+      "relationship": "identified_by",
+      "target": "ct70-translucent-tank-k0-hk0",
+      "reason": "Translucent dual-outlet tank is a K0/HK0 identification feature."
+    },
+    {
+      "source": "ct70-k0-expanded",
+      "relationship": "identified_by",
+      "target": "ct70-forks-evolution",
+      "reason": "Pogo forks identify early K0/HK0 bikes."
+    },
+    {
+      "source": "ct70-k0-expanded",
+      "relationship": "workshop_note",
+      "target": "brake-cam-lubrication",
+      "reason": "Brake cam lubrication applies to CT70 restoration/service."
+    },
+    {
+      "source": "ct70-clone-engine-swap-compatibility",
+      "relationship": "supports",
+      "target": "no-spark",
+      "reason": "CDI compatibility affects no-spark diagnostics."
+    },
+    {
+      "source": "regulator-rectifier-compatibility",
+      "relationship": "supports",
+      "target": "weak-charging",
+      "reason": "Regulator/stator compatibility affects charging diagnostics."
+    },
+    {
+      "from": "grounding",
+      "to": "powdercoat-grounding-warning",
+      "type": "warning_for",
+      "why": "Ground failures are common after paint or powdercoat."
+    },
+    {
+      "from": "grounding",
+      "to": "no-spark",
+      "type": "supports",
+      "why": "Grounding checks support no-spark diagnosis."
+    },
+    {
+      "from": "grounding",
+      "to": "weak-charging",
+      "type": "supports",
+      "why": "Grounding checks support charging diagnosis."
+    },
+    {
+      "from": "weak-charging",
+      "to": "dim-lights",
+      "type": "related_to",
+      "why": "Dim lights often cluster with weak charging."
+    },
+    {
+      "from": "clone-swap-electrical-problem",
+      "to": "cdi-compatibility-matrix",
+      "type": "requires",
+      "why": "Clone swap diagnosis often requires CDI compatibility checks."
+    },
+    {
+      "from": "clone-swap-electrical-problem",
+      "to": "regulator-rectifier-compatibility",
+      "type": "requires",
+      "why": "Charging complaints require regulator compatibility checks."
+    },
+    {
+      "from": "brake-sticking",
+      "to": "brake-cam-lubrication",
+      "type": "caused_by",
+      "why": "Sticking brakes are commonly caused by dry/seized brake cams."
+    },
+    {
+      "from": "ct70-k0",
+      "to": "ct70-translucent-tank-k0-hk0",
+      "type": "identifies",
+      "why": "Translucent tank helps identify early K0/HK0 models."
+    },
+    {
+      "from": "z50-k1-expanded",
+      "to": "no-spark",
+      "type": "related_to",
+      "why": "Z50 K1 points systems share no-spark diagnostic logic."
+    },
+    {
+      "from": "battery-drain",
+      "to": "weak-charging",
+      "type": "related_to",
+      "why": "Battery drain while riding often relates to weak charging."
+    },
+    {
+      "from": "half-wave-charging",
+      "to": "regulator-rectifier-compatibility",
+      "type": "requires",
+      "why": "Half-wave systems require compatible regulator/rectifier choices."
+    },
+    {
+      "from": "cdi",
+      "to": "cdi-compatibility-matrix",
+      "type": "explains",
+      "why": "CDI glossary supports compatibility decisions."
+    }
+  ]
+}

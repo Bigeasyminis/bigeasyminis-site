@@ -1,0 +1,240 @@
+[
+  {
+    "id": "clone-halfwave",
+    "title": "Clone AC CDI Half-Wave Diagram",
+    "file": "diagrams/clone-halfwave.png",
+    "type": "wiring diagram",
+    "models": [
+      "Lifan",
+      "YX",
+      "Zongshen Clone"
+    ],
+    "years": "Common clone systems",
+    "system": "AC CDI half-wave",
+    "summary": "Common clone AC CDI half-wave wiring reference.",
+    "tags": [
+      "AC CDI half-wave",
+      "Common clone systems",
+      "Lifan",
+      "YX",
+      "Zongshen Clone",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/clone-halfwave.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/clone-halfwave.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "ct70-clone-halfwave",
+    "title": "CT70 Clone CDI Half-Wave Swap Diagram",
+    "file": "diagrams/ct70-clone-halfwave.png",
+    "type": "wiring diagram",
+    "models": [
+      "CT70 Clone Swap"
+    ],
+    "years": "Restomod / swap",
+    "system": "AC CDI half-wave",
+    "summary": "CT70 clone CDI half-wave integration reference.",
+    "tags": [
+      "AC CDI half-wave",
+      "CT70 Clone Swap",
+      "Restomod",
+      "diagram",
+      "swap",
+      "wiring"
+    ],
+    "download": "diagrams/ct70-clone-halfwave.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/ct70-clone-halfwave.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "ct70-k0",
+    "title": "CT70 K0 Wiring Diagram",
+    "file": "diagrams/ct70-k0.png",
+    "type": "wiring diagram",
+    "models": [
+      "CT70 K0"
+    ],
+    "years": "1969\u20131971",
+    "system": "6V points",
+    "summary": "Stock Honda CT70 early K0 wiring diagram.",
+    "tags": [
+      "1969",
+      "1971",
+      "6V points",
+      "CT70 K0",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/ct70-k0.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/ct70-k0.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "ct70-k1",
+    "title": "CT70 K1 / HK1 Wiring Diagram",
+    "file": "diagrams/ct70-k1.png",
+    "type": "wiring diagram",
+    "models": [
+      "CT70 K1",
+      "HK1"
+    ],
+    "years": "1972",
+    "system": "6V points",
+    "summary": "Stock Honda CT70 K1/HK1 wiring diagram.",
+    "tags": [
+      "1972",
+      "6V points",
+      "CT70 K1",
+      "HK1",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/ct70-k1.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/ct70-k1.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "ct70-k2-k4",
+    "title": "CT70 K2\u2013K4 Wiring Diagram",
+    "file": "diagrams/ct70-k2-k4.png",
+    "type": "wiring diagram",
+    "models": [
+      "CT70 K2\u2013K4"
+    ],
+    "years": "1973\u20131976",
+    "system": "6V points with turn-signal era systems",
+    "summary": "Later early CT70 wiring diagram with turn-signal-era equipment.",
+    "tags": [
+      "1973",
+      "1976",
+      "6V points with turn-signal era systems",
+      "CT70 K2",
+      "K4",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/ct70-k2-k4.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/ct70-k2-k4.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "z50-early",
+    "title": "Z50 Early Wiring Diagram",
+    "file": "diagrams/z50-early.png",
+    "type": "wiring diagram",
+    "models": [
+      "Z50 Early"
+    ],
+    "years": "1968\u20131969",
+    "system": "AC magneto",
+    "summary": "Early Z50 simple AC magneto wiring.",
+    "tags": [
+      "1968",
+      "1969",
+      "AC magneto",
+      "Z50 Early",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/z50-early.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/z50-early.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "z50-k1",
+    "title": "Z50 K1 Wiring Diagram",
+    "file": "diagrams/z50-k1.png",
+    "type": "wiring diagram",
+    "models": [
+      "Z50 K1"
+    ],
+    "years": "1969",
+    "system": "Battery + rectifier",
+    "summary": "The only US Z50 generation with factory battery wiring.",
+    "tags": [
+      "1969",
+      "Battery + rectifier",
+      "Z50 K1",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/z50-k1.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/z50-k1.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "z50-k2",
+    "title": "Z50 K2 Wiring Diagram",
+    "file": "diagrams/z50-k2.png",
+    "type": "wiring diagram",
+    "models": [
+      "Z50 K2"
+    ],
+    "years": "1970\u20131971",
+    "system": "AC magneto",
+    "summary": "Z50 K2 wiring after battery was dropped.",
+    "tags": [
+      "1970",
+      "1971",
+      "AC magneto",
+      "Z50 K2",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/z50-k2.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/z50-k2.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  },
+  {
+    "id": "z50-k3-softail",
+    "title": "Z50 K3+ / Softail Wiring Diagram",
+    "file": "diagrams/z50-k3-softail.png",
+    "type": "wiring diagram",
+    "models": [
+      "Z50 K3+ Softail"
+    ],
+    "years": "1972\u20131978",
+    "system": "AC magneto",
+    "summary": "Softail Z50 wiring reference.",
+    "tags": [
+      "1972",
+      "1978",
+      "AC magneto",
+      "Z50 K3+ Softail",
+      "diagram",
+      "wiring"
+    ],
+    "download": "diagrams/z50-k3-softail.png",
+    "verification_level": "approved diagram asset",
+    "status": "active",
+    "download_pdf": "diagrams/z50-k3-softail.pdf",
+    "verified": true,
+    "footer_credit": "removed"
+  }
+]

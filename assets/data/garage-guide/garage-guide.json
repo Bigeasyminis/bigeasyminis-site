@@ -1,0 +1,41 @@
+[
+  {
+    "id": "gg-01-quick-specs",
+    "section": "70a",
+    "title": "Garage Guide: Quick Specs Reference Card",
+    "category": "Garage Guide",
+    "summary": "Quick reference specifications for Honda Z50 and CT70 — valve clearance, spark plug types, gaps, oil capacity, and tire pressure.",
+    "tags": ["specs", "reference", "valve clearance", "spark plug", "oil capacity", "tire pressure", "z50", "ct70"],
+    "keywords": ["valve clearance .002", "CR6HSA", "C7HS", "NGK plug", "oil capacity", "tire pressure", "quick specs", "CT70 specs", "Z50 specs"],
+    "body_html": "<div class=\"ea-section\"><h3>Quick Specs Reference Card</h3><table class=\"ea-table\"><tr><th>Specification</th><th>Honda Z50 (49cc)</th><th>Honda CT70 (72cc)</th></tr><tr><td>Valve Clearance (Cold)</td><td>0.002\" (0.05mm)</td><td>0.002\" (0.05mm)</td></tr><tr><td>Spark Plug Type</td><td>CR6HSA (NGK)</td><td>C7HS (NGK)</td></tr><tr><td>Spark Plug Gap</td><td>0.024–0.028\"</td><td>0.024–0.028\"</td></tr><tr><td>Breaker Point Gap</td><td>0.012–0.016\"</td><td>0.012–0.016\"</td></tr><tr><td>Oil Capacity</td><td>0.8 Liters</td><td>0.8 Liters</td></tr><tr><td>Tire Pressure (F/R)</td><td>15/18 PSI</td><td>18/21 PSI</td></tr></table></div>",
+    "body_text": "Quick specs. Valve clearance cold: 0.002 inch both Z50 and CT70. Spark plug Z50: CR6HSA NGK. CT70: C7HS NGK. Spark plug gap: 0.024-0.028 inch both. Breaker point gap: 0.012-0.016 inch both. Oil capacity: 0.8 liters both. Tire pressure Z50: 15/18 PSI front/rear. CT70: 18/21 PSI.",
+    "models": ["z50", "ct70"],
+    "status": "verified"
+  },
+  {
+    "id": "gg-02-torque-chart",
+    "section": "70b",
+    "title": "Garage Guide: Master Torque Chart",
+    "category": "Garage Guide",
+    "summary": "Complete torque specifications for engine and chassis fasteners on the Honda CT70 and Z50.",
+    "tags": ["torque", "specs", "fasteners", "engine", "chassis", "ct70", "z50"],
+    "keywords": ["torque specs", "cylinder head bolts", "oil drain bolt", "spark plug torque", "axle nut torque", "engine mount torque", "swingarm pivot"],
+    "body_html": "<div class=\"ea-section\"><h3>Master Torque Chart</h3><table class=\"ea-table\"><tr><th>Component Group</th><th>Fastener</th><th>Torque (ft-lb)</th><th>Torque (Nm)</th></tr><tr><td>Engine</td><td>Cylinder Head Bolts</td><td>14–16</td><td>19–22</td></tr><tr><td>Engine</td><td>Oil Drain Bolt</td><td>11–13</td><td>15–18</td></tr><tr><td>Engine</td><td>Spark Plug</td><td>11–13</td><td>15–18</td></tr><tr><td>Chassis</td><td>Front Axle Nut</td><td>22–26</td><td>30–35</td></tr><tr><td>Chassis</td><td>Rear Axle Nut</td><td>29–36</td><td>39–49</td></tr><tr><td>Chassis</td><td>Engine Mount Bolts</td><td>18–25</td><td>25–35</td></tr><tr><td>Chassis</td><td>Swingarm Pivot Bolt</td><td>22–29</td><td>30–40</td></tr></table></div>",
+    "body_text": "Master torque chart. Cylinder head bolts: 14-16 ft-lb, 19-22 Nm. Oil drain bolt: 11-13 ft-lb, 15-18 Nm. Spark plug: 11-13 ft-lb. Front axle nut: 22-26 ft-lb, 30-35 Nm. Rear axle nut: 29-36 ft-lb, 39-49 Nm. Engine mount bolts: 18-25 ft-lb, 25-35 Nm. Swingarm pivot bolt: 22-29 ft-lb, 30-40 Nm.",
+    "models": ["z50", "ct70"],
+    "status": "verified"
+  },
+  {
+    "id": "gg-03-maintenance-schedule",
+    "section": "70c",
+    "title": "Garage Guide: Periodic Maintenance Schedule",
+    "category": "Garage Guide",
+    "summary": "600-mile and annual maintenance schedule — oil changes, air filter, controls, chain slack, and the correct oil specification.",
+    "tags": ["maintenance", "oil change", "air filter", "chain", "600 mile", "annual", "ct70", "z50"],
+    "keywords": ["600 mile service", "oil change", "air filter", "chain slack", "JASO-MA", "10W-40", "oil screen", "centrifugal filter", "maintenance schedule"],
+    "body_html": "<div class=\"ea-section\"><h3>Periodic Maintenance Schedule (600-mile / Annual)</h3><table class=\"ea-table\"><tr><th>Service Item</th><th>Interval</th><th>Notes</th></tr><tr><td>Engine Oil</td><td>Every 600 miles</td><td>Clean mesh screen and centrifugal filter when removing right case cover</td></tr><tr><td>Air Filter</td><td>Every 600 miles</td><td>Oiled polyurethane foam for best engine protection</td></tr><tr><td>Controls / Cables</td><td>Every 3,000 miles</td><td>Lubricate all cables and grease fittings</td></tr><tr><td>Chain Slack</td><td>Check every ride</td><td>Maintain 0.4–0.8\" (10–20mm) vertical play with bike level</td></tr></table><div class=\"ea-tip\"><strong>💡 Concours Garage Tips</strong><ul><li><strong>Oil:</strong> 10W-40 Motorcycle Oil, JASO-MA rated. Required for wet-clutch protection.</li><li><strong>Cleaning:</strong> Solvents for disassembled parts only. Always lubricate sliding surfaces before reassembly.</li><li><strong>Metric Only:</strong> Never use SAE tools. These bikes are exclusively metric. Close-enough imperial tools damage fasteners.</li></ul></div></div>",
+    "body_text": "Periodic maintenance 600-mile or annual. Engine oil: every 600 miles, clean mesh screen and centrifugal filter when removing right case cover. Air filter: every 600 miles, oiled polyurethane foam. Controls and cables: every 3000 miles, lubricate all cables and grease fittings. Chain slack: check every ride, 0.4-0.8 inch vertical play. Oil spec: 10W-40 Motorcycle Oil JASO-MA rated for wet-clutch protection. Metric only — never use SAE tools on these bikes.",
+    "models": ["z50", "ct70"],
+    "status": "verified"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "pc-01-dyno-speed-calculator",
+    "section": "66",
+    "title": "Dyno & Speed Calculator",
+    "category": "Performance Calculator",
+    "summary": "MPH formula, speed estimates by build, HP ranges by engine size, and mandatory safety warning for high-speed builds.",
+    "tags": ["speed calculator", "MPH", "HP", "performance", "gearing", "ct70", "z50", "safety"],
+    "keywords": ["MPH formula", "speed calculator", "HP range", "88cc kit", "108cc stroker", "140cc swap", "4th gear rule", "aero drag", "brake safety warning"],
+    "body_html": "<div class=\"ea-section\"><h3>Dyno & Speed Calculator</h3><div class=\"ea-tip\"><strong>📐 Formula</strong><p style=\"font-family:monospace;font-size:1.1em\">MPH = (RPM × Tire Diameter in inches) ÷ (Final Gear Ratio × 336)</p></div><table class=\"ea-table\"><tr><th>Setup</th><th>3-Speed Top Speed</th><th>4-Speed (H) Top Speed</th></tr><tr><td>Stock 72cc (15/35 gearing)</td><td>38 MPH</td><td>48 MPH</td></tr><tr><td>88cc Kit (16/35 gearing)</td><td>42 MPH</td><td>53 MPH</td></tr><tr><td>108cc Stroker (17/33 gearing)</td><td>48 MPH</td><td>61 MPH</td></tr></table><div class=\"ea-tip\"><strong>💡 4th Gear Rule</strong><p>4th is for CRUISING, not accelerating. Hit peak speed in 3rd, then shift to 4th to reduce vibration and save engine.</p></div><div class=\"ea-tip\"><strong>📊 HP Ranges by Build</strong><table class=\"ea-table\"><tr><th>Build</th><th>HP Range</th></tr><tr><td>Stock 49cc (Z50)</td><td>2.0–2.5 HP</td></tr><tr><td>Stock 72cc (CT70)</td><td>4.5–5.0 HP</td></tr><tr><td>88cc Race Head Kit</td><td>6.5–7.5 HP</td></tr><tr><td>108cc / 117cc Stroker</td><td>9.0–11.0 HP</td></tr><tr><td>Modern 140cc Swap</td><td>12.0–14.0 HP</td></tr></table></div><div class=\"ea-alert\"><strong>🚨 SAFETY WARNING — READ BEFORE BUILDING</strong><p>These frames and drum brakes were designed for 30 MPH. Builders targeting 50–60 MPH MUST upgrade brake shoes and tires before riding. This warning must appear prominently at the TOP of the calculator page.</p></div></div>",
+    "body_text": "MPH formula: MPH = RPM times tire diameter in inches divided by (Final Gear Ratio times 336). Speed estimates: stock 72cc 15/35 = 38 MPH 3-speed, 48 MPH 4-speed. 88cc kit 16/35 = 42 MPH 3-speed, 53 MPH 4-speed. 108cc stroker 17/33 = 48 MPH 3-speed, 61 MPH 4-speed. 4th gear rule: 4th is for cruising, not accelerating. HP ranges: stock 49cc 2-2.5 HP, stock 72cc 4.5-5 HP, 88cc kit 6.5-7.5 HP, 108cc/117cc 9-11 HP, 140cc 12-14 HP. SAFETY WARNING: frames and drum brakes designed for 30 MPH. Targeting 50-60 MPH must upgrade brakes and tires first.",
+    "models": ["ct70", "z50"],
+    "status": "verified"
+  }
+]

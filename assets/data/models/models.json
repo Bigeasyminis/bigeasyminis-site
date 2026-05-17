@@ -1,0 +1,453 @@
+[
+  {
+    "id": "ct70-k0",
+    "model_name": "CT70 K0",
+    "model_family": "CT70",
+    "production_years": "1969–1971",
+    "key_identifiers": [
+      "6V",
+      "Points",
+      "No turn signals"
+    ],
+    "related_diagrams": [
+      "diagrams/ct70-k0.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring"
+    ]
+  },
+  {
+    "id": "ct70-k1",
+    "model_name": "CT70 K1 / HK1",
+    "model_family": "CT70",
+    "production_years": "1972",
+    "key_identifiers": [
+      "6V",
+      "Points",
+      "Neutral indicator"
+    ],
+    "related_diagrams": [
+      "diagrams/ct70-k1.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring"
+    ]
+  },
+  {
+    "id": "ct70-k2-k4",
+    "model_name": "CT70 K2–K4",
+    "model_family": "CT70",
+    "production_years": "1973–1976",
+    "key_identifiers": [
+      "Turn signals",
+      "6V",
+      "Points"
+    ],
+    "related_diagrams": [
+      "diagrams/ct70-k2-k4.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring"
+    ]
+  },
+  {
+    "id": "z50-early",
+    "model_name": "Z50 Early",
+    "model_family": "Z50",
+    "production_years": "1968–1969",
+    "key_identifiers": [
+      "AC magneto",
+      "No battery"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-early.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring",
+      "z50a-later-models-1972-1978-wiring",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "stock-6v-points-ignition-how-it-works",
+      "z50-speedometer-overview-donor-units"
+    ]
+  },
+  {
+    "id": "z50-k1",
+    "model_name": "Z50 K1",
+    "model_family": "Z50",
+    "production_years": "1969",
+    "key_identifiers": [
+      "Factory battery",
+      "Rectifier"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k1.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring",
+      "z50a-later-models-1972-1978-wiring",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "stock-6v-points-ignition-how-it-works",
+      "z50-speedometer-overview-donor-units"
+    ]
+  },
+  {
+    "id": "z50-k2",
+    "model_name": "Z50 K2",
+    "model_family": "Z50",
+    "production_years": "1970–1971",
+    "key_identifiers": [
+      "AC magneto",
+      "No battery"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k2.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring",
+      "z50a-later-models-1972-1978-wiring",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "stock-6v-points-ignition-how-it-works",
+      "z50-speedometer-overview-donor-units"
+    ]
+  },
+  {
+    "id": "z50-k3-softail",
+    "model_name": "Z50 K3+ Softail",
+    "model_family": "Z50",
+    "production_years": "1972–1978",
+    "key_identifiers": [
+      "Softail",
+      "AC magneto"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k3-softail.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "z50a-early-models-1968-1969-wiring",
+      "z50a-k1-k2-1969-1971-wiring",
+      "z50a-later-models-1972-1978-wiring",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "stock-6v-points-ignition-how-it-works",
+      "z50-speedometer-overview-donor-units"
+    ]
+  },
+  {
+    "id": "clone-halfwave",
+    "model_name": "Clone AC CDI Half-Wave",
+    "model_family": "Clone",
+    "production_years": "varies",
+    "key_identifiers": [
+      "AC CDI",
+      "Half-wave charging"
+    ],
+    "related_diagrams": [
+      "diagrams/clone-halfwave.png"
+    ],
+    "related_guides": [
+      "how-experienced-builders-think-about-problems",
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "grounds-the-1-rule-of-motorcycle-wiring",
+      "the-ground-star-method-one-clean-ground-point-for-everything",
+      "z50r-1979-1999-simplified-dirt-wiring",
+      "atc70-1973-1985-factory-equipment-overview",
+      "chinese-pit-bike-wiring-ssr-apollo-coolster-taotao"
+    ]
+  },
+  {
+    "id": "ct70-clone-halfwave",
+    "model_name": "CT70 Clone CDI Half-Wave",
+    "model_family": "CT70/Clone",
+    "production_years": "varies",
+    "key_identifiers": [
+      "AC CDI",
+      "Half-wave charging"
+    ],
+    "related_diagrams": [
+      "diagrams/ct70-clone-halfwave.png"
+    ],
+    "related_guides": [
+      "honda-standard-wire-color-codes",
+      "clone-engine-wire-colors-lifan-yx-zongshen",
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "ct70-k0-1969-1971-complete-wiring",
+      "ct70-k1-hk1-1972-complete-wiring",
+      "ct70-k2-k4-1973-1976-complete-wiring",
+      "ct70-later-models-1977-1982-wiring",
+      "ct70-12v-re-issue-1991-1994-complete-wiring"
+    ]
+  },
+  {
+    "id": "ct70-k0-expanded",
+    "model_name": "CT70 K0",
+    "years": [
+      "1969",
+      "1970",
+      "1971"
+    ],
+    "generation": "K0",
+    "engine_type": "Honda CT70E 6V points",
+    "electrical_system": "6V battery points system",
+    "ignition_type": "points",
+    "battery_equipped": true,
+    "key_identifiers": [
+      "grease-filled pogo forks",
+      "integrated speedometer bucket",
+      "white translucent plastic dual-outlet tank",
+      "early double-diamond seat",
+      "early small taillight",
+      "4.00-10 tires"
+    ],
+    "common_issues": [
+      "battery tray rust",
+      "steering neck rust",
+      "fuel tank cradle rust",
+      "seized brake cam",
+      "weak grounds after restoration",
+      "worn pogo fork internals"
+    ],
+    "related_workshop": [
+      "brake-cam-lubrication",
+      "split-rim-alignment",
+      "chain-tension-ct70"
+    ],
+    "related_restoration": [
+      "ct70-translucent-tank-k0-hk0",
+      "ct70-forks-evolution",
+      "ct70-candy-paint-system",
+      "ct70-rust-inspection-areas"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "weak-charging",
+      "dim-lights",
+      "brake-sticking"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx"
+  },
+  {
+    "id": "ct70-hk0-expanded",
+    "model_name": "CT70 HK0",
+    "years": [
+      "1970",
+      "1971"
+    ],
+    "generation": "HK0",
+    "engine_type": "Honda CT70HE 4-speed manual",
+    "electrical_system": "6V battery points system",
+    "ignition_type": "points",
+    "battery_equipped": true,
+    "key_identifiers": [
+      "manual clutch",
+      "CT70H/CT70HE identification",
+      "one-piece footbrake lever",
+      "translucent plastic dual-outlet tank",
+      "early CT70 K0-era body features"
+    ],
+    "common_issues": [
+      "clutch/footbrake identification confusion",
+      "battery tray rust",
+      "brake pivot corrosion",
+      "seized brake cam"
+    ],
+    "related_restoration": [
+      "ct70-h-model-footbrake-lever",
+      "ct70-translucent-tank-k0-hk0"
+    ],
+    "related_troubleshooting": [
+      "brake-sticking",
+      "no-spark"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx"
+  },
+  {
+    "id": "ct70-k1-expanded",
+    "model_name": "CT70 K1 / HK1",
+    "years": [
+      "1972"
+    ],
+    "generation": "K1/HK1",
+    "engine_type": "Honda CT70E or CT70HE depending on model",
+    "electrical_system": "6V Honda system",
+    "ignition_type": "points",
+    "battery_equipped": true,
+    "key_identifiers": [
+      "hydraulic forks",
+      "separate speedometer mounting",
+      "K1 structural refinements",
+      "model-specific ignition switch differences"
+    ],
+    "common_issues": [
+      "restoration part mix-ups",
+      "switch compatibility confusion",
+      "wiring generation confusion"
+    ],
+    "related_restoration": [
+      "ct70-forks-evolution",
+      "ct70-seat-evolution",
+      "ct70-taillight-evolution"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "weak-charging",
+      "dim-lights"
+    ],
+    "verification_level": "high confidence",
+    "source": "BigEasyMinis_CT70_RAW_NOTES_UNEDITED.docx"
+  },
+  {
+    "id": "z50-k1-expanded",
+    "model_name": "Z50 K1",
+    "model_family": "Z50",
+    "production_years": "1969",
+    "generation": "K1",
+    "frame_type": "hardtail",
+    "electrical_system": "6V battery system",
+    "ignition_type": "points",
+    "battery_equipped": true,
+    "turn_signals": false,
+    "key_identifiers": [
+      "Only US Z50 with factory battery",
+      "Hardtail frame",
+      "No factory speedometer"
+    ],
+    "common_issues": [
+      "weak grounds",
+      "old battery wiring",
+      "points/condenser wear"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k1.png"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "dim-lights",
+      "grounding"
+    ],
+    "verification_level": "high"
+  },
+  {
+    "id": "z50-k2-expanded",
+    "model_name": "Z50 K2",
+    "model_family": "Z50",
+    "production_years": "1970–1971",
+    "generation": "K2",
+    "frame_type": "hardtail",
+    "electrical_system": "AC magneto lighting",
+    "ignition_type": "points",
+    "battery_equipped": false,
+    "turn_signals": false,
+    "key_identifiers": [
+      "Hardtail",
+      "No battery",
+      "Simple AC magneto system",
+      "No factory speedometer"
+    ],
+    "common_issues": [
+      "dim lights at idle",
+      "points wear",
+      "aged wiring"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k2.png"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "dim-lights"
+    ],
+    "verification_level": "high"
+  },
+  {
+    "id": "z50-k3-softail-expanded",
+    "model_name": "Z50 K3+ Softail",
+    "model_family": "Z50",
+    "production_years": "1972–1978",
+    "generation": "K3+",
+    "frame_type": "softail",
+    "electrical_system": "AC magneto lighting",
+    "ignition_type": "points",
+    "battery_equipped": false,
+    "turn_signals": false,
+    "key_identifiers": [
+      "Rear suspension added",
+      "No factory battery",
+      "No factory speedometer"
+    ],
+    "common_issues": [
+      "dim AC lights",
+      "points/condenser service",
+      "grounding after restoration"
+    ],
+    "related_diagrams": [
+      "diagrams/z50-k3-softail.png"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "dim-lights",
+      "grounding"
+    ],
+    "verification_level": "high"
+  },
+  {
+    "id": "atc70-overview",
+    "model_name": "ATC70",
+    "model_family": "ATC70",
+    "production_years": "1973–1985",
+    "generation": "ATC70",
+    "frame_type": "three-wheeler",
+    "electrical_system": "varies by year and equipment",
+    "ignition_type": "points/CDI depending year and modifications",
+    "battery_equipped": false,
+    "turn_signals": false,
+    "key_identifiers": [
+      "three-wheel Honda mini platform",
+      "commonly modified with clone engines",
+      "simple lighting/electrical needs"
+    ],
+    "common_issues": [
+      "engine swaps",
+      "lighting conversion confusion",
+      "brake service issues"
+    ],
+    "related_troubleshooting": [
+      "no-spark",
+      "clone-swap-electrical-problem",
+      "brake-sticking"
+    ],
+    "verification_level": "research-based"
+  }
+]

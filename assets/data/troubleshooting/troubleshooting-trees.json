@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "no-spark",
+    "title": "No Spark Diagnostic Engine",
+    "summary": "Guided no-spark troubleshooting for Honda points systems and clone CDI systems.",
+    "systems": [
+      "ignition",
+      "wiring",
+      "grounding"
+    ],
+    "symptoms": [
+      "no spark",
+      "weak spark",
+      "intermittent spark"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Points ignition or CDI?",
+      "6V or 12V?",
+      "Stock harness or swapped/modified?"
+    ],
+    "quick_checks": [
+      "Confirm kill switch is not grounding ignition.",
+      "Check coil wire and spark plug cap connection.",
+      "Check main grounds and engine/frame ground path.",
+      "Inspect stator/ignition connector for unplugged or damaged wires.",
+      "Check fuse and battery on battery-dependent systems."
+    ],
+    "diagnostic_branches": {
+      "honda_points": [
+        "Inspect and clean points.",
+        "Set point gap.",
+        "Inspect condenser.",
+        "Check ignition coil and plug cap.",
+        "Verify flywheel/timing condition."
+      ],
+      "clone_cdi": [
+        "Identify AC vs DC CDI.",
+        "Check stator exciter output.",
+        "Check pickup coil signal.",
+        "Verify CDI pinout.",
+        "Verify coil ground and engine ground."
+      ],
+      "restored_or_powdercoated": [
+        "Perform continuity test between engine, frame, battery negative, and harness ground."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "poor ground",
+        "weight": "very high"
+      },
+      {
+        "cause": "kill switch fault",
+        "weight": "high"
+      },
+      {
+        "cause": "dirty/incorrect points gap",
+        "weight": "high for Honda points"
+      },
+      {
+        "cause": "bad condenser",
+        "weight": "high for Honda points"
+      },
+      {
+        "cause": "wrong CDI type or pinout",
+        "weight": "high for clone swaps"
+      },
+      {
+        "cause": "failed stator/pickup",
+        "weight": "medium"
+      }
+    ],
+    "related_guides": [
+      "grounds-1-rule",
+      "stock-6v-points-ignition-how-it-works",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-pin-conversions-6-pin-to-4-pin"
+    ],
+    "related_diagrams": [
+      "ct70-k0.png",
+      "clone-halfwave.png",
+      "ct70-clone-halfwave.png"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "wrong-cdi-type-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "basic inspection",
+      "voltage/continuity testing",
+      "compatibility analysis",
+      "advanced diagnostics"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 2",
+    "tags": [
+      "no spark",
+      "ignition",
+      "cdi",
+      "points",
+      "grounding",
+      "clone swap"
+    ]
+  },
+  {
+    "id": "weak-charging",
+    "title": "Weak Charging Diagnostic Engine",
+    "summary": "Guided diagnosis for dead batteries, low voltage, weak charge, and unstable charging systems.",
+    "systems": [
+      "charging",
+      "stator",
+      "regulator",
+      "battery",
+      "grounding"
+    ],
+    "symptoms": [
+      "weak charge",
+      "dead battery",
+      "battery dying",
+      "low voltage"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Points ignition or CDI?",
+      "6V or 12V?",
+      "Stock harness or swapped/modified?"
+    ],
+    "quick_checks": [
+      "Measure battery voltage engine off.",
+      "Measure battery voltage running.",
+      "Inspect main grounds.",
+      "Confirm regulator/rectifier wiring.",
+      "Check stator plug and wire condition.",
+      "Verify bulbs/accessories are not overloading the system."
+    ],
+    "diagnostic_branches": {
+      "stock_6v": [
+        "Check battery condition.",
+        "Inspect rectifier.",
+        "Check stator output.",
+        "Verify correct 6V bulbs."
+      ],
+      "clone_12v": [
+        "Identify half-wave vs full-wave stator.",
+        "Verify regulator matches stator style.",
+        "Check battery support.",
+        "Inspect DC output."
+      ],
+      "led_conversion": [
+        "Verify flasher compatibility.",
+        "Check regulator stability.",
+        "Confirm LED system is on correct AC/DC side."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "poor grounds",
+        "weight": "very high"
+      },
+      {
+        "cause": "bad battery",
+        "weight": "high"
+      },
+      {
+        "cause": "incorrect regulator/rectifier",
+        "weight": "high for clone swaps"
+      },
+      {
+        "cause": "weak stator output",
+        "weight": "medium/high"
+      },
+      {
+        "cause": "AC/DC mismatch",
+        "weight": "high for LED conversions"
+      },
+      {
+        "cause": "lighting overload",
+        "weight": "medium"
+      }
+    ],
+    "related_guides": [
+      "regulator-rectifier-what-it-does",
+      "ac-voltage-regulator-shunt-type",
+      "grounds-1-rule",
+      "cdi-full-wave-how-to-identify-wire"
+    ],
+    "related_diagrams": [
+      "ct70-k1.png",
+      "ct70-k2-k4.png",
+      "clone-halfwave.png"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "regulator-mismatch-warning",
+      "led-load-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "basic inspection",
+      "voltage/continuity testing",
+      "compatibility analysis",
+      "advanced diagnostics"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 2",
+    "tags": [
+      "charging",
+      "weak charge",
+      "dead battery",
+      "regulator",
+      "stator",
+      "half-wave",
+      "full-wave"
+    ]
+  },
+  {
+    "id": "dim-lights",
+    "title": "Dim Lights Diagnostic Engine",
+    "summary": "Guided diagnosis for weak, flickering, or unstable lights.",
+    "systems": [
+      "lighting",
+      "charging",
+      "grounding"
+    ],
+    "symptoms": [
+      "dim lights",
+      "weak lights",
+      "flickering lights"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Points ignition or CDI?",
+      "6V or 12V?",
+      "Stock harness or swapped/modified?"
+    ],
+    "quick_checks": [
+      "Check battery voltage if battery-equipped.",
+      "Inspect bulb voltage rating.",
+      "Check headlight/tail ground.",
+      "Inspect switch contacts.",
+      "Inspect stator/regulator output."
+    ],
+    "diagnostic_branches": {
+      "stock_6v": [
+        "Confirm correct 6V bulbs.",
+        "Understand normal 6V idle dimness.",
+        "Check rectifier and battery health."
+      ],
+      "clone_swap": [
+        "Confirm AC/DC lighting path.",
+        "Check regulator.",
+        "Verify LED compatibility."
+      ],
+      "turn_signal_models": [
+        "Check flasher relay and signal grounds."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "weak ground",
+        "weight": "very high"
+      },
+      {
+        "cause": "wrong bulb voltage",
+        "weight": "high"
+      },
+      {
+        "cause": "weak charging output",
+        "weight": "high"
+      },
+      {
+        "cause": "bad switch contacts",
+        "weight": "medium"
+      },
+      {
+        "cause": "LED/regulator mismatch",
+        "weight": "high for LED swaps"
+      }
+    ],
+    "related_guides": [
+      "ac-vs-dc-lighting-plain-english-explanation",
+      "6v-to-12v-speedometer-bulb-upgrade",
+      "12v-flasher-relay-complete-reference"
+    ],
+    "related_diagrams": [
+      "ct70-k2-k4.png",
+      "z50-k1.png",
+      "clone-halfwave.png"
+    ],
+    "warnings": [
+      "led-load-warning",
+      "wrong-bulb-voltage-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "basic inspection",
+      "voltage/continuity testing",
+      "compatibility analysis",
+      "advanced diagnostics"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 2",
+    "tags": [
+      "lighting",
+      "dim lights",
+      "6V",
+      "12V",
+      "LED",
+      "grounding"
+    ]
+  },
+  {
+    "id": "brake-sticking",
+    "title": "Brake Sticking Diagnostic Engine",
+    "summary": "Guided diagnosis for dragging, sticking, or locked drum brakes.",
+    "systems": [
+      "brakes",
+      "wheels",
+      "restoration"
+    ],
+    "symptoms": [
+      "brake sticking",
+      "dragging brake",
+      "locked brake",
+      "grabbing brake"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Points ignition or CDI?",
+      "6V or 12V?",
+      "Stock harness or swapped/modified?"
+    ],
+    "quick_checks": [
+      "Confirm brake pedal/lever returns freely.",
+      "Check brake cable adjustment.",
+      "Inspect brake cam pivot.",
+      "Inspect return spring.",
+      "Inspect shoe installation."
+    ],
+    "diagnostic_branches": {
+      "ct70_z50_atc70": [
+        "Remove hub if needed.",
+        "Pull and clean brake cam.",
+        "Lubricate cam pivot lightly.",
+        "Inspect shoes, springs, and drum surface."
+      ],
+      "restored_bike": [
+        "Check powdercoat/paint buildup around pivots and hardware."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "seized brake cam",
+        "weight": "very high"
+      },
+      {
+        "cause": "dried grease/corrosion",
+        "weight": "very high"
+      },
+      {
+        "cause": "incorrect shoe installation",
+        "weight": "medium"
+      },
+      {
+        "cause": "weak/missing return spring",
+        "weight": "medium"
+      },
+      {
+        "cause": "over-tight cable adjustment",
+        "weight": "medium"
+      }
+    ],
+    "related_guides": [
+      "brake-cam-lubrication",
+      "brake-shoe-chamfering"
+    ],
+    "related_diagrams": [],
+    "warnings": [
+      "brake-grease-contamination-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "basic inspection",
+      "voltage/continuity testing",
+      "compatibility analysis",
+      "advanced diagnostics"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 2",
+    "tags": [
+      "brakes",
+      "brake sticking",
+      "drum brake",
+      "brake cam",
+      "workshop"
+    ]
+  },
+  {
+    "id": "grounding",
+    "title": "Grounding Diagnostic Engine",
+    "summary": "Guided diagnosis for grounding failures across ignition, charging, and lighting systems.",
+    "systems": [
+      "grounding",
+      "wiring",
+      "charging",
+      "ignition",
+      "lighting"
+    ],
+    "symptoms": [
+      "intermittent spark",
+      "weak charge",
+      "dim lights",
+      "random electrical issue"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Points ignition or CDI?",
+      "6V or 12V?",
+      "Stock harness or swapped/modified?"
+    ],
+    "quick_checks": [
+      "Check battery negative to frame.",
+      "Check engine to frame continuity.",
+      "Check harness ground points.",
+      "Scrape paint/powdercoat at ground contact points as needed.",
+      "Verify regulator ground."
+    ],
+    "diagnostic_branches": {
+      "restored_or_powdercoated": [
+        "Run continuity tests after paint/powdercoat.",
+        "Use star-ground method where appropriate."
+      ],
+      "clone_swap": [
+        "Verify engine ground, regulator ground, CDI ground, and lighting ground are common where required."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "paint/powdercoat isolating grounds",
+        "weight": "very high"
+      },
+      {
+        "cause": "loose ground wire",
+        "weight": "high"
+      },
+      {
+        "cause": "corroded ground terminal",
+        "weight": "high"
+      },
+      {
+        "cause": "bad regulator ground",
+        "weight": "medium/high"
+      },
+      {
+        "cause": "engine not bonded to frame",
+        "weight": "high for swaps"
+      }
+    ],
+    "related_guides": [
+      "grounds-1-rule",
+      "ground-star-method-one-clean-ground-point-for-everything"
+    ],
+    "related_diagrams": [],
+    "warnings": [
+      "powdercoat-grounding-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "basic inspection",
+      "voltage/continuity testing",
+      "compatibility analysis",
+      "advanced diagnostics"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 2",
+    "tags": [
+      "grounding",
+      "grounds",
+      "electrical",
+      "powdercoat",
+      "clone swap"
+    ]
+  },
+  {
+    "id": "clone-swap-electrical-problem",
+    "title": "Clone Swap Electrical Problem Engine",
+    "summary": "Guided diagnosis for electrical problems after installing a Lifan/YX/Zongshen style clone engine.",
+    "systems": [
+      "clone",
+      "CDI",
+      "charging",
+      "grounding",
+      "compatibility"
+    ],
+    "symptoms": [
+      "no spark",
+      "dim lights",
+      "weak charging",
+      "battery dying",
+      "intermittent spark"
+    ],
+    "intake_questions": [
+      "What engine brand/family?",
+      "AC CDI or DC CDI?",
+      "How many stator wires?",
+      "Using stock Honda harness or clone harness?",
+      "Battery or batteryless?",
+      "LED lights installed?"
+    ],
+    "quick_checks": [
+      "Confirm engine case has a clean ground to frame.",
+      "Confirm CDI plug pinout matches harness.",
+      "Confirm regulator/rectifier type matches stator.",
+      "Inspect kill-switch circuit for accidental ground.",
+      "Verify all bullet connectors are tight and clean."
+    ],
+    "diagnostic_branches": [
+      {
+        "name": "No spark after swap",
+        "steps": [
+          "Identify CDI type.",
+          "Verify stator exciter output.",
+          "Verify pickup coil signal.",
+          "Test coil and plug cap.",
+          "Check kill wire is not grounded."
+        ]
+      },
+      {
+        "name": "Battery not charging after swap",
+        "steps": [
+          "Identify half-wave vs full-wave stator.",
+          "Confirm regulator/rectifier compatibility.",
+          "Check DC output at battery.",
+          "Verify grounds.",
+          "Check lighting load."
+        ]
+      }
+    ],
+    "common_failures": [
+      {
+        "failure": "bad or missing engine/frame ground",
+        "likelihood": "very high"
+      },
+      {
+        "failure": "AC/DC CDI mismatch",
+        "likelihood": "high"
+      },
+      {
+        "failure": "wrong regulator/rectifier",
+        "likelihood": "high"
+      },
+      {
+        "failure": "clone harness pin mismatch",
+        "likelihood": "medium-high"
+      }
+    ],
+    "related_guides": [
+      "ct70-clone-cdi-engine-swap-complete-step-by-step-guide",
+      "cdi-half-wave-how-to-identify-wire",
+      "cdi-full-wave-how-to-identify-wire"
+    ],
+    "related_diagrams": [
+      "clone-halfwave.png",
+      "ct70-clone-halfwave.png"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "wrong-cdi-type-warning",
+      "led-charging-warning"
+    ],
+    "tags": [
+      "clone",
+      "swap",
+      "CDI",
+      "charging",
+      "grounding",
+      "compatibility"
+    ],
+    "common_failures_weighted": [
+      {
+        "cause": "poor engine/frame ground",
+        "weight": "very high",
+        "reason": "Clone swaps often lose the original Honda ground path or rely on painted/powdercoated contact."
+      },
+      {
+        "cause": "wrong CDI type or pinout",
+        "weight": "high",
+        "reason": "Connector shape does not guarantee the wires are in the correct positions."
+      },
+      {
+        "cause": "regulator does not match stator output",
+        "weight": "high",
+        "reason": "Half-wave/full-wave confusion causes charging and lighting problems."
+      },
+      {
+        "cause": "weak connector quality",
+        "weight": "medium",
+        "reason": "Budget clone harness terminals can be loose or poorly crimped."
+      }
+    ]
+  },
+  {
+    "id": "battery-drain",
+    "title": "Battery Drain Diagnostic Engine",
+    "summary": "Guided diagnosis for batteries that go dead on Honda mini and clone systems.",
+    "systems": [
+      "battery",
+      "charging",
+      "wiring",
+      "regulator"
+    ],
+    "symptoms": [
+      "battery dead",
+      "battery drains",
+      "won't stay charged",
+      "weak charging"
+    ],
+    "intake_questions": [
+      "Does the bike have a battery from factory?",
+      "6V or 12V?",
+      "Stock or converted?",
+      "Does battery drain sitting or while riding?",
+      "Any LED/accessory additions?"
+    ],
+    "quick_checks": [
+      "Charge and load-test battery.",
+      "Check charging voltage at battery.",
+      "Inspect key switch for staying powered.",
+      "Check for accessories wired direct to battery.",
+      "Verify regulator output."
+    ],
+    "diagnostic_branches": [
+      {
+        "name": "Dies while riding",
+        "steps": [
+          "Check stator output.",
+          "Check regulator/rectifier output.",
+          "Check grounds.",
+          "Check lighting/accessory load."
+        ]
+      },
+      {
+        "name": "Drains while parked",
+        "steps": [
+          "Check key switch OFF draw.",
+          "Disconnect accessories.",
+          "Inspect harness for shorts.",
+          "Check battery condition."
+        ]
+      }
+    ],
+    "common_failures": [
+      {
+        "failure": "weak or old battery",
+        "likelihood": "high"
+      },
+      {
+        "failure": "no charging output",
+        "likelihood": "high"
+      },
+      {
+        "failure": "accessory wired hot all the time",
+        "likelihood": "medium"
+      },
+      {
+        "failure": "incorrect regulator/rectifier",
+        "likelihood": "medium-high"
+      }
+    ],
+    "related_guides": [
+      "regulator-rectifier-what-it-does-why-voltage-control-matters",
+      "grounds-the-1-rule-of-motorcycle-wiring"
+    ],
+    "related_diagrams": [
+      "ct70-k1.png",
+      "ct70-k2-k4.png",
+      "ct70-clone-halfwave.png"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "led-charging-warning"
+    ],
+    "tags": [
+      "battery",
+      "charging",
+      "drain",
+      "regulator",
+      "grounding"
+    ],
+    "common_failures_weighted": [
+      {
+        "cause": "battery not being charged",
+        "weight": "very high",
+        "reason": "A weak stator/regulator setup makes the battery look bad even when the battery is not the root cause."
+      },
+      {
+        "cause": "incorrect regulator/rectifier wiring",
+        "weight": "high",
+        "reason": "Wrong AC/DC routing can drain or fail to recharge the battery."
+      },
+      {
+        "cause": "poor grounds",
+        "weight": "high",
+        "reason": "Bad grounds can cause unstable charging and strange electrical behavior."
+      },
+      {
+        "cause": "parasitic draw or stuck switch",
+        "weight": "medium",
+        "reason": "Less common, but possible on modified harnesses."
+      }
+    ]
+  },
+  {
+    "id": "carb-fuel-no-start",
+    "title": "Carburetor & Fuel No-Start Diagnostic Engine",
+    "summary": "Guided diagnosis for no-start and running problems caused by carburetor issues, fuel delivery problems, and air/fuel mixture faults on Honda CT70, Z50, ATC70, and clone mini bikes.",
+    "systems": [
+      "carburetor",
+      "fuel",
+      "intake",
+      "ignition"
+    ],
+    "symptoms": [
+      "no start",
+      "won't start",
+      "hard to start",
+      "runs rough",
+      "bogs out",
+      "dies after warmup",
+      "floods",
+      "black smoke",
+      "no fuel",
+      "fuel overflow"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Was it running before \u2014 or has it never run for you?",
+      "Has it been sitting in storage?",
+      "Is there fresh fuel in the tank?",
+      "Do you have spark confirmed?"
+    ],
+    "quick_checks": [
+      "Confirm you have spark first \u2014 carb diagnosis only makes sense with confirmed ignition.",
+      "Check fuel petcock is in ON or RES position.",
+      "Check that fuel flows freely from the petcock with the line disconnected.",
+      "Remove and inspect the air filter \u2014 a clogged filter causes rich running.",
+      "Check if the choke is stuck closed (causes flooding and hard start when warm).",
+      "Look for fuel overflow from the carb overflow tube \u2014 indicates stuck or dirty float needle."
+    ],
+    "diagnostic_branches": {
+      "sitting_bike_storage": [
+        "Old fuel is the #1 cause. Drain tank and carb completely \u2014 do not skip this.",
+        "Remove carb and disassemble. Inspect all jets, needle jet, emulsion tube, and float bowl.",
+        "Soak carb in cleaner or use ultrasonic cleaner if available.",
+        "Check all passages with compressed air \u2014 every passage must be clear.",
+        "Inspect float for fuel inside (shake it \u2014 sloshing means it is waterlogged and must be replaced).",
+        "Inspect float needle tip for groove or flat spot \u2014 replace if worn.",
+        "Inspect pilot/slow jet \u2014 this tiny jet clogs first and causes idle and low-speed problems.",
+        "Replace all jets and needle if in doubt \u2014 clone carb jet kits are inexpensive."
+      ],
+      "fresh_bike_no_start": [
+        "Confirm petcock fuel flow \u2014 disconnect fuel line at carb and let fuel flow into a container.",
+        "Check choke operation \u2014 choke closed for cold start, open after warmup.",
+        "Confirm correct main jet size for engine displacement.",
+        "Check air/fuel mixture screw setting \u2014 factory starting point is 1.5 turns out from lightly seated.",
+        "Verify intake manifold is sealing \u2014 air leak causes lean condition and hard start.",
+        "Check throttle slide moves freely and returns fully to closed position."
+      ],
+      "runs_then_dies": [
+        "Fuel starvation is the most common cause \u2014 check petcock flow rate under load.",
+        "Check fuel tank vent \u2014 a blocked vent creates vacuum that stops fuel flow.",
+        "Inspect float level \u2014 if set too low, fuel runs out under sustained throttle.",
+        "Check fuel line for kinks or internal deterioration (old rubber lines collapse under suction).",
+        "Check for air leak at carb-to-manifold boot or O-ring."
+      ],
+      "flooding_overflow": [
+        "Fuel overflowing from the overflow tube means the float needle is not seating.",
+        "Remove float bowl. Inspect needle tip and seat for debris or wear.",
+        "Tap carb body gently with a screwdriver handle \u2014 sometimes unsticks a stuck float needle.",
+        "Check float height \u2014 compare to spec for your carb model.",
+        "Replace float needle and seat if cleaning does not resolve."
+      ],
+      "clone_carb_notes": [
+        "Clone carbs (PZ19, PZ20, PZ22) use metric jets. Verify jet size matches engine cc.",
+        "Clone carb pilot jets clog easily. Always clean pilot jet and its passage first.",
+        "Many clone carbs come with incorrect main jet sizing from the factory \u2014 rejet if needed.",
+        "Air/fuel screw on some clone carbs is covered by a plug \u2014 drill out if adjustment is needed."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "varnished/clogged jets from old fuel",
+        "weight": "very high"
+      },
+      {
+        "cause": "stuck or worn float needle causing flooding",
+        "weight": "high"
+      },
+      {
+        "cause": "clogged pilot jet",
+        "weight": "high"
+      },
+      {
+        "cause": "blocked fuel tank vent",
+        "weight": "high"
+      },
+      {
+        "cause": "air leak at intake manifold",
+        "weight": "medium"
+      },
+      {
+        "cause": "wrong jet size on clone carb",
+        "weight": "medium"
+      },
+      {
+        "cause": "waterlogged float",
+        "weight": "medium"
+      },
+      {
+        "cause": "stuck choke plate",
+        "weight": "medium"
+      }
+    ],
+    "related_guides": [
+      "carburetor-cleaning-ct70-z50",
+      "compression-test-procedure"
+    ],
+    "related_diagrams": [],
+    "warnings": [
+      "never-run-without-air-filter",
+      "old-fuel-damage-warning"
+    ],
+    "difficulty_progression": [
+      "quick checks",
+      "fuel flow verification",
+      "carb removal and inspection",
+      "jet cleaning and replacement",
+      "float and needle service",
+      "jetting and mixture adjustment"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 1",
+    "tags": [
+      "carburetor",
+      "carb",
+      "fuel",
+      "no start",
+      "hard start",
+      "flooding",
+      "overflow",
+      "pilot jet",
+      "main jet",
+      "float",
+      "choke",
+      "clone carb",
+      "pz19",
+      "pz20",
+      "storage"
+    ]
+  },
+  {
+    "id": "mechanical-no-start",
+    "title": "Mechanical No-Start Diagnostic Engine",
+    "summary": "Guided diagnosis for no-start conditions caused by mechanical failures \u2014 low or no compression, valve problems, seized engines, and mechanical faults that prevent starting regardless of ignition and fuel condition.",
+    "systems": [
+      "engine",
+      "compression",
+      "valves",
+      "top end",
+      "bottom end"
+    ],
+    "symptoms": [
+      "no start",
+      "won't kick over",
+      "kicks with no resistance",
+      "kicks too easily",
+      "engine locked up",
+      "seized",
+      "low compression",
+      "no compression",
+      "backfires through carb",
+      "backfires through exhaust"
+    ],
+    "intake_questions": [
+      "What bike/model is it?",
+      "Honda engine or clone engine?",
+      "Does the kick starter have normal resistance, or does it kick through with no resistance?",
+      "Has the engine been sitting? For how long?",
+      "Was it running before it stopped \u2014 or has it never run for you?",
+      "Has it been exposed to water or flooding?"
+    ],
+    "quick_checks": [
+      "Confirm ignition and fuel are ruled out first \u2014 mechanical diagnosis only after spark and fuel are confirmed.",
+      "Perform a compression test \u2014 this is the single most important mechanical diagnostic step.",
+      "Normal compression: 120\u2013150 PSI for a healthy Honda or clone 70cc engine. Below 90 PSI is a problem.",
+      "Listen and feel during kicking \u2014 normal resistance means mechanical engagement is good.",
+      "Check for hydraulic lock \u2014 remove spark plug and look for fuel or oil in the cylinder before kicking.",
+      "Check engine turns over by hand \u2014 remove plug and slowly kick to feel for binding."
+    ],
+    "diagnostic_branches": {
+      "low_or_no_compression": [
+        "Perform wet compression test: add a teaspoon of oil through plug hole, retest.",
+        "If compression rises significantly with oil, rings are worn or damaged \u2014 top end service needed.",
+        "If compression does not rise with oil, valves are the likely cause \u2014 valve adjustment or valve job needed.",
+        "Check valve clearance \u2014 out-of-spec valves are common on bikes that have never been adjusted.",
+        "Inspect valve cover gasket area for oil leaks that indicate valve train wear.",
+        "On clone engines, check for broken or collapsed valve springs \u2014 common failure on cheap clones."
+      ],
+      "seized_engine": [
+        "Do not force a seized engine. Identify the cause before attempting to free it.",
+        "Heat seizure: piston has welded to cylinder wall from overheating. Usually caused by running lean, no oil, or wrong oil.",
+        "Rust seizure: common on long-stored bikes. Try penetrating oil through spark plug hole, wait 24 hours.",
+        "To free a rust seizure: soak with penetrating oil, tap piston lightly through plug hole with a wooden dowel \u2014 never metal on metal.",
+        "Inspect cylinder bore for scoring after freeing \u2014 scored bores must be bored and honed or replaced.",
+        "A seized engine that was forced will have damage \u2014 inspect carefully before reassembly."
+      ],
+      "kicks_with_no_resistance": [
+        "No kick resistance almost always means no compression \u2014 go to low/no compression branch.",
+        "Check if cam chain has jumped a tooth \u2014 timing off by one tooth dramatically reduces compression.",
+        "On clone engines, check cam chain tensioner \u2014 automatic tensioners fail and allow chain slack.",
+        "Inspect for a hole in the piston \u2014 rare but possible on overheated or over-revved engines.",
+        "Check for a broken connecting rod \u2014 bike will kick freely with no resistance and no compression."
+      ],
+      "backfire_diagnosis": [
+        "Backfire through carb (intake backfire): usually a lean condition, air leak, or valve timing issue.",
+        "Backfire through exhaust: usually a rich condition, late ignition timing, or exhaust valve not seating.",
+        "On points bikes, check timing \u2014 retarded timing causes exhaust backfire on deceleration.",
+        "Check for exhaust valve not fully closing \u2014 carbon buildup on valve face is common."
+      ],
+      "storage_mechanical_issues": [
+        "Check cam lobes for flat spots from long-term storage \u2014 camshaft sits against lobes under valve spring pressure.",
+        "Check cylinder bore for surface rust \u2014 light surface rust can be honed out, deep pitting requires bore.",
+        "Inspect all gaskets \u2014 head gasket failure causes compression loss between cylinders (not applicable on single but can leak to atmosphere).",
+        "Check crankcase breather is clear \u2014 a blocked breather can pressurize the crankcase and push oil past rings."
+      ]
+    },
+    "common_failures_weighted": [
+      {
+        "cause": "worn piston rings \u2014 low compression",
+        "weight": "very high on older engines"
+      },
+      {
+        "cause": "out-of-spec valve clearance",
+        "weight": "very high \u2014 most common missed service item"
+      },
+      {
+        "cause": "jumped cam chain \u2014 timing off",
+        "weight": "high on clone engines"
+      },
+      {
+        "cause": "rust seizure from storage",
+        "weight": "high on long-stored bikes"
+      },
+      {
+        "cause": "failed clone valve spring",
+        "weight": "medium"
+      },
+      {
+        "cause": "heat seizure from running lean",
+        "weight": "medium"
+      },
+      {
+        "cause": "broken connecting rod",
+        "weight": "low \u2014 but kicks completely free"
+      }
+    ],
+    "related_guides": [
+      "compression-test-procedure",
+      "carburetor-cleaning-ct70-z50"
+    ],
+    "related_diagrams": [],
+    "warnings": [
+      "never-force-seized-engine-warning",
+      "compression-test-before-top-end-warning"
+    ],
+    "difficulty_progression": [
+      "compression test",
+      "wet compression test",
+      "valve clearance check",
+      "cam chain inspection",
+      "top end teardown and inspection",
+      "cylinder bore measurement and service"
+    ],
+    "verification_level": "high confidence",
+    "status": "structured pass 1",
+    "tags": [
+      "no start",
+      "compression",
+      "low compression",
+      "seized",
+      "valve",
+      "cam chain",
+      "top end",
+      "rings",
+      "piston",
+      "mechanical",
+      "storage",
+      "clone engine",
+      "backfire"
+    ]
+  }
+]

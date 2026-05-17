@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tr-01-transmission-map",
+    "section": "52",
+    "title": "Transmission Map — Main Shaft, Counter Shaft, Shift Drum",
+    "category": "Transmission",
+    "summary": "How the horizontal Honda transmission is laid out — main shaft, counter shaft, shift drum, and shift forks explained.",
+    "tags": ["transmission", "main shaft", "counter shaft", "shift drum", "shift forks", "ct70", "z50", "atc70"],
+    "keywords": ["main shaft", "counter shaft", "shift drum", "shift forks", "transmission map", "3-speed", "4-speed", "gear layout"],
+    "body_html": "<div class=\"ea-section\"><h3>Transmission Map</h3><table class=\"ea-table\"><tr><th>Component</th><th>Description</th></tr><tr><td>Main Shaft (Input)</td><td>Connected to clutch. Holds smaller gears. In 3-speed: smallest gear = 1st.</td></tr><tr><td>Counter Shaft (Output)</td><td>Exits engine, holds front sprocket. Holds larger gears. In 3-speed: largest gear = 1st.</td></tr><tr><td>Shift Drum</td><td>Cylindrical brain of transmission. Channels cut into it guide shift forks through gears. Not interchangeable between 3-speed and 4-speed.</td></tr><tr><td>Shift Forks</td><td>Two forks (3-speed), three forks (4-speed). Inspect tips for blueing or wear = grinding against gears. Thinner fork goes LEFT.</td></tr></table><div class=\"ea-tip\"><strong>💡 Cross-Model Note</strong><p>Internal layout nearly identical across Z50/CT70/ATC70 but gear ratios and shift patterns differ by Shift Drum and Shift Star used.</p></div></div>",
+    "body_text": "Main Shaft (Input): connected to clutch, holds smaller gears, in 3-speed smallest gear = 1st. Counter Shaft (Output): exits engine, holds front sprocket, holds larger gears, in 3-speed largest gear = 1st. Shift Drum: cylindrical brain, channels guide shift forks, not interchangeable between 3-speed and 4-speed. Shift Forks: two forks (3-speed), three forks (4-speed), inspect tips for blueing or wear, thinner fork goes left.",
+    "models": ["ct70", "z50", "atc70"],
+    "status": "verified"
+  },
+  {
+    "id": "tr-02-assembly-checklist",
+    "section": "53",
+    "title": "No-Fail Transmission Assembly Checklist",
+    "category": "Transmission",
+    "summary": "Critical checks before closing the cases — neutral verification, dog inspection, and snap ring placement.",
+    "tags": ["transmission", "assembly", "neutral", "dogs", "snap rings", "shims", "ct70", "z50"],
+    "keywords": ["neutral verification", "engagement dogs", "snap rings", "shims", "thrust washer", "transmission assembly", "rounded dogs"],
+    "body_html": "<div class=\"ea-section\"><h3>No-Fail Transmission Assembly Checklist</h3><div class=\"ea-phase\"><strong>✅ Neutral Verification</strong><p>Before closing cases, rotate shift drum to Neutral. Main Shaft should spin freely WITHOUT Counter Shaft moving.</p><div class=\"ea-alert\"><strong>Both moving = mis-timed. Find it before closing.</strong></div></div><div class=\"ea-phase\"><strong>✅ Dog Inspection</strong><p>Check tabs (dogs) on gear sides and the notches they engage. Rounded edges = pops out of gear under load. Do not reassemble with worn dogs.</p></div><div class=\"ea-phase\"><strong>✅ Snap Rings and Shims</strong><p>Every thrust washer and snap ring must be in exact factory position. Missing shim = too much side-play = missed shifts and internal wear.</p></div></div>",
+    "body_text": "Neutral Verification: rotate shift drum to neutral, main shaft should spin freely without counter shaft moving. Both moving = mis-timed. Dog Inspection: check tabs on gear sides. Rounded edges = pops out of gear under load. Do not reassemble with worn dogs. Snap Rings and Shims: every thrust washer and snap ring must be in exact factory position. Missing shim = missed shifts and internal wear.",
+    "models": ["ct70", "z50", "atc70"],
+    "status": "verified"
+  },
+  {
+    "id": "tr-03-shift-fork-orientation",
+    "section": "54",
+    "title": "Shift Fork Orientation Guide",
+    "category": "Transmission",
+    "summary": "An upside-down or reversed fork causes lockup or ghost-shifting. The most vital assembly reference for internal transmission work.",
+    "tags": ["transmission", "shift forks", "orientation", "4-speed", "3-speed", "assembly", "ct70", "z50"],
+    "keywords": ["shift fork orientation", "L fork", "R fork", "C fork", "follower pin", "claw rule", "4-speed gotchas", "shift star", "fork throw"],
+    "body_html": "<div class=\"ea-section\"><h3>Shift Fork Orientation Guide</h3><p>An upside-down or reversed fork causes lockup or ghost-shifting.</p><div class=\"ea-tip\"><strong>🔧 Basic Rules</strong><ul><li><strong>L fork</strong> = Counter Shaft (sprocket side). <strong>R fork</strong> = Main Shaft (clutch side). These are shaft assignments, not just position labels.</li><li>4-speed R fork is noticeably wider to span extra gear width.</li><li>Stamped markings: L, R, and C (Center on 4-speeds). If no markings, measure thickness — thinner fork goes Left.</li><li><strong>Pin Rule:</strong> Follower pin must always face INWARD toward center of shift drum. If pin is not seated in its drum track, cases will not close flush.</li><li><strong>Claw Rule:</strong> Fork fingers must wrap around the grooved slider gear. If resting on gear teeth = cases will not close.</li></ul></div><div class=\"ea-alert\"><strong>⚠️ 4-Speed Specific Gotchas</strong><ul><li>Center Fork is the ONLY fork on the Main Shaft. Two forks on Main Shaft = engine never shifts correctly.</li><li>4-speed drum has more complex tracks — cannot use 3-speed drum with 4-speed gears.</li><li><strong>Shift Star:</strong> 4-speed = 5 points (1-N-2-3-4). 3-speed = 4 notches (N-1-2-3). Not interchangeable.</li><li>Fork throw length: 4-speed forks have shorter, more precise throw. Using 3-speed forks in 4-speed = forks bend on first shift to 4th.</li><li>Thrust Washers: 4-speed washers are thinner. NEVER mix 3-speed and 4-speed washers — transmission binds or has too much slop.</li></ul></div></div>",
+    "body_text": "An upside-down or reversed fork causes lockup or ghost-shifting. L fork = Counter Shaft (sprocket side). R fork = Main Shaft (clutch side). Thinner fork goes left. Pin Rule: follower pin must face inward toward shift drum center. Claw Rule: fork fingers must wrap around grooved slider gear. 4-Speed Gotchas: Center Fork is ONLY fork on Main Shaft. Shift Star: 4-speed = 5 points, 3-speed = 4 notches, not interchangeable. 4-speed forks have shorter throw — 3-speed forks will bend. 4-speed thrust washers are thinner — never mix.",
+    "models": ["ct70", "z50"],
+    "status": "verified"
+  },
+  {
+    "id": "tr-04-dry-shift-test",
+    "section": "55",
+    "title": "The Dry Shift Test — Pre-Sealant Verification",
+    "category": "Transmission",
+    "summary": "The final check before applying sealant and closing the cases for good. Catches fork reversal, missing snap rings, and mis-indexed gears.",
+    "tags": ["transmission", "dry shift test", "assembly", "verification", "pre-sealant", "4-speed", "ct70", "z50"],
+    "keywords": ["dry shift test", "pre-sealant", "shift drum test", "input shaft", "4th gear", "detent feel", "fork reversed"],
+    "body_html": "<div class=\"ea-section\"><h3>The Dry Shift Test</h3><p>The final check before applying sealant and closing the cases for good.</p><ol><li>Place transmission and shift drum into left case half.</li><li>Hold cases together by hand (no bolts). Rotate shift drum with pliers.</li><li>Spin the input shaft — click through ALL gears and find Neutral.</li><li><strong>4-Speed:</strong> Verify 4th gear (smallest on countershaft) fully engages dogs into adjacent gear.</li></ol><div class=\"ea-tip\"><strong>✅ PASS</strong><p>All forks move freely, all gears engage cleanly, consistent detent feel throughout.</p></div><div class=\"ea-alert\"><strong>❌ FAIL</strong><p>Any binding = fork reversed, pin out of drum track, snap ring missing, or gear indexed wrong. Find it before closing. Do not apply sealant until the test passes.</p></div></div>",
+    "body_text": "Final check before applying sealant. Place transmission and shift drum in left case half. Hold cases together by hand. Rotate shift drum with pliers. Spin input shaft, click through all gears and find neutral. 4-Speed: verify 4th gear fully engages dogs. PASS: all forks move freely, all gears engage cleanly, consistent detent feel. FAIL: any binding = fork reversed, pin out of drum track, snap ring missing, or gear indexed wrong. Find it before closing.",
+    "models": ["ct70", "z50"],
+    "status": "verified"
+  }
+]

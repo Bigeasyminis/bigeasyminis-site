@@ -1,0 +1,663 @@
+[
+  {
+    "id": "no-spark",
+    "triggers": [
+      "no spark",
+      "no fire",
+      "won't fire",
+      "wont fire",
+      "no ignition",
+      "dead ignition",
+      "no spark at plug",
+      "won't start",
+      "wont start",
+      "doesn't start",
+      "does not start",
+      "coil no spark"
+    ],
+    "type": "troubleshooting",
+    "title": "No Spark Diagnosis",
+    "confidence": "Based on our knowledge base, here are the most common causes:",
+    "answer": "No spark is one of the most common issues on CT70, Z50, and clone bikes. Before replacing parts, work through these checks in order.",
+    "quick_checks": [
+      "Check the kill switch first \u2014 disconnect it and test spark directly. A faulty kill switch is the most commonly missed cause.",
+      "Check all ground connections. Paint, powdercoat, or corrosion on ground points kills spark on an otherwise good system.",
+      "Check spark plug condition and gap. New plugs are not always gapped correctly from the factory.",
+      "On points ignition (CT70 K0/K1, early Z50): check points gap \u2014 should be 0.012\u20130.016 inch.",
+      "On CDI systems: confirm AC CDI vs DC CDI \u2014 they are not interchangeable."
+    ],
+    "most_likely": [
+      "Poor or missing ground connection",
+      "Kill switch fault",
+      "Incorrect CDI type (AC vs DC mismatch on clone engines)",
+      "Points gap wrong (points bikes only)",
+      "Failed pickup coil"
+    ],
+    "warnings": [
+      "clone-cdi-mismatch-warning",
+      "powdercoat-grounding-warning",
+      "clone-ground-wire-warning"
+    ],
+    "related_links": [
+      {
+        "label": "No Spark Diagnostic Tree",
+        "url": "troubleshooting.html?id=no-spark"
+      },
+      {
+        "label": "Clone CDI Mismatch Warning",
+        "url": "warnings.html?id=clone-cdi-mismatch-warning"
+      },
+      {
+        "label": "Grounding Diagnostic Tree",
+        "url": "troubleshooting.html?id=grounding"
+      }
+    ]
+  },
+  {
+    "id": "weak-charging",
+    "triggers": [
+      "weak charging",
+      "not charging",
+      "won't charge",
+      "wont charge",
+      "battery not charging",
+      "battery keeps dying",
+      "battery dying",
+      "battery dead",
+      "low voltage",
+      "no charge",
+      "charging issue",
+      "won't stay charged"
+    ],
+    "type": "troubleshooting",
+    "title": "Weak or No Charging Diagnosis",
+    "confidence": "Based on our knowledge base, here are the most likely causes:",
+    "answer": "Weak charging on mini bikes is almost always a ground, regulator, or wiring issue \u2014 not a failed stator. Start cheap before condemning parts.",
+    "quick_checks": [
+      "Check all ground connections first \u2014 a poor ground is the single most common charging failure.",
+      "Test battery voltage with engine running. Should read above 13V on a 12V system at mid-RPM.",
+      "Inspect regulator/rectifier wiring. Confirm it matches your stator type (half-wave vs full-wave).",
+      "Do not replace the stator without testing output first \u2014 stators rarely fail.",
+      "On LED-converted bikes: LEDs change system load and can expose regulator instability."
+    ],
+    "most_likely": [
+      "Poor frame or engine ground",
+      "Incorrect or failed regulator/rectifier",
+      "Bad or worn-out battery",
+      "Half-wave/full-wave component mismatch",
+      "Stator output low (test before replacing)"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "led-charging-warning",
+      "stator-output-test-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Weak Charging Diagnostic Tree",
+        "url": "troubleshooting.html?id=weak-charging"
+      },
+      {
+        "label": "Battery Drain Diagnostic Tree",
+        "url": "troubleshooting.html?id=battery-drain"
+      },
+      {
+        "label": "LED Charging Warning",
+        "url": "warnings.html?id=led-charging-warning"
+      }
+    ]
+  },
+  {
+    "id": "dim-lights",
+    "triggers": [
+      "dim lights",
+      "lights dim",
+      "weak headlight",
+      "headlight dim",
+      "tail light dim",
+      "lights flicker",
+      "light flicker",
+      "dark headlight",
+      "weak lights"
+    ],
+    "type": "troubleshooting",
+    "title": "Dim or Flickering Lights Diagnosis",
+    "confidence": "Based on our knowledge base:",
+    "answer": "Dim lights on mini bikes usually point to a ground issue, wrong bulb voltage, or weak charging \u2014 not a failed stator or coil.",
+    "quick_checks": [
+      "Check ground connections at the headlight bucket, tail light, and frame. These corrode with age.",
+      "Verify bulb voltage matches the system \u2014 6V bulbs in a 12V system burn out; 12V bulbs in a 6V system are very dim.",
+      "Check charging output \u2014 dim lights under load often mean weak charging.",
+      "On powdercoated or freshly painted bikes: verify all ground points are clean bare metal."
+    ],
+    "most_likely": [
+      "Poor ground at light or frame",
+      "Wrong bulb voltage for the system",
+      "Weak charging output",
+      "Corroded connectors in light circuit"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "6v-12v-mixing-warning",
+      "led-charging-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Dim Lights Diagnostic Tree",
+        "url": "troubleshooting.html?id=dim-lights"
+      },
+      {
+        "label": "6V/12V Mixing Warning",
+        "url": "warnings.html?id=6v-12v-mixing-warning"
+      }
+    ]
+  },
+  {
+    "id": "brake-sticking",
+    "triggers": [
+      "brake sticking",
+      "rear brake stuck",
+      "brake locked",
+      "dragging brake",
+      "brake cam",
+      "brake stays on",
+      "sticky brake",
+      "brake won't release",
+      "brake drags",
+      "brake seize"
+    ],
+    "type": "troubleshooting",
+    "title": "Brake Sticking or Dragging",
+    "confidence": "Based on our knowledge base, this is almost always one cause:",
+    "answer": "A sticking rear brake on a CT70 or Z50 is almost always a seized or dry brake cam. This is extremely common on stored or restored bikes.",
+    "quick_checks": [
+      "Pull the rear wheel and remove the brake cam from the hub.",
+      "Clean all corrosion and old dried grease from the cam pivot and bore.",
+      "Apply a small amount of high-temp waterproof grease to the cam pivot only \u2014 not the shoes or drum.",
+      "Verify the cam returns freely before reinstalling shoes.",
+      "Check shoe return spring tension."
+    ],
+    "most_likely": [
+      "Seized or dry brake cam (most common by far)",
+      "Incorrect shoe installation",
+      "Weak return spring",
+      "Contaminated brake shoes"
+    ],
+    "warnings": [
+      "brake-cam-seizure-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Brake Sticking Diagnostic Tree",
+        "url": "troubleshooting.html?id=brake-sticking"
+      },
+      {
+        "label": "Brake Cam Lubrication Guide",
+        "url": "workshop.html?id=brake-cam-lubrication"
+      },
+      {
+        "label": "Brake Cam Seizure Warning",
+        "url": "warnings.html?id=brake-cam-seizure-warning"
+      }
+    ]
+  },
+  {
+    "id": "clone-swap-electrical",
+    "triggers": [
+      "clone swap",
+      "clone engine",
+      "lifan",
+      "yx",
+      "zongshen",
+      "clone electrical",
+      "clone no spark",
+      "clone wiring",
+      "clone cdi",
+      "engine swap",
+      "pit bike motor",
+      "chinese motor",
+      "horizontal engine"
+    ],
+    "type": "troubleshooting",
+    "title": "Clone Engine Swap \u2014 Electrical Checklist",
+    "confidence": "Based on our clone swap knowledge base:",
+    "answer": "Most clone swap electrical problems come from the same five causes. Work through this checklist before replacing any parts.",
+    "quick_checks": [
+      "Install a dedicated ground wire from the engine case to the frame \u2014 motor mount bolts alone are not reliable.",
+      "Confirm AC CDI vs DC CDI. They look identical but are not interchangeable.",
+      "Verify stator exciter coil matches the CDI type.",
+      "Confirm regulator/rectifier matches stator output (half-wave vs full-wave).",
+      "Clean all ground contact points to bare metal before assembly."
+    ],
+    "most_likely": [
+      "Missing dedicated engine ground wire (most common)",
+      "AC CDI / DC CDI mismatch",
+      "Regulator not matched to stator type",
+      "Poor ground at frame contact points",
+      "Incorrect CDI pinout"
+    ],
+    "warnings": [
+      "clone-cdi-mismatch-warning",
+      "clone-ground-wire-warning",
+      "powdercoat-grounding-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Clone Swap Diagnostic Tree",
+        "url": "troubleshooting.html?id=clone-swap-electrical-problem"
+      },
+      {
+        "label": "Clone CDI Mismatch Warning",
+        "url": "warnings.html?id=clone-cdi-mismatch-warning"
+      },
+      {
+        "label": "Engine Ground Wire Guide",
+        "url": "workshop.html?id=engine-ground-wire-installation"
+      },
+      {
+        "label": "Known-Good Clone Swap Checklist",
+        "url": "configs.html?id=known-good-basic-clone-swap-checklist"
+      }
+    ]
+  },
+  {
+    "id": "grounding",
+    "triggers": [
+      "bad ground",
+      "poor ground",
+      "ground issue",
+      "ground problem",
+      "missing ground",
+      "frame ground",
+      "engine ground",
+      "powdercoat ground",
+      "paint ground",
+      "grounding"
+    ],
+    "type": "troubleshooting",
+    "title": "Grounding Problems",
+    "confidence": "Based on our knowledge base \u2014 grounding is the most frequently missed diagnosis:",
+    "answer": "A bad ground can look like a CDI failure, stator failure, dim lights, or weak charging. Always verify grounds before replacing parts.",
+    "quick_checks": [
+      "Use a multimeter to verify continuity from battery negative to engine case.",
+      "Check that all frame ground points are clean bare metal \u2014 not painted or powdercoated over.",
+      "On clone engines: verify a dedicated ground wire exists from engine case to frame.",
+      "Check all connector and bullet terminal ground paths for corrosion.",
+      "After any paint or powdercoat: always clean ground contact areas to bare metal before reassembly."
+    ],
+    "most_likely": [
+      "Paint or powdercoat insulating ground contact points",
+      "Missing dedicated engine ground wire (clone swaps)",
+      "Corroded ground terminals or connectors",
+      "Loose ground bolt"
+    ],
+    "warnings": [
+      "powdercoat-grounding-warning",
+      "clone-ground-wire-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Grounding Diagnostic Tree",
+        "url": "troubleshooting.html?id=grounding"
+      },
+      {
+        "label": "Powdercoat Grounding Warning",
+        "url": "warnings.html?id=powdercoat-grounding-warning"
+      },
+      {
+        "label": "Engine Ground Wire Guide",
+        "url": "workshop.html?id=engine-ground-wire-installation"
+      }
+    ]
+  },
+  {
+    "id": "z50-battery",
+    "triggers": [
+      "z50 battery",
+      "z50 has battery",
+      "z50 with battery",
+      "z50 charge battery",
+      "which z50 had battery",
+      "did z50 have battery",
+      "z50 charging",
+      "z50 electrical",
+      "z50 rectifier"
+    ],
+    "type": "model_fact",
+    "title": "Z50 Battery \u2014 Which Year Had One?",
+    "confidence": "This is verified Honda technical fact:",
+    "answer": "The ONLY US Z50 with a factory battery was the 1969 K1. No other US Z50 ever came with a battery from the factory.",
+    "quick_checks": [
+      "Z50 K1 (1969) = battery + rectifier. This is the only battery-equipped US Z50.",
+      "Z50 K2 (1970\u20131971) = battery dropped, returned to pure AC magneto.",
+      "Z50 K3+ / Softail (1972\u20131978) = pure AC magneto only. No battery, no rectifier.",
+      "Z50 Early (1968\u20131969) = simplest system \u2014 AC magneto directly to ignition and lights.",
+      "No US Z50 ever had a factory speedometer."
+    ],
+    "most_likely": [],
+    "warnings": [],
+    "related_links": [
+      {
+        "label": "Z50 K1 Known-Good Config",
+        "url": "configs.html?id=known-good-z50-k1-stock-6v-battery"
+      },
+      {
+        "label": "Z50 K2+ AC Magneto Config",
+        "url": "configs.html?id=known-good-z50-k2-and-later-ac-magneto"
+      },
+      {
+        "label": "Model Identification",
+        "url": "models.html"
+      }
+    ]
+  },
+  {
+    "id": "ct70-years",
+    "triggers": [
+      "ct70 years",
+      "ct70 k0",
+      "ct70 k1",
+      "ct70 k2",
+      "ct70 history",
+      "ct70 difference",
+      "ct70 model",
+      "ct70 identification",
+      "identify ct70",
+      "what year ct70",
+      "ct70 vin",
+      "ct70 parts"
+    ],
+    "type": "model_fact",
+    "title": "CT70 Model Year Identification",
+    "confidence": "Based on our model knowledge base:",
+    "answer": "CT70 parts are NOT universal across years. The year determines ignition type, voltage, carb spec, and wiring. Always identify your year before ordering.",
+    "quick_checks": [
+      "CT70 K0 (1969\u20131971): 6V points ignition, no turn signals, translucent plastic fuel tank.",
+      "CT70 K1 (1972): 6V points ignition, no turn signals.",
+      "CT70 K2/K3/K4 (1973\u20131982): CDI ignition, turn signals added, different harness.",
+      "Use the frame number on the steering head to confirm your exact year.",
+      "Carburetors, ignition parts, and wiring differ significantly between K0/K1 and K2+."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "wrong-year-parts-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Model Identification",
+        "url": "models.html"
+      },
+      {
+        "label": "CT70 K0 Known-Good Config",
+        "url": "configs.html?id=known-good-stock-ct70-k0-6v-points"
+      },
+      {
+        "label": "CT70 K2/K4 CDI Config",
+        "url": "configs.html?id=known-good-ct70-k2-k4-cdi"
+      },
+      {
+        "label": "Wrong Year Parts Warning",
+        "url": "warnings.html?id=wrong-year-parts-warning"
+      }
+    ]
+  },
+  {
+    "id": "what-is-cdi",
+    "triggers": [
+      "what is cdi",
+      "what is a cdi",
+      "cdi explained",
+      "cdi meaning",
+      "how does cdi work",
+      "explain cdi",
+      "what does cdi do",
+      "ac cdi",
+      "dc cdi",
+      "cdi difference",
+      "ac vs dc cdi"
+    ],
+    "type": "glossary",
+    "title": "What Is a CDI?",
+    "confidence": "From our technical glossary:",
+    "answer": "CDI stands for Capacitor Discharge Ignition \u2014 the ignition box that controls spark timing on most clone engines and many converted bikes.",
+    "quick_checks": [
+      "AC CDI: powered directly by the stator exciter coil \u2014 no battery needed for spark.",
+      "DC CDI: powered by battery or rectified DC power \u2014 has an internal inverter.",
+      "AC and DC CDI units are NOT interchangeable. Mixing them causes no spark.",
+      "Pin count alone does not confirm compatibility \u2014 always verify AC vs DC type.",
+      "Clone engines are almost always AC CDI."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "clone-cdi-mismatch-warning"
+    ],
+    "related_links": [
+      {
+        "label": "CDI Glossary Entry",
+        "url": "glossary.html?id=cdi"
+      },
+      {
+        "label": "AC CDI Entry",
+        "url": "glossary.html?id=ac-cdi"
+      },
+      {
+        "label": "Clone CDI Mismatch Warning",
+        "url": "warnings.html?id=clone-cdi-mismatch-warning"
+      }
+    ]
+  },
+  {
+    "id": "what-is-stator",
+    "triggers": [
+      "what is stator",
+      "what is a stator",
+      "stator explained",
+      "how does stator work",
+      "stator meaning",
+      "magneto explained",
+      "charging coil",
+      "exciter coil",
+      "what is magneto"
+    ],
+    "type": "glossary",
+    "title": "What Is a Stator?",
+    "confidence": "From our technical glossary:",
+    "answer": "The stator is the stationary coil assembly inside the engine magneto cover. It generates electrical power while the engine runs.",
+    "quick_checks": [
+      "The stator creates AC voltage as flywheel magnets spin past its coil windings.",
+      "On most clone engines, one coil powers the CDI (exciter), another powers lights/charging.",
+      "Do not replace a stator without testing its output first \u2014 stators rarely fail.",
+      "Most charging problems are caused by grounds or regulators, not the stator.",
+      "Test AC output with a multimeter on AC volts setting with engine running."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "stator-output-test-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Stator Glossary Entry",
+        "url": "glossary.html?id=stator"
+      },
+      {
+        "label": "Stator Output Test Warning",
+        "url": "warnings.html?id=stator-output-test-warning"
+      },
+      {
+        "label": "Weak Charging Diagnostic Tree",
+        "url": "troubleshooting.html?id=weak-charging"
+      }
+    ]
+  },
+  {
+    "id": "half-wave-vs-full-wave",
+    "triggers": [
+      "half wave",
+      "halfwave",
+      "full wave",
+      "fullwave",
+      "half-wave vs full-wave",
+      "half wave full wave",
+      "half wave cdi",
+      "cdi half wave",
+      "charging system type"
+    ],
+    "type": "glossary",
+    "title": "Half-Wave vs Full-Wave Charging",
+    "confidence": "From our technical knowledge base:",
+    "answer": "Half-wave and full-wave charging systems are not interchangeable. Using the wrong regulator/rectifier for your stator type is a very common clone swap mistake.",
+    "quick_checks": [
+      "Half-wave: uses only one side of the AC waveform. Most clone engines use this.",
+      "Full-wave: uses both sides. Requires isolated/floating stator output and matching regulator.",
+      "Most clone engines with AC CDI run a half-wave charging system.",
+      "Confirm your stator type before ordering a replacement regulator/rectifier.",
+      "Mixing half-wave and full-wave components causes weak or no charging."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "clone-cdi-mismatch-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Half-Wave Glossary Entry",
+        "url": "glossary.html?id=half-wave-charging"
+      },
+      {
+        "label": "Full-Wave Glossary Entry",
+        "url": "glossary.html?id=full-wave-charging"
+      },
+      {
+        "label": "Clone Half-Wave Known-Good Config",
+        "url": "configs.html?id=known-good-clone-halfwave-ac-cdi-basic"
+      }
+    ]
+  },
+  {
+    "id": "points-gap",
+    "triggers": [
+      "points gap",
+      "breaker points",
+      "contact points",
+      "points setting",
+      "set points",
+      "points adjustment",
+      "points ignition",
+      "timing points",
+      "points spec"
+    ],
+    "type": "workshop",
+    "title": "Setting Points Gap",
+    "confidence": "From our workshop knowledge base:",
+    "answer": "Points gap must be set correctly before timing can be adjusted. Wrong gap causes no spark or poor timing regardless of everything else.",
+    "quick_checks": [
+      "Rotate engine to maximum points opening \u2014 rubbing block on high point of cam.",
+      "Set gap to 0.012\u20130.016 inch with a feeler gauge.",
+      "Recheck gap after tightening the lock screw \u2014 it often shifts slightly.",
+      "Set gap BEFORE checking timing \u2014 timing is meaningless with wrong gap.",
+      "Do not file points unless pitted. Light pitting can be dressed with a points file."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "points-gap-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Points Gap Workshop Guide",
+        "url": "workshop.html?id=points-gap-setting"
+      },
+      {
+        "label": "Points Gap Warning",
+        "url": "warnings.html?id=points-gap-warning"
+      },
+      {
+        "label": "No Spark Diagnostic Tree",
+        "url": "troubleshooting.html?id=no-spark"
+      }
+    ]
+  },
+  {
+    "id": "carb-cleaning",
+    "triggers": [
+      "carb cleaning",
+      "clean carb",
+      "clogged carb",
+      "dirty carb",
+      "carb rebuild",
+      "varnish carb",
+      "stored bike",
+      "runs on choke",
+      "only runs on choke",
+      "flooding",
+      "carb flooding",
+      "rich running",
+      "lean running",
+      "carb problem",
+      "carburetor problem"
+    ],
+    "type": "workshop",
+    "title": "Carburetor Cleaning",
+    "confidence": "From our workshop knowledge base:",
+    "answer": "A clogged or varnished carb is the most common cause of poor running on any stored bike. Clean thoroughly before adjusting or replacing anything.",
+    "quick_checks": [
+      "Drain the float bowl and remove the carb completely.",
+      "Disassemble: float, needle, main jet, pilot jet, emulsion tube.",
+      "Spray all passages with carb cleaner and blow clear with compressed air.",
+      "Check float for fuel intrusion \u2014 shake it. Fuel inside means replace it.",
+      "Never use wire or drill bits to clear jets \u2014 it ruins carb calibration.",
+      "Verify petcock flow before condemning the carb."
+    ],
+    "most_likely": [],
+    "warnings": [
+      "carburetor-year-warning",
+      "fuel-petcock-warning"
+    ],
+    "related_links": [
+      {
+        "label": "Carb Cleaning Workshop Guide",
+        "url": "workshop.html?id=carb-cleaning-procedure"
+      },
+      {
+        "label": "Carb Year Compatibility Warning",
+        "url": "warnings.html?id=carburetor-year-warning"
+      },
+      {
+        "label": "Petcock Service Guide",
+        "url": "workshop.html?id=petcock-service"
+      }
+    ]
+  },
+  {
+    "id": "compression-test",
+    "triggers": [
+      "compression",
+      "compression test",
+      "low compression",
+      "no compression",
+      "compression check",
+      "psi engine",
+      "hard starting",
+      "won't start mechanical",
+      "kick won't fire",
+      "kicks but won't start"
+    ],
+    "type": "workshop",
+    "title": "Compression Test",
+    "confidence": "From our workshop knowledge base:",
+    "answer": "A quick compression test tells you whether a no-start is electrical or mechanical. Do this before spending time on electrical diagnosis on a long-stored bike.",
+    "quick_checks": [
+      "Remove spark plug, thread in compression gauge, hold throttle wide open.",
+      "Kick through briskly 4\u20135 times and record highest reading.",
+      "Healthy mini bike: typically 90\u2013130 PSI.",
+      "Below 80 PSI usually means worn rings, piston, or valves.",
+      "Low compression is a mechanical problem \u2014 resolve it before electrical diagnosis."
+    ],
+    "most_likely": [],
+    "warnings": [],
+    "related_links": [
+      {
+        "label": "Compression Test Workshop Guide",
+        "url": "workshop.html?id=compression-test-procedure"
+      }
+    ]
+  }
+]

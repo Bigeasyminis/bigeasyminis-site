@@ -1,0 +1,28 @@
+[
+  {
+    "id": "perf-01-gear-ratio-comparison",
+    "section": "56",
+    "title": "Gear Ratio Comparison: 3-Speed vs. 4-Speed",
+    "category": "Performance",
+    "summary": "Side-by-side gear ratio comparison of the 3-speed semi-auto, OEM 4-speed H-model, and AHP aftermarket 4-speed. Understand why the 4th gear overdrive changes everything.",
+    "tags": ["gearing", "gear ratio", "3-speed", "4-speed", "h-model", "performance", "ct70"],
+    "keywords": ["gear ratio", "3-speed semi-auto", "4-speed H model", "AHP aftermarket", "overdrive", "primary reduction", "speed comparison", "4th gear overdrive"],
+    "body_html": "<div class=\"ea-section\"><h3>Gear Ratio Comparison: 3-Speed vs. 4-Speed</h3><table class=\"ea-table\"><tr><th>Gear</th><th>3-Speed Semi-Auto</th><th>OEM 4-Speed (HK0/SL70)</th><th>AHP Aftermarket 4-Speed</th></tr><tr><td>1st</td><td>3.272</td><td>3.182</td><td>3.182</td></tr><tr><td>2nd</td><td>1.706</td><td>1.706</td><td>1.706</td></tr><tr><td>3rd</td><td>1.238</td><td>1.238</td><td>1.238</td></tr><tr><td>4th</td><td>—</td><td>0.958 (Overdrive)</td><td>0.917 (Overdrive)</td></tr><tr><td>Primary Reduction</td><td>3.722</td><td>3.722</td><td>3.722</td></tr></table><div class=\"ea-tip\"><strong>What the Numbers Mean</strong><ul><li><strong>3-Speed:</strong> ~35–40 MPH. Engine screaming at high RPM in 3rd just to maintain speed.</li><li><strong>OEM 4-Speed H-Model:</strong> ~45–50 MPH. 0.958 overdrive = rear wheel spins faster than input shaft. True top-end cruising gear.</li><li><strong>The Gap Fix:</strong> 2nd-to-3rd jump on 3-speed too wide for hills. 4-speed spacing keeps engine in power band throughout range.</li></ul></div><div class=\"ea-tip\"><strong>💡 Factory Sprocket Pairing</strong><p>CT70 3-speed = 15T/35T. CT70H 4-speed = 14T/45T (lower gearing for low-end, 4th handles top end).</p></div><div class=\"ea-alert\"><strong>⚠️ Expert Tip</strong><p>4-speed swap is most effective paired with 88cc kit — provides torque needed to pull taller 4th gear on inclines.</p></div></div>",
+    "body_text": "Gear ratio comparison. 3-Speed: 1st 3.272, 2nd 1.706, 3rd 1.238, no 4th, primary reduction 3.722. OEM 4-Speed HK0/SL70: 1st 3.182, 2nd 1.706, 3rd 1.238, 4th 0.958 overdrive. AHP Aftermarket: 4th 0.917 overdrive. 3-speed tops at 35-40 MPH, engine screaming. OEM 4-speed tops at 45-50 MPH, true cruising gear. 4-speed swap most effective with 88cc kit.",
+    "models": ["ct70"],
+    "status": "verified"
+  },
+  {
+    "id": "perf-02-sprocket-chart",
+    "section": "57",
+    "title": "Sprocket Ratio Chart & Final Drive Guide",
+    "category": "Performance",
+    "summary": "Complete sprocket ratio chart and recommended setups for street, trail, and hill climbing. Includes the 1-tooth rule and chain length warnings.",
+    "tags": ["sprocket", "gearing", "final drive", "chain", "performance", "ct70", "z50"],
+    "keywords": ["sprocket ratio", "final drive ratio", "1-tooth rule", "16T front", "35T rear", "45T rear", "chain length", "420 chain", "street cruiser", "hill climber"],
+    "body_html": "<div class=\"ea-section\"><h3>Sprocket Ratio Chart & Final Drive Guide</h3><p><strong>Formula:</strong> Rear Teeth ÷ Front Teeth = Final Drive Ratio. Higher number = more torque. Lower number = more top speed.</p><table class=\"ea-table\"><tr><th>Front \\ Rear</th><th>32T</th><th>35T (Stock CT)</th><th>37T (Stock Z)</th><th>45T (Stock H)</th></tr><tr><td>12T</td><td>2.67</td><td>2.92</td><td>3.08</td><td>3.75</td></tr><tr><td>13T</td><td>2.46</td><td>2.69</td><td>2.85</td><td>3.46</td></tr><tr><td>14T</td><td>2.29</td><td>2.50</td><td>2.64</td><td>3.21</td></tr><tr><td>15T</td><td>2.13</td><td>2.33</td><td>2.47</td><td>3.00</td></tr><tr><td>16T</td><td>2.00</td><td>2.19</td><td>2.31</td><td>2.81</td></tr></table><div class=\"ea-tip\"><strong>💡 The 1-Tooth Rule</strong><p>1 tooth on the front sprocket ≈ 3 teeth on the rear in effect.</p></div><div class=\"ea-alert\"><strong>⚠️ 16T Front Clearance Warning</strong><p>Very tight inside engine cover. May require grinding small amount of aluminum from case saver area to prevent chain rub.</p></div><div class=\"ea-alert\"><strong>⚠️ Chain Length Warning</strong><p>Jump from 35T to 45T rear = original chain too short. Need new #420 chain, minimum 110–120 links, plus chain breaker tool.</p></div><h4>Recommended Setups</h4><table class=\"ea-table\"><tr><th>Build</th><th>Sprockets</th><th>Why</th></tr><tr><td>Street Cruiser CT70</td><td>16T/35T</td><td>Reduces vibration and engine screaming at 35 MPH</td></tr><tr><td>Hill Climber CT70</td><td>14T/38T</td><td>Heavy riders or steep trails</td></tr><tr><td>Standard Z50</td><td>12T/37T</td><td>Perfect balance for 8-inch wheels</td></tr></table></div>",
+    "body_text": "Formula: Rear Teeth divided by Front Teeth = Final Drive Ratio. Higher = more torque, lower = more top speed. 1-tooth rule: 1 tooth on front = 3 teeth on rear in effect. 16T front clearance warning: tight in engine cover, may need to grind case saver. Chain length warning: 35T to 45T rear = need new 420 chain 110-120 links. Recommended: Street Cruiser CT70 = 16T/35T. Hill Climber CT70 = 14T/38T. Standard Z50 = 12T/37T.",
+    "models": ["ct70", "z50"],
+    "status": "verified"
+  }
+]
